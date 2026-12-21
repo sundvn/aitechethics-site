@@ -32,7 +32,7 @@
     { id: 'presentations', title: 'Presentations', labelId: 'content-presentations' },
     { id: 'frameworks', title: 'Frameworks', labelId: 'content-frameworks' },
     { id: 'podcasts', title: 'Podcasts', labelId: 'content-podcasts' },
-    { id: 'linkedin', title: 'LinkedIn posts', labelId: 'content-linkedin' },
+    { id: 'linkedin', title: 'Social media round up', labelId: 'content-linkedin' },
     { id: 'images', title: 'Images', labelId: 'content-images' }
   ];
   var SINGULAR = { image: 'Image', meme: 'Meme', cartoon: 'Cartoon', video: 'Video', presentation: 'Presentation', document: 'Document', podcast: 'Podcast', framework: 'Framework', linkedin: 'LinkedIn post' };
