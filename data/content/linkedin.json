@@ -1,0 +1,22 @@
+[
+  {
+    "id": "linkedin-1",
+    "label": "p .crumb: Sundar / LinkedIn",
+    "html": "<a href=\"index.html\">Sundar</a><span>/</span><span>LinkedIn</span>"
+  },
+  {
+    "id": "linkedin-2",
+    "label": "h1 .display: LinkedIn posts.",
+    "html": "LinkedIn posts."
+  },
+  {
+    "id": "linkedin-3",
+    "label": "p .lede: Selected posts from LinkedIn, shown here as published.",
+    "html": "Selected posts from LinkedIn, shown here as published."
+  },
+  {
+    "id": "linkedin-4",
+    "label": "span: No posts selected yet. Featured LinkedIn posts will appear ",
+    "html": "<strong>No posts selected yet.</strong> Featured LinkedIn posts will appear here."
+  }
+]

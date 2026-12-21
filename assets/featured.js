@@ -1,0 +1,81 @@
+/* LinkedIn posts (linkedin.html).
+   Reads data/linkedin.json. Those files may contain
+   // comments and trailing commas. Entries with "placeholder": true are skipped. */
+(function () {
+  'use strict';
+  var base = document.documentElement.getAttribute('data-root') || '';
+
+  function stripJsonc(s) {
+    var out = '', i = 0, inStr = false;
+    s = s.replace(/^\uFEFF/, '');
+    while (i < s.length) {
+      var c = s[i], n = s[i + 1];
+      if (inStr) {
+        out += c;
+        if (c === '\\') { out += n || ''; i += 2; continue; }
+        if (c === '"') inStr = false;
+        i++; continue;
+      }
+      if (c === '"') { inStr = true; out += c; i++; continue; }
+      if (c === '/' && n === '/') { while (i < s.length && s[i] !== '\n') i++; continue; }
+      if (c === '/' && n === '*') { i += 2; while (i < s.length && !(s[i] === '*' && s[i + 1] === '/')) i++; i += 2; continue; }
+      out += c; i++;
+    }
+    // trailing commas
+    var res = '', str = false;
+    for (var j = 0; j < out.length; j++) {
+      var ch = out[j];
+      if (str) { res += ch; if (ch === '\\') { res += out[++j] || ''; } else if (ch === '"') str = false; continue; }
+      if (ch === '"') { str = true; res += ch; continue; }
+      if (ch === ',') {
+        var k = j + 1; while (k < out.length && /\s/.test(out[k])) k++;
+        if (out[k] === ']' || out[k] === '}') continue;
+      }
+      res += ch;
+    }
+    return res;
+  }
+
+  function load(url) {
+    return fetch(base + url, { cache: 'no-cache' })
+      .then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); })
+      .then(function (t) { var v = JSON.parse(stripJsonc(t)); return Array.isArray(v) ? v : (v && Array.isArray(v.items) ? v.items : []); });
+  }
+  function live(list) {
+    return list.filter(function (e) { return e && typeof e === 'object' && e.placeholder !== true; });
+  }
+  function el(tag, cls, text) { var n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; }
+  function link(href, text, external) {
+    var a = el('a', 'arrow-link', text);
+    a.href = href;
+    if (external) { a.target = '_blank'; a.rel = 'noopener'; }
+    return a;
+  }
+
+  /* ---------- LinkedIn ---------- */
+  var liBox = document.getElementById('linkedin-posts');
+  if (liBox) {
+    var liEmpty = document.getElementById('linkedin-empty'), liFollow = document.getElementById('linkedin-follow');
+    var embedRe = /^https:\/\/(www\.)?linkedin\.com\/embed\/feed\/update\/urn:li:(share|activity|ugcPost):\d+\/?(\?.*)?$/;
+    load(liBox.getAttribute('data-src')).then(function (list) {
+      var posts = live(list).map(function (p) {
+        var u = String(p.embed || p.url || '').trim();
+        var m = u.match(/src=["']([^"']+)["']/); if (m) u = m[1];           // a pasted <iframe> code
+        var a = u.match(/urn:li:(share|activity|ugcPost):(\d+)/);          // a post URL containing the urn
+        if (a && !/\/embed\//.test(u)) u = 'https://www.linkedin.com/embed/feed/update/urn:li:' + a[1] + ':' + a[2];
+        return { url: u, caption: p.caption };
+      }).filter(function (p) { return embedRe.test(p.url); });
+      posts.forEach(function (p) {
+        var card = el('article', 'feat-card li-post');
+        var f = document.createElement('iframe');
+        f.src = p.url; f.loading = 'lazy'; f.title = p.caption ? String(p.caption) : 'LinkedIn post';
+        f.setAttribute('allowfullscreen', ''); f.setAttribute('frameborder', '0');
+        card.appendChild(f);
+        if (p.caption) card.appendChild(el('p', 'feat-card__cap', String(p.caption)));
+        liBox.appendChild(card);
+      });
+      if (posts.length) { if (liFollow) liFollow.hidden = false; }
+      else if (liEmpty) liEmpty.hidden = false;
+    }).catch(function () { if (liEmpty) liEmpty.hidden = false; });
+  }
+})();

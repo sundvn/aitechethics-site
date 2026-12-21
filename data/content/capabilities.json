@@ -1,0 +1,717 @@
+[
+  {
+    "id": "capabilities-1",
+    "label": "p .crumb: Sundar/Work with me",
+    "html": "<a href=\"index.html\">Sundar</a><span>/</span><span>Work with me</span>"
+  },
+  {
+    "id": "capabilities-2",
+    "label": "h1 .display: What I do",
+    "html": "What I do"
+  },
+  {
+    "id": "capabilities-3",
+    "label": "p .lede: Engagements are built around a decision that has to be defen",
+    "html": "Engagements are built around a decision that has to be defended: to a board, a regulator, an auditor or a customer. The deliverable is rarely a report. It is a mechanism your team can run."
+  },
+  {
+    "id": "capabilities-4",
+    "label": "dt: Primary role",
+    "html": "Primary role"
+  },
+  {
+    "id": "capabilities-5",
+    "label": "dd: Co-Founder, FairPatterns: deceptive-pattern audits and compl",
+    "html": "Co-Founder, FairPatterns: deceptive-pattern audits and compliance tooling."
+  },
+  {
+    "id": "capabilities-6",
+    "label": "dt: Engagements",
+    "html": "Engagements"
+  },
+  {
+    "id": "capabilities-7",
+    "label": "dd: Time-boxed advisory, audit and retainer work alongside that ",
+    "html": "Time-boxed advisory, audit and retainer work alongside that role."
+  },
+  {
+    "id": "capabilities-8",
+    "label": "dt: Base",
+    "html": "Base"
+  },
+  {
+    "id": "capabilities-9",
+    "label": "dd: Bangalore, India, working across time zones.",
+    "html": "Bangalore, India, working across time zones."
+  },
+  {
+    "id": "capabilities-10",
+    "label": "dt: Not offered",
+    "html": "Not offered"
+  },
+  {
+    "id": "capabilities-11",
+    "label": "dd: Full-time secondment, vendor resale or model training.",
+    "html": "Full-time secondment, vendor resale or model training."
+  },
+  {
+    "id": "capabilities-12",
+    "label": "div .shell.subnav__in: MethodAdvisoryAssuranceStandardsProductTeachingHow roles fit",
+    "html": "<a href=\"#method\">Method</a><a href=\"#advisory\">Advisory</a><a href=\"#assurance\">Assurance</a><a href=\"#standards\">Standards</a><a href=\"#product\">Product</a><a href=\"#teaching\">Teaching</a><a href=\"#roles\">How roles fit</a><a href=\"#path\">Career</a>"
+  },
+  {
+    "id": "capabilities-13",
+    "label": "p .label: Method",
+    "html": "Method"
+  },
+  {
+    "id": "capabilities-14",
+    "label": "h2 .h2: Four moves, repeated.",
+    "html": "Four moves, repeated."
+  },
+  {
+    "id": "capabilities-15",
+    "label": "p .deck: Most governance work fails at translation. A principle is ag",
+    "html": "Most governance work fails at translation. A principle is agreed in one room, a control is written in another, and the evidence that connects them is never specified. My work is to close that gap."
+  },
+  {
+    "id": "capabilities-16",
+    "label": "h3: Frame the decision",
+    "html": "Frame the decision"
+  },
+  {
+    "id": "capabilities-17",
+    "label": "p: What has to be defensible, to whom, and against which test. ",
+    "html": "What has to be defensible, to whom, and against which test. If this is vague, everything downstream is theatre."
+  },
+  {
+    "id": "capabilities-18",
+    "label": "h3: Map the obligation",
+    "html": "Map the obligation"
+  },
+  {
+    "id": "capabilities-19",
+    "label": "p: Regulation, standard and policy translated into controls, ow",
+    "html": "Regulation, standard and policy translated into controls, owners and escalation paths."
+  },
+  {
+    "id": "capabilities-20",
+    "label": "h3: Build the instrument",
+    "html": "Build the instrument"
+  },
+  {
+    "id": "capabilities-21",
+    "label": "p: An assessment, audit method, metric or tool that produces ev",
+    "html": "An assessment, audit method, metric or tool that produces evidence rather than opinion."
+  },
+  {
+    "id": "capabilities-22",
+    "label": "h3: Hand it over",
+    "html": "Hand it over"
+  },
+  {
+    "id": "capabilities-23",
+    "label": "p: Documentation, training and re-test criteria so the mechanis",
+    "html": "Documentation, training and re-test criteria so the mechanism survives without me."
+  },
+  {
+    "id": "capabilities-24",
+    "label": "dt: Scope",
+    "html": "Scope"
+  },
+  {
+    "id": "capabilities-25",
+    "label": "dd: One decision, one owner, one evidence standard, agreed befor",
+    "html": "One decision, one owner, one evidence standard, agreed before work starts."
+  },
+  {
+    "id": "capabilities-26",
+    "label": "dt: Output",
+    "html": "Output"
+  },
+  {
+    "id": "capabilities-27",
+    "label": "dd: A working mechanism, not a deck. Documentation is part of th",
+    "html": "A working mechanism, not a deck. Documentation is part of the deliverable."
+  },
+  {
+    "id": "capabilities-28",
+    "label": "dt: Length",
+    "html": "Length"
+  },
+  {
+    "id": "capabilities-29",
+    "label": "dd: Advisory sprints, fixed-scope audits and short retainers.",
+    "html": "Advisory sprints, fixed-scope audits and short retainers."
+  },
+  {
+    "id": "capabilities-30",
+    "label": "dt: Confidentiality",
+    "html": "Confidentiality"
+  },
+  {
+    "id": "capabilities-31",
+    "label": "dd: Client work stays private. Methods that can be public go thr",
+    "html": "Client work stays private. Methods that can be public go through the Lab."
+  },
+  {
+    "id": "capabilities-32",
+    "label": "p .cap__code: C.01 / Advisory",
+    "html": "C.01 / Advisory"
+  },
+  {
+    "id": "capabilities-33",
+    "label": "h2 .cap__t: Advisory and governance design",
+    "html": "Advisory and governance design"
+  },
+  {
+    "id": "capabilities-34",
+    "label": "p .cap__q: Turn an obligation into a control environment your teams can",
+    "html": "Turn an obligation into a control environment your teams can run."
+  },
+  {
+    "id": "capabilities-35",
+    "label": "div .cap__recent: Recent3,000+ GenAI risks and controls for a governance platf",
+    "html": "<b>Recent</b>3,000+ GenAI risks and controls for a governance platform; a DPIA for a top-three model provider."
+  },
+  {
+    "id": "capabilities-36",
+    "label": "h4: What I build",
+    "html": "What I build"
+  },
+  {
+    "id": "capabilities-37",
+    "label": "li: Governance frameworks for AI developers and chief data offic",
+    "html": "Governance frameworks for AI developers and chief data officers, written to hold across more than one regulation."
+  },
+  {
+    "id": "capabilities-38",
+    "label": "li: Enterprise GenAI risk and control libraries, including 3,000",
+    "html": "Enterprise GenAI risk and control libraries, including 3,000+ risks and controls built for a leading AI governance platform."
+  },
+  {
+    "id": "capabilities-39",
+    "label": "li: AI security guardrails covering bias, toxicity and security ",
+    "html": "AI security guardrails covering bias, toxicity and security risk for an AI security startup."
+  },
+  {
+    "id": "capabilities-40",
+    "label": "li: Model-provider privacy: a data protection impact assessment,",
+    "html": "Model-provider privacy: a data protection impact assessment, with French legal tech, for a top-three global model provider."
+  },
+  {
+    "id": "capabilities-41",
+    "label": "li: AI in legal and compliance for a large multinational technol",
+    "html": "AI in legal and compliance for a large multinational technology company; AI policy and strategy for a leading Indian law firm."
+  },
+  {
+    "id": "capabilities-42",
+    "label": "li: An AI Risk Management Framework, co-authored with ForHumanit",
+    "html": "An AI Risk Management Framework, co-authored with ForHumanity."
+  },
+  {
+    "id": "capabilities-43",
+    "label": "p .form-line: Typical form: Time-boxed advisory or retainerWrite about thi",
+    "html": "<span>Typical form: Time-boxed advisory or retainer</span><a class=\"arrow-link\" href=\"contact.html\">Write about this <svg class=\"icon\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></a>"
+  },
+  {
+    "id": "capabilities-44",
+    "label": "p .cap__code: C.02 / Assurance",
+    "html": "C.02 / Assurance"
+  },
+  {
+    "id": "capabilities-45",
+    "label": "h2 .cap__t: Assurance and audit",
+    "html": "Assurance and audit"
+  },
+  {
+    "id": "capabilities-46",
+    "label": "p .cap__q: Test whether the system does what the policy says.",
+    "html": "Test whether the system does what the policy says."
+  },
+  {
+    "id": "capabilities-47",
+    "label": "div .cap__recent: RecentInterface audits at FairPatterns; silent failures attr",
+    "html": "<b>Recent</b>Interface audits at FairPatterns; silent failures attributed across agent, wrapper and tool."
+  },
+  {
+    "id": "capabilities-48",
+    "label": "h4: What I test",
+    "html": "What I test"
+  },
+  {
+    "id": "capabilities-49",
+    "label": "li: Deceptive and manipulative interface patterns, including spe",
+    "html": "Deceptive and manipulative interface patterns, including specification-to-behaviour failures in generated UI."
+  },
+  {
+    "id": "capabilities-50",
+    "label": "li: Cookie-consent behaviour before action, after acceptance and",
+    "html": "Cookie-consent behaviour before action, after acceptance and after rejection."
+  },
+  {
+    "id": "capabilities-51",
+    "label": "li: Privacy impact assessments, judged on clarity, transparency,",
+    "html": "Privacy impact assessments, judged on clarity, transparency, representation and substance."
+  },
+  {
+    "id": "capabilities-52",
+    "label": "li: Agent tool use: silent failures across the agent, wrapper an",
+    "html": "Agent tool use: silent failures across the agent, wrapper and tool layers."
+  },
+  {
+    "id": "capabilities-53",
+    "label": "li: Legal retrieval systems: citation fidelity, retrieval qualit",
+    "html": "Legal retrieval systems: citation fidelity, retrieval quality, interpretability and sensitivity."
+  },
+  {
+    "id": "capabilities-54",
+    "label": "p .form-line: Typical form: Fixed-scope auditWrite about this",
+    "html": "<span>Typical form: Fixed-scope audit</span><a class=\"arrow-link\" href=\"contact.html\">Write about this <svg class=\"icon\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></a>"
+  },
+  {
+    "id": "capabilities-55",
+    "label": "p .cap__code: C.03 / Standards",
+    "html": "C.03 / Standards"
+  },
+  {
+    "id": "capabilities-56",
+    "label": "h2 .cap__t: Standards and policy",
+    "html": "Standards and policy"
+  },
+  {
+    "id": "capabilities-57",
+    "label": "p .cap__q: Put practice into the text, and text back into practice.",
+    "html": "Put practice into the text, and text back into practice."
+  },
+  {
+    "id": "capabilities-58",
+    "label": "div .cap__recent: RecentIndia AI RMF committee at MeitY; ISO/IEC JTC 1/SC 42 e",
+    "html": "<b>Recent</b>India AI RMF committee at MeitY; ISO/IEC JTC 1/SC 42 expert through BIS LITD 30."
+  },
+  {
+    "id": "capabilities-59",
+    "label": "h4: Where I contribute",
+    "html": "Where I contribute"
+  },
+  {
+    "id": "capabilities-60",
+    "label": "li: India's AI Risk Management Framework, as a government-nomina",
+    "html": "India's AI Risk Management Framework, as a government-nominated committee member at MeitY."
+  },
+  {
+    "id": "capabilities-61",
+    "label": "li: AI fairness and robustness standards, as expert and working-",
+    "html": "AI fairness and robustness standards, as expert and working-group contributor at the Telecommunication Engineering Centre."
+  },
+  {
+    "id": "capabilities-62",
+    "label": "li: BIS LITD 30, the national mirror committee for AI, the pathw",
+    "html": "BIS LITD 30, the national mirror committee for AI, the pathway through which I serve as the ISO/IEC JTC 1/SC 42 expert representing India."
+  },
+  {
+    "id": "capabilities-63",
+    "label": "li: Ongoing SC 42 work on nudges, GenAI risk, reliability and fr",
+    "html": "Ongoing SC 42 work on nudges, GenAI risk, reliability and frontier AI risk."
+  },
+  {
+    "id": "capabilities-64",
+    "label": "li: CEN-CENELEC work toward a standard on nudges, through ForHum",
+    "html": "CEN-CENELEC work toward a standard on nudges, through ForHumanity."
+  },
+  {
+    "id": "capabilities-65",
+    "label": "p .form-line: Typical form: Committee seat or expert contributionWrite abo",
+    "html": "<span>Typical form: Committee seat or expert contribution</span><a class=\"arrow-link\" href=\"contact.html\">Write about this <svg class=\"icon\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></a>"
+  },
+  {
+    "id": "capabilities-66",
+    "label": "p .cap__code: C.04 / Product",
+    "html": "C.04 / Product"
+  },
+  {
+    "id": "capabilities-67",
+    "label": "h2 .cap__t: Product and instrument design",
+    "html": "Product and instrument design"
+  },
+  {
+    "id": "capabilities-68",
+    "label": "p .cap__q: Build the tool that makes the obligation operational.",
+    "html": "Build the tool that makes the obligation operational."
+  },
+  {
+    "id": "capabilities-69",
+    "label": "div .cap__recent: RecentFairPatterns, co-founded June 2026; nine governance in",
+    "html": "<b>Recent</b>FairPatterns, co-founded June 2026; nine governance instruments, from regulation interpretation to agent observability."
+  },
+  {
+    "id": "capabilities-70",
+    "label": "h4: What I have built",
+    "html": "What I have built"
+  },
+  {
+    "id": "capabilities-71",
+    "label": "li: FairPatterns: deceptive-pattern audits and automated complia",
+    "html": "FairPatterns: deceptive-pattern audits and automated compliance tooling for digital interfaces, with ethics designed into the product."
+  },
+  {
+    "id": "capabilities-72",
+    "label": "li: Regulation Interpreter: regulations parsed into concept grap",
+    "html": "Regulation Interpreter: regulations parsed into concept graphs, operational actions and specific expectations."
+  },
+  {
+    "id": "capabilities-73",
+    "label": "li: AI Risk Assessment Engine: data context, LLM usage, assessme",
+    "html": "AI Risk Assessment Engine: data context, LLM usage, assessment agents and recommended mitigations."
+  },
+  {
+    "id": "capabilities-74",
+    "label": "li: DPIA engines: severity, likelihood and detectability ranking",
+    "html": "DPIA engines: severity, likelihood and detectability ranking, and an expert audit of DPIA quality."
+  },
+  {
+    "id": "capabilities-75",
+    "label": "li: Privacy Masking Evaluation: a 25,000-record synthetic PII da",
+    "html": "Privacy Masking Evaluation: a 25,000-record synthetic PII dataset and a tool for missed and misclassified PII."
+  },
+  {
+    "id": "capabilities-76",
+    "label": "li: CRISP, agentic tool-integration reliability and multi-angle ",
+    "html": "CRISP, agentic tool-integration reliability and multi-angle agent observability."
+  },
+  {
+    "id": "capabilities-77",
+    "label": "p .form-line: Typical form: Operating role, or a research build with the E",
+    "html": "<span>Typical form: Operating role, or a research build with the EXPLORE Lab</span><a class=\"arrow-link\" href=\"contact.html\">Write about this <svg class=\"icon\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></a>"
+  },
+  {
+    "id": "capabilities-78",
+    "label": "p .cap__code: C.05 / Teaching",
+    "html": "C.05 / Teaching"
+  },
+  {
+    "id": "capabilities-79",
+    "label": "h2 .cap__t: Teaching and field building",
+    "html": "Teaching and field building"
+  },
+  {
+    "id": "capabilities-80",
+    "label": "p .cap__q: Leave the capability behind.",
+    "html": "Leave the capability behind."
+  },
+  {
+    "id": "capabilities-81",
+    "label": "div .cap__recent: RecentLondon Business School, Symbiosis Institute of Technol",
+    "html": "<b>Recent</b>London Business School, Symbiosis Institute of Technology, Manipal Law School; 20+ public explainers."
+  },
+  {
+    "id": "capabilities-82",
+    "label": "h4: Where I teach",
+    "html": "Where I teach"
+  },
+  {
+    "id": "capabilities-83",
+    "label": "li: London Business School: co-learning manager for Business of ",
+    "html": "London Business School: co-learning manager for Business of AI: Strategies for Leaders."
+  },
+  {
+    "id": "capabilities-84",
+    "label": "li: Symbiosis Institute of Technology: AI ethics for engineering",
+    "html": "Symbiosis Institute of Technology: AI ethics for engineering, graduate and PhD students."
+  },
+  {
+    "id": "capabilities-85",
+    "label": "li: Manipal Law School: AI and law for Masters students.",
+    "html": "Manipal Law School: AI and law for Masters students."
+  },
+  {
+    "id": "capabilities-86",
+    "label": "li: IIT Kharagpur: executive course in AI ethics and governance.",
+    "html": "IIT Kharagpur: executive course in AI ethics and governance."
+  },
+  {
+    "id": "capabilities-87",
+    "label": "li: Contributor to ForHumanity's EU AI Act Auditor and CertNexus",
+    "html": "Contributor to ForHumanity's EU AI Act Auditor and CertNexus Data Ethics certifications."
+  },
+  {
+    "id": "capabilities-88",
+    "label": "li: Host of #OpenBox on AI and ML ethics; creator of 20+ educati",
+    "html": "Host of #OpenBox on AI and ML ethics; creator of 20+ educational games, doodles and explainers; mentor through All Tech Is Human."
+  },
+  {
+    "id": "capabilities-89",
+    "label": "p .form-line: Typical form: Four to five hours a week, aligned to academic",
+    "html": "<span>Typical form: Four to five hours a week, aligned to academic calendars</span><a class=\"arrow-link\" href=\"contact.html\">Write about this <svg class=\"icon\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></a>"
+  },
+  {
+    "id": "capabilities-90",
+    "label": "p .label: Disclosure",
+    "html": "Disclosure"
+  },
+  {
+    "id": "capabilities-91",
+    "label": "h2 .h2: How the roles fit together.",
+    "html": "How the roles fit together."
+  },
+  {
+    "id": "capabilities-92",
+    "label": "p .deck: Governance advice is only useful if the adviser's own commit",
+    "html": "Governance advice is only useful if the adviser's own commitments are legible. These are mine."
+  },
+  {
+    "id": "capabilities-93",
+    "label": "p: Operating role. My primary professional focus is FairPattern",
+    "html": "<strong>Operating role.</strong> My primary professional focus is FairPatterns, where I lead product design and strategy and build ethics, explainability and transparency into the product."
+  },
+  {
+    "id": "capabilities-94",
+    "label": "p: Advisory. I am an advisor to TrustEthica, Australia, and to ",
+    "html": "<strong>Advisory.</strong> I am an advisor to TrustEthica, Australia, and to <a href=\"https://sovereignaisecurity.com\" target=\"_blank\" rel=\"noopener\">Sovereign AI Security</a>. I advise a public policy firm on responsible AI and governance policy, and hold time-boxed retainers with a leading law firm, a policy firm and a large technology company."
+  },
+  {
+    "id": "capabilities-95",
+    "label": "p: Public and academic work. I sit on government and standards ",
+    "html": "<strong>Public and academic work.</strong> I sit on government and standards committees and serve as a Senior Fellow of Nasscom AI. Teaching runs at four to five hours a week, aligned to academic calendars."
+  },
+  {
+    "id": "capabilities-96",
+    "label": "p: The EXPLORE Lab. Research with the Lab's team is published o",
+    "html": "<strong>The EXPLORE Lab.</strong> Research with the Lab's team is published openly. Lab work is not client work, and client work is not published through the Lab without permission."
+  },
+  {
+    "id": "capabilities-97",
+    "label": "h3 .h3: What this is not",
+    "html": "What this is not"
+  },
+  {
+    "id": "capabilities-98",
+    "label": "li: Not a full-time consulting practice. The operating role come",
+    "html": "Not a full-time consulting practice. The operating role comes first."
+  },
+  {
+    "id": "capabilities-99",
+    "label": "li: Not vendor selection, resale or implementation contracting.",
+    "html": "Not vendor selection, resale or implementation contracting."
+  },
+  {
+    "id": "capabilities-100",
+    "label": "li: Not model training or engineering delivery.",
+    "html": "Not model training or engineering delivery."
+  },
+  {
+    "id": "capabilities-101",
+    "label": "li: Not assurance theatre: no opinion without evidence, and no e",
+    "html": "Not assurance theatre: no opinion without evidence, and no evidence I cannot show."
+  },
+  {
+    "id": "capabilities-102",
+    "label": "dt: Operating",
+    "html": "Operating"
+  },
+  {
+    "id": "capabilities-103",
+    "label": "dd: FairPatterns: product, strategy, ethics in the product.",
+    "html": "FairPatterns: product, strategy, ethics in the product."
+  },
+  {
+    "id": "capabilities-104",
+    "label": "dt: Advisor",
+    "html": "Advisor"
+  },
+  {
+    "id": "capabilities-105",
+    "label": "dd: TrustEthica, Australia; Sovereign AI Security.",
+    "html": "TrustEthica, Australia; Sovereign AI Security."
+  },
+  {
+    "id": "capabilities-106",
+    "label": "dt: Retainers",
+    "html": "Retainers"
+  },
+  {
+    "id": "capabilities-107",
+    "label": "dd: A leading law firm, a policy firm and a large technology com",
+    "html": "A leading law firm, a policy firm and a large technology company."
+  },
+  {
+    "id": "capabilities-108",
+    "label": "dt: Public",
+    "html": "Public"
+  },
+  {
+    "id": "capabilities-109",
+    "label": "dd: MeitY, TEC, BIS and ISO, ForHumanity and Nasscom AI.",
+    "html": "MeitY, TEC, BIS and ISO, ForHumanity and Nasscom AI."
+  },
+  {
+    "id": "capabilities-110",
+    "label": "dt: Academic",
+    "html": "Academic"
+  },
+  {
+    "id": "capabilities-111",
+    "label": "dd: London Business School, Symbiosis, Manipal Law School, IIT K",
+    "html": "London Business School, Symbiosis, Manipal Law School, IIT Kharagpur."
+  },
+  {
+    "id": "capabilities-112",
+    "label": "dt: Research",
+    "html": "Research"
+  },
+  {
+    "id": "capabilities-113",
+    "label": "dd: The EXPLORE Lab, a team of six researchers.",
+    "html": "The EXPLORE Lab, a team of six researchers."
+  },
+  {
+    "id": "capabilities-114",
+    "label": "p .label: Career path",
+    "html": "Career path"
+  },
+  {
+    "id": "capabilities-115",
+    "label": "h2 .h2: The through-line is older than the field.",
+    "html": "The through-line is older than the field."
+  },
+  {
+    "id": "capabilities-116",
+    "label": "p .deck: Trace the intent, test the control, document the conclusion.",
+    "html": "Trace the intent, test the control, document the conclusion."
+  },
+  {
+    "id": "capabilities-117",
+    "label": "p .tl__when: 2007 to 2009",
+    "html": "2007 to 2009"
+  },
+  {
+    "id": "capabilities-118",
+    "label": "p .tl__what: Consultant, Forensic",
+    "html": "Consultant, Forensic"
+  },
+  {
+    "id": "capabilities-119",
+    "label": "p .tl__org: EY",
+    "html": "EY"
+  },
+  {
+    "id": "capabilities-120",
+    "label": "p .tl__d: Investigation into documents, transactions and intent: the e",
+    "html": "Investigation into documents, transactions and intent: the evidence discipline the rest of the work still uses."
+  },
+  {
+    "id": "capabilities-121",
+    "label": "p .tl__when: 2009 to 2013",
+    "html": "2009 to 2013"
+  },
+  {
+    "id": "capabilities-122",
+    "label": "p .tl__what: Manager, Fraud Investigation",
+    "html": "Manager, Fraud Investigation"
+  },
+  {
+    "id": "capabilities-123",
+    "label": "p .tl__org: KPMG",
+    "html": "KPMG"
+  },
+  {
+    "id": "capabilities-124",
+    "label": "p .tl__d: Complex investigations across jurisdictions; learning how co",
+    "html": "Complex investigations across jurisdictions; learning how controls fail in practice, not in theory."
+  },
+  {
+    "id": "capabilities-125",
+    "label": "p .tl__when: 2013 to 2015",
+    "html": "2013 to 2015"
+  },
+  {
+    "id": "capabilities-126",
+    "label": "p .tl__what: Founder",
+    "html": "Founder"
+  },
+  {
+    "id": "capabilities-127",
+    "label": "p .tl__org: TRUSTUS Solutions",
+    "html": "TRUSTUS Solutions"
+  },
+  {
+    "id": "capabilities-128",
+    "label": "p .tl__d: Building a compliance and ethics venture: the first time the",
+    "html": "Building a compliance and ethics venture: the first time the method had to survive a market."
+  },
+  {
+    "id": "capabilities-129",
+    "label": "p .tl__when: 2015 to 2021",
+    "html": "2015 to 2021"
+  },
+  {
+    "id": "capabilities-130",
+    "label": "p .tl__what: Director, Ethics and Compliance",
+    "html": "Director, Ethics and Compliance"
+  },
+  {
+    "id": "capabilities-131",
+    "label": "p .tl__org: Nexdigm",
+    "html": "Nexdigm"
+  },
+  {
+    "id": "capabilities-132",
+    "label": "p .tl__d: Running a compliance function at scale; translating principl",
+    "html": "Running a compliance function at scale; translating principle into process, escalation and audit trail."
+  },
+  {
+    "id": "capabilities-133",
+    "label": "p .tl__when: 2021 to now",
+    "html": "2021 to now"
+  },
+  {
+    "id": "capabilities-134",
+    "label": "p .tl__what: Ethics advisor and researcher",
+    "html": "Ethics advisor and researcher"
+  },
+  {
+    "id": "capabilities-135",
+    "label": "p .tl__org: Independent",
+    "html": "Independent"
+  },
+  {
+    "id": "capabilities-136",
+    "label": "p .tl__d: AI governance research, standards, advisory and teaching; do",
+    "html": "AI governance research, standards, advisory and teaching; doctorate in AI ethics, University of Bordeaux, 2025."
+  },
+  {
+    "id": "capabilities-137",
+    "label": "p .tl__when: June 2026 to now",
+    "html": "June 2026 to now"
+  },
+  {
+    "id": "capabilities-138",
+    "label": "p .tl__what: Co-Founder",
+    "html": "Co-Founder"
+  },
+  {
+    "id": "capabilities-139",
+    "label": "p .tl__org: FairPatterns",
+    "html": "FairPatterns"
+  },
+  {
+    "id": "capabilities-140",
+    "label": "p .tl__d: Deceptive-pattern audits and automated compliance tooling fo",
+    "html": "Deceptive-pattern audits and automated compliance tooling for digital interfaces."
+  },
+  {
+    "id": "capabilities-141",
+    "label": "h2: Bring the decision, not the brief.",
+    "html": "Bring the decision, not the brief."
+  },
+  {
+    "id": "capabilities-142",
+    "label": "p: Tell me what has to be defended, who will read the answer, a",
+    "html": "Tell me what has to be defended, who will read the answer, and when it is needed. I will tell you whether it is a fit."
+  },
+  {
+    "id": "capabilities-143",
+    "label": "div .btns: Write to me Standards and policy",
+    "html": "<a class=\"btn btn--light\" href=\"contact.html\">Write to me <svg class=\"icon\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></a><a class=\"btn btn--line-light\" href=\"index.html#standards\">Standards and policy <svg class=\"icon\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></a>"
+  }
+]

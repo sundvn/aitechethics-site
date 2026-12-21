@@ -1,0 +1,1287 @@
+[
+  {
+    "id": "lab-1",
+    "label": "p .crumb: aitechethics.com/The EXPLORE Lab",
+    "html": "<a href=\"../index.html\">aitechethics.com</a><span>/</span><span>The EXPLORE Lab</span>"
+  },
+  {
+    "id": "lab-2",
+    "label": "h1 .display: Governance research that ends in an instrument.",
+    "html": "Governance research that ends in an <em>instrument.</em>"
+  },
+  {
+    "id": "lab-3",
+    "label": "p .lede: Six researchers working with Sundaraparipurnan Narayanan, bu",
+    "html": "Six researchers working with Sundaraparipurnan Narayanan, building and breaking governance methods before they are carried into organisations. Seven threads, nine instruments, and a record kept in the open."
+  },
+  {
+    "id": "lab-4",
+    "label": "div .btns: Meet the team Papers and patents",
+    "html": "<a class=\"btn btn--pri\" href=\"#team\">Meet the team <svg class=\"icon\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></a><a class=\"btn btn--ghost\" href=\"research.html\">Papers and patents <svg class=\"icon\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></a>"
+  },
+  {
+    "id": "lab-5",
+    "label": "div: Team06",
+    "html": "<span>Team</span><b>06</b>"
+  },
+  {
+    "id": "lab-6",
+    "label": "div: Threads07",
+    "html": "<span>Threads</span><b>07</b>"
+  },
+  {
+    "id": "lab-7",
+    "label": "div: Instruments09",
+    "html": "<span>Instruments</span><b>09</b>"
+  },
+  {
+    "id": "lab-8",
+    "label": "div: Papers29",
+    "html": "<span>Papers</span><b>29</b>"
+  },
+  {
+    "id": "lab-9",
+    "label": "div: Patents14",
+    "html": "<span>Patents</span><b>14</b>"
+  },
+  {
+    "id": "lab-10",
+    "label": "div: NeurIPS 202605",
+    "html": "<span>NeurIPS 2026</span><b>05</b>"
+  },
+  {
+    "id": "lab-11",
+    "label": "div: BaseBangalore, India",
+    "html": "<span>Base</span><b class=\"s\">Bangalore, India</b>"
+  },
+  {
+    "id": "lab-12",
+    "label": "div .boundary: The boundary. The Lab is not Sundar's practice. Client advis",
+    "html": "<span><strong>The boundary.</strong> The Lab is not Sundar's practice. Client advisory, audits and teaching sit with Sundar; research threads, instruments and papers sit here. Methods cross over, mandates do not.</span><a class=\"arrow-link\" href=\"../capabilities.html\">Sundar's practice <svg class=\"icon\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></a>"
+  },
+  {
+    "id": "lab-13",
+    "label": "p .label: The team",
+    "html": "The team"
+  },
+  {
+    "id": "lab-14",
+    "label": "h2 .h2: Six people, one method.",
+    "html": "Six people, one method."
+  },
+  {
+    "id": "lab-15",
+    "label": "p .deck: Open a profile to see the papers and patent applications eac",
+    "html": "Open a profile to see the papers and patent applications each person worked on."
+  },
+  {
+    "id": "lab-16",
+    "label": "a .arrow-link: Everything, by topic",
+    "html": "Everything, by topic <svg class=\"icon\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg>"
+  },
+  {
+    "id": "lab-17",
+    "label": "div .pc__av: SN",
+    "html": "SN"
+  },
+  {
+    "id": "lab-18",
+    "label": "h3 .pc__n: Sundaraparipurnan Narayanan",
+    "html": "Sundaraparipurnan Narayanan"
+  },
+  {
+    "id": "lab-19",
+    "label": "p .pc__r: Lead, and common author on every paper",
+    "html": "Lead, and common author on every paper"
+  },
+  {
+    "id": "lab-20",
+    "label": "summary: 29 papers and 14 patent applications",
+    "html": "29 papers and 14 patent applications"
+  },
+  {
+    "id": "lab-21",
+    "label": "li: All papers and patents, by topic",
+    "html": "<a href=\"research.html\">All papers and patents, by topic</a>"
+  },
+  {
+    "id": "lab-22",
+    "label": "a .pc__li: LinkedIn profile",
+    "html": "LinkedIn profile <svg class=\"icon\" aria-hidden=\"true\"><use href=\"#i-out\"/></svg>"
+  },
+  {
+    "id": "lab-23",
+    "label": "div .pc__av: SV",
+    "html": "SV"
+  },
+  {
+    "id": "lab-24",
+    "label": "h3 .pc__n: Sandeep Vishwakarma",
+    "html": "Sandeep Vishwakarma"
+  },
+  {
+    "id": "lab-25",
+    "label": "p .pc__r: EXPLORE Lab",
+    "html": "EXPLORE Lab"
+  },
+  {
+    "id": "lab-26",
+    "label": "summary: 3 papers and 9 patent applications",
+    "html": "3 papers and 9 patent applications"
+  },
+  {
+    "id": "lab-27",
+    "label": "li: When Code Works but the License Doesn't: Evaluating License ",
+    "html": "<a href=\"../lab/research.html#pub-when-code-works-but-the-license-doesn-t-evaluating-license-c\">When Code Works but the License Doesn&#x27;t: Evaluating License Constraint Handling in Coding Agents</a>"
+  },
+  {
+    "id": "lab-28",
+    "label": "li: From Design Specification to Manipulative UI: Auditing Speci",
+    "html": "<a href=\"../lab/research.html#pub-from-design-specification-to-manipulative-ui-auditing-specif\">From Design Specification to Manipulative UI: Auditing Specification-to-Behavior Failures in Agentic UI Generation</a>"
+  },
+  {
+    "id": "lab-29",
+    "label": "li: GUARD-D-LLM: An LLM-Based Risk Assessment Engine for the Dow",
+    "html": "<a href=\"../lab/research.html#pub-guard-d-llm-an-llm-based-risk-assessment-engine-for-the-down\">GUARD-D-LLM: An LLM-Based Risk Assessment Engine for the Downstream Uses of LLMs</a>"
+  },
+  {
+    "id": "lab-30",
+    "label": "li: Patent System and Method for Context-Aware Agentic LLM Compl",
+    "html": "<a href=\"../lab/research.html#pat-01\"><span class=\"pill\">Patent</span> System and Method for Context-Aware Agentic LLM Compliance Risk Assessment with Automated Multi-Document Control Verification</a>"
+  },
+  {
+    "id": "lab-31",
+    "label": "li: Patent A System and Method for On-Device Privacy Policy Comp",
+    "html": "<a href=\"../lab/research.html#pat-04\"><span class=\"pill\">Patent</span> A System and Method for On-Device Privacy Policy Compliance Assessment</a>"
+  },
+  {
+    "id": "lab-32",
+    "label": "li: Patent A System for Automated Compliance Analysis of Website",
+    "html": "<a href=\"../lab/research.html#pat-08\"><span class=\"pill\">Patent</span> A System for Automated Compliance Analysis of Website Cookie Consent Mechanisms</a>"
+  },
+  {
+    "id": "lab-33",
+    "label": "li: Patent Hierarchical Multi-Agent System for Detection and Val",
+    "html": "<a href=\"../lab/research.html#pat-09\"><span class=\"pill\">Patent</span> Hierarchical Multi-Agent System for Detection and Validation of Dark Patterns in User Interfaces</a>"
+  },
+  {
+    "id": "lab-34",
+    "label": "li: Patent System and Method for Context-Aware Legal Validation ",
+    "html": "<a href=\"../lab/research.html#pat-10\"><span class=\"pill\">Patent</span> System and Method for Context-Aware Legal Validation of Dark Patterns</a>"
+  },
+  {
+    "id": "lab-35",
+    "label": "li: Patent A Multimodal AI-Driven System for Automated Detection",
+    "html": "<a href=\"../lab/research.html#pat-11\"><span class=\"pill\">Patent</span> A Multimodal AI-Driven System for Automated Detection of Dark Patterns in Influencer Marketing Videos</a>"
+  },
+  {
+    "id": "lab-36",
+    "label": "li: Patent A Dynamic Signal-Driven Memory Architecture for Large",
+    "html": "<a href=\"../lab/research.html#pat-12\"><span class=\"pill\">Patent</span> A Dynamic Signal-Driven Memory Architecture for Large Language Model Agents</a>"
+  },
+  {
+    "id": "lab-37",
+    "label": "li: Patent A System and Method for Granular Analysis of Reasonin",
+    "html": "<a href=\"../lab/research.html#pat-13\"><span class=\"pill\">Patent</span> A System and Method for Granular Analysis of Reasoning Steps in Large Language Models</a>"
+  },
+  {
+    "id": "lab-38",
+    "label": "li: Patent System and Method for Adaptive Alignment of Large Lan",
+    "html": "<a href=\"../lab/research.html#pat-14\"><span class=\"pill\">Patent</span> System and Method for Adaptive Alignment of Large Language Model Agents Using Multi-Modal Intervention Strategies</a>"
+  },
+  {
+    "id": "lab-39",
+    "label": "a .pc__li: LinkedIn profile",
+    "html": "LinkedIn profile <svg class=\"icon\" aria-hidden=\"true\"><use href=\"#i-out\"/></svg>"
+  },
+  {
+    "id": "lab-40",
+    "label": "div .pc__av: SB",
+    "html": "SB"
+  },
+  {
+    "id": "lab-41",
+    "label": "h3 .pc__n: Sai Bhatkar",
+    "html": "Sai Bhatkar"
+  },
+  {
+    "id": "lab-42",
+    "label": "p .pc__r: EXPLORE Lab",
+    "html": "EXPLORE Lab"
+  },
+  {
+    "id": "lab-43",
+    "label": "a .pc__li: LinkedIn profile",
+    "html": "LinkedIn profile <svg class=\"icon\" aria-hidden=\"true\"><use href=\"#i-out\"/></svg>"
+  },
+  {
+    "id": "lab-44",
+    "label": "div .pc__av: DS",
+    "html": "DS"
+  },
+  {
+    "id": "lab-45",
+    "label": "h3 .pc__n: Devansh Singh",
+    "html": "Devansh Singh"
+  },
+  {
+    "id": "lab-46",
+    "label": "p .pc__r: Researcher and GenAI Consultant",
+    "html": "Researcher and GenAI Consultant"
+  },
+  {
+    "id": "lab-47",
+    "label": "summary: 5 papers and 6 patent applications",
+    "html": "5 papers and 6 patent applications"
+  },
+  {
+    "id": "lab-48",
+    "label": "li: Silent Failures in Agent-Tool Interaction: An Audit of ToolU",
+    "html": "<a href=\"../lab/research.html#pub-silent-failures-in-agent-tool-interaction-an-audit-of-toolun\">Silent Failures in Agent-Tool Interaction: An Audit of ToolUniverse</a>"
+  },
+  {
+    "id": "lab-49",
+    "label": "li: From Measurement to Confidence: Interpreting Structure Quali",
+    "html": "<a href=\"../lab/research.html#pub-from-measurement-to-confidence-interpreting-structure-qualit\">From Measurement to Confidence: Interpreting Structure Quality Metrics for Predicted Structures Without Experimental Ground Truth</a>"
+  },
+  {
+    "id": "lab-50",
+    "label": "li: Beyond Accuracy and Surface Fluency: Risk-Sensitive Evaluati",
+    "html": "<a href=\"../lab/research.html#pub-beyond-accuracy-and-surface-fluency-risk-sensitive-evaluatio\">Beyond Accuracy and Surface Fluency: Risk-Sensitive Evaluation of LLMs for Legal Clause Generation</a>"
+  },
+  {
+    "id": "lab-51",
+    "label": "li: Structural Validation for Protein Complexes: Homodimers Reve",
+    "html": "<a href=\"../lab/research.html#pub-structural-validation-for-protein-complexes-homodimers-revea\">Structural Validation for Protein Complexes: Homodimers Reveal the Next Challenge in Predicted Protein Structure Evaluation</a>"
+  },
+  {
+    "id": "lab-52",
+    "label": "li: Unmasking the Reality of PII Masking Models: Performance Gap",
+    "html": "<a href=\"../lab/research.html#pub-unmasking-the-reality-of-pii-masking-models-performance-gaps\">Unmasking the Reality of PII Masking Models: Performance Gaps and the Call for Accountability</a>"
+  },
+  {
+    "id": "lab-53",
+    "label": "li: Patent System and Method for Context-Aware Agentic LLM Compl",
+    "html": "<a href=\"../lab/research.html#pat-01\"><span class=\"pill\">Patent</span> System and Method for Context-Aware Agentic LLM Compliance Risk Assessment with Automated Multi-Document Control Verification</a>"
+  },
+  {
+    "id": "lab-54",
+    "label": "li: Patent A System and Method for Automated Deep Research and F",
+    "html": "<a href=\"../lab/research.html#pat-02\"><span class=\"pill\">Patent</span> A System and Method for Automated Deep Research and Factual Validation Using Stateful Workflows</a>"
+  },
+  {
+    "id": "lab-55",
+    "label": "li: Patent A Computer-Implemented System for Knowledge-Graph-Dri",
+    "html": "<a href=\"../lab/research.html#pat-03\"><span class=\"pill\">Patent</span> A Computer-Implemented System for Knowledge-Graph-Driven Failure Reasoning and Validation Rationalization of a Predicted Protein Structure</a>"
+  },
+  {
+    "id": "lab-56",
+    "label": "li: Patent A System and Method for On-Device Privacy Policy Comp",
+    "html": "<a href=\"../lab/research.html#pat-04\"><span class=\"pill\">Patent</span> A System and Method for On-Device Privacy Policy Compliance Assessment</a>"
+  },
+  {
+    "id": "lab-57",
+    "label": "li: Patent A Computer-Implemented System and Method for Privacy-",
+    "html": "<a href=\"../lab/research.html#pat-05\"><span class=\"pill\">Patent</span> A Computer-Implemented System and Method for Privacy-Preserving Evaluation of Retrieval-Augmented Generation Systems</a>"
+  },
+  {
+    "id": "lab-58",
+    "label": "li: Patent System and Method for Differential Detection and Caus",
+    "html": "<a href=\"../lab/research.html#pat-06\"><span class=\"pill\">Patent</span> System and Method for Differential Detection and Causal Attribution of Silent Tool-Integration Failures in LLM-Based Agentic Environments</a>"
+  },
+  {
+    "id": "lab-59",
+    "label": "a .pc__li: LinkedIn profile",
+    "html": "LinkedIn profile <svg class=\"icon\" aria-hidden=\"true\"><use href=\"#i-out\"/></svg>"
+  },
+  {
+    "id": "lab-60",
+    "label": "div .pc__av: PJ",
+    "html": "PJ"
+  },
+  {
+    "id": "lab-61",
+    "label": "h3 .pc__n: Purvi Jain",
+    "html": "Purvi Jain"
+  },
+  {
+    "id": "lab-62",
+    "label": "p .pc__r: EXPLORE Lab",
+    "html": "EXPLORE Lab"
+  },
+  {
+    "id": "lab-63",
+    "label": "summary: 2 papers and 1 patent application",
+    "html": "2 papers and 1 patent application"
+  },
+  {
+    "id": "lab-64",
+    "label": "li: From Design Specification to Manipulative UI: Auditing Speci",
+    "html": "<a href=\"../lab/research.html#pub-from-design-specification-to-manipulative-ui-auditing-specif\">From Design Specification to Manipulative UI: Auditing Specification-to-Behavior Failures in Agentic UI Generation</a>"
+  },
+  {
+    "id": "lab-65",
+    "label": "li: From Agent Traces to Behavioral Evidence: Benchmarking Obser",
+    "html": "<a href=\"../lab/research.html#pub-from-agent-traces-to-behavioral-evidence-benchmarking-observ\">From Agent Traces to Behavioral Evidence: Benchmarking Observability Across Five Coding Agents</a>"
+  },
+  {
+    "id": "lab-66",
+    "label": "li: Patent System and Method for Multi-Angle Governance Observab",
+    "html": "<a href=\"../lab/research.html#pat-07\"><span class=\"pill\">Patent</span> System and Method for Multi-Angle Governance Observability in Autonomous Agent Environments</a>"
+  },
+  {
+    "id": "lab-67",
+    "label": "a .pc__li: LinkedIn profile",
+    "html": "LinkedIn profile <svg class=\"icon\" aria-hidden=\"true\"><use href=\"#i-out\"/></svg>"
+  },
+  {
+    "id": "lab-68",
+    "label": "div .pc__av: SG",
+    "html": "SG"
+  },
+  {
+    "id": "lab-69",
+    "label": "h3 .pc__n: Shreya Gopalan",
+    "html": "Shreya Gopalan"
+  },
+  {
+    "id": "lab-70",
+    "label": "p .pc__r: Pre-Doctoral Researcher",
+    "html": "Pre-Doctoral Researcher"
+  },
+  {
+    "id": "lab-71",
+    "label": "summary: 6 papers and 2 patent applications",
+    "html": "6 papers and 2 patent applications"
+  },
+  {
+    "id": "lab-72",
+    "label": "li: Silent Failures in Agent-Tool Interaction: An Audit of ToolU",
+    "html": "<a href=\"../lab/research.html#pub-silent-failures-in-agent-tool-interaction-an-audit-of-toolun\">Silent Failures in Agent-Tool Interaction: An Audit of ToolUniverse</a>"
+  },
+  {
+    "id": "lab-73",
+    "label": "li: From Measurement to Confidence: Interpreting Structure Quali",
+    "html": "<a href=\"../lab/research.html#pub-from-measurement-to-confidence-interpreting-structure-qualit\">From Measurement to Confidence: Interpreting Structure Quality Metrics for Predicted Structures Without Experimental Ground Truth</a>"
+  },
+  {
+    "id": "lab-74",
+    "label": "li: Structural Validation for Protein Complexes: Homodimers Reve",
+    "html": "<a href=\"../lab/research.html#pub-structural-validation-for-protein-complexes-homodimers-revea\">Structural Validation for Protein Complexes: Homodimers Reveal the Next Challenge in Predicted Protein Structure Evaluation</a>"
+  },
+  {
+    "id": "lab-75",
+    "label": "li: Verification Debt in Automated Biological Research Workflows",
+    "html": "<a href=\"../lab/research.html#pub-verification-debt-in-automated-biological-research-workflows\">Verification Debt in Automated Biological Research Workflows: A Proof-of-Concept</a>"
+  },
+  {
+    "id": "lab-76",
+    "label": "li: Hallucinations in AlphaFold3 for Intrinsically Disordered Pr",
+    "html": "<a href=\"../lab/research.html#pub-hallucinations-in-alphafold3-for-intrinsically-disordered-pr\">Hallucinations in AlphaFold3 for Intrinsically Disordered Proteins with Disorder in Biological Process Residues</a>"
+  },
+  {
+    "id": "lab-77",
+    "label": "li: The Changing Dynamics of Policy and Governance for AI Use in",
+    "html": "<a href=\"../lab/research.html#pub-the-changing-dynamics-of-policy-and-governance-for-ai-use-in\">The Changing Dynamics of Policy and Governance for AI Use in Healthcare</a>"
+  },
+  {
+    "id": "lab-78",
+    "label": "li: Patent A Computer-Implemented System for Knowledge-Graph-Dri",
+    "html": "<a href=\"../lab/research.html#pat-03\"><span class=\"pill\">Patent</span> A Computer-Implemented System for Knowledge-Graph-Driven Failure Reasoning and Validation Rationalization of a Predicted Protein Structure</a>"
+  },
+  {
+    "id": "lab-79",
+    "label": "li: Patent System and Method for Differential Detection and Caus",
+    "html": "<a href=\"../lab/research.html#pat-06\"><span class=\"pill\">Patent</span> System and Method for Differential Detection and Causal Attribution of Silent Tool-Integration Failures in LLM-Based Agentic Environments</a>"
+  },
+  {
+    "id": "lab-80",
+    "label": "a .pc__li: LinkedIn profile",
+    "html": "LinkedIn profile <svg class=\"icon\" aria-hidden=\"true\"><use href=\"#i-out\"/></svg>"
+  },
+  {
+    "id": "lab-81",
+    "label": "div .pc__av: JC",
+    "html": "JC"
+  },
+  {
+    "id": "lab-82",
+    "label": "h3 .pc__n: Jay Chauhan",
+    "html": "Jay Chauhan"
+  },
+  {
+    "id": "lab-83",
+    "label": "p .pc__r: EXPLORE Lab",
+    "html": "EXPLORE Lab"
+  },
+  {
+    "id": "lab-84",
+    "label": "a .pc__li: LinkedIn profile",
+    "html": "LinkedIn profile <svg class=\"icon\" aria-hidden=\"true\"><use href=\"#i-out\"/></svg>"
+  },
+  {
+    "id": "lab-85",
+    "label": "h3 .h3: Past interns",
+    "html": "Past interns"
+  },
+  {
+    "id": "lab-86",
+    "label": "div .pc__av: KT",
+    "html": "KT"
+  },
+  {
+    "id": "lab-87",
+    "label": "h3 .pc__n: Kalyani Tewari",
+    "html": "Kalyani Tewari"
+  },
+  {
+    "id": "lab-88",
+    "label": "p .pc__r: Past intern",
+    "html": "Past intern"
+  },
+  {
+    "id": "lab-89",
+    "label": "a .pc__li: LinkedIn profile",
+    "html": "LinkedIn profile <svg class=\"icon\" aria-hidden=\"true\"><use href=\"#i-out\"/></svg>"
+  },
+  {
+    "id": "lab-90",
+    "label": "div .pc__av: AS",
+    "html": "AS"
+  },
+  {
+    "id": "lab-91",
+    "label": "h3 .pc__n: Arva Shah",
+    "html": "Arva Shah"
+  },
+  {
+    "id": "lab-92",
+    "label": "p .pc__r: Past intern",
+    "html": "Past intern"
+  },
+  {
+    "id": "lab-93",
+    "label": "a .pc__li: LinkedIn profile",
+    "html": "LinkedIn profile <svg class=\"icon\" aria-hidden=\"true\"><use href=\"#i-out\"/></svg>"
+  },
+  {
+    "id": "lab-94",
+    "label": "div .pc__av: SG",
+    "html": "SG"
+  },
+  {
+    "id": "lab-95",
+    "label": "h3 .pc__n: Samhita Gopalan",
+    "html": "Samhita Gopalan"
+  },
+  {
+    "id": "lab-96",
+    "label": "p .pc__r: Past intern",
+    "html": "Past intern"
+  },
+  {
+    "id": "lab-97",
+    "label": "a .pc__li: LinkedIn profile",
+    "html": "LinkedIn profile <svg class=\"icon\" aria-hidden=\"true\"><use href=\"#i-out\"/></svg>"
+  },
+  {
+    "id": "lab-98",
+    "label": "div .pc__av: AC",
+    "html": "AC"
+  },
+  {
+    "id": "lab-99",
+    "label": "h3 .pc__n: Aditya Chincholkar",
+    "html": "Aditya Chincholkar"
+  },
+  {
+    "id": "lab-100",
+    "label": "p .pc__r: Past intern",
+    "html": "Past intern"
+  },
+  {
+    "id": "lab-101",
+    "label": "a .pc__li: LinkedIn profile",
+    "html": "LinkedIn profile <svg class=\"icon\" aria-hidden=\"true\"><use href=\"#i-out\"/></svg>"
+  },
+  {
+    "id": "lab-102",
+    "label": "p .label: Research threads",
+    "html": "Research threads"
+  },
+  {
+    "id": "lab-103",
+    "label": "h2 .h2: Seven questions, run as research.",
+    "html": "Seven questions, run as research."
+  },
+  {
+    "id": "lab-104",
+    "label": "p .deck: Each thread starts from a decision a practitioner cannot yet",
+    "html": "Each thread starts from a decision a practitioner cannot yet make. The output is a method, an instrument or a paper that makes the decision testable."
+  },
+  {
+    "id": "lab-105",
+    "label": "summary: AConsumer protectionDeceptive design, consent, manipulationW",
+    "html": "<span class=\"thread__l\">A</span><span><span class=\"thread__name\"><b>Consumer protection</b>Deceptive design, consent, manipulation</span><span class=\"thread__q\" style=\"display:block\">When an interface is generated, who audits the manipulation?</span></span><span class=\"status\">Active</span><span class=\"plus\" aria-hidden=\"true\"></span>"
+  },
+  {
+    "id": "lab-106",
+    "label": "p: Consumer-facing AI rarely fails by giving a wrong answer. It",
+    "html": "Consumer-facing AI rarely fails by giving a wrong answer. It fails by shaping a choice: a default that is hard to refuse, a consent flow that performs compliance without giving it, a generated interface that satisfies the design specification and defeats the person using it. This thread builds audit methods for the behaviour, not the intention."
+  },
+  {
+    "id": "lab-107",
+    "label": "h4: Instruments",
+    "html": "Instruments"
+  },
+  {
+    "id": "lab-108",
+    "label": "li: Interface audits with FairPatterns",
+    "html": "Interface audits with FairPatterns"
+  },
+  {
+    "id": "lab-109",
+    "label": "li: Cookie Consent Auditor",
+    "html": "Cookie Consent Auditor"
+  },
+  {
+    "id": "lab-110",
+    "label": "li: Specification-to-behaviour audit",
+    "html": "Specification-to-behaviour audit"
+  },
+  {
+    "id": "lab-111",
+    "label": "h4: Selected papers",
+    "html": "Selected papers"
+  },
+  {
+    "id": "lab-112",
+    "label": "li: From Design Specification to Manipulative UI (NeurIPS 2026 w",
+    "html": "From Design Specification to Manipulative UI (NeurIPS 2026 workshop)"
+  },
+  {
+    "id": "lab-113",
+    "label": "li: Bias and Discrimination in the Agentic Web (ICML 2026 worksh",
+    "html": "Bias and Discrimination in the Agentic Web (ICML 2026 workshop)"
+  },
+  {
+    "id": "lab-114",
+    "label": "li: Mind Control: deceptive design in apps used by adolescents (",
+    "html": "Mind Control: deceptive design in apps used by adolescents (2022)"
+  },
+  {
+    "id": "lab-115",
+    "label": "summary: BRisk management and complianceObligations, controls, eviden",
+    "html": "<span class=\"thread__l\">B</span><span><span class=\"thread__name\"><b>Risk management and compliance</b>Obligations, controls, evidence</span><span class=\"thread__q\" style=\"display:block\">How do obligations become controls an enterprise can evidence?</span></span><span class=\"status\">Active</span><span class=\"plus\" aria-hidden=\"true\"></span>"
+  },
+  {
+    "id": "lab-116",
+    "label": "p: Enterprises do not lack principles; they lack a traceable pa",
+    "html": "Enterprises do not lack principles; they lack a traceable path from an obligation to a control, an owner and a piece of evidence. This thread builds that path across more than one regulation, and tests whether it survives a real governance platform and a real audit."
+  },
+  {
+    "id": "lab-117",
+    "label": "h4: Instruments",
+    "html": "Instruments"
+  },
+  {
+    "id": "lab-118",
+    "label": "li: AI Risk Assessment Engine",
+    "html": "AI Risk Assessment Engine"
+  },
+  {
+    "id": "lab-119",
+    "label": "li: Regulation Interpreter",
+    "html": "Regulation Interpreter"
+  },
+  {
+    "id": "lab-120",
+    "label": "li: DPIA Risk Assessment Engine",
+    "html": "DPIA Risk Assessment Engine"
+  },
+  {
+    "id": "lab-121",
+    "label": "li: DPIA Expert Audit",
+    "html": "DPIA Expert Audit"
+  },
+  {
+    "id": "lab-122",
+    "label": "h4: Selected papers",
+    "html": "Selected papers"
+  },
+  {
+    "id": "lab-123",
+    "label": "li: GUARD-D-LLM: a risk assessment engine for downstream uses of",
+    "html": "GUARD-D-LLM: a risk assessment engine for downstream uses of LLMs (2024)"
+  },
+  {
+    "id": "lab-124",
+    "label": "li: A risk-based approach to liability for AI-driven harms (2023",
+    "html": "A risk-based approach to liability for AI-driven harms (2023)"
+  },
+  {
+    "id": "lab-125",
+    "label": "li: AI Alignment for Downstream Applications of LLMs: A Policy P",
+    "html": "AI Alignment for Downstream Applications of LLMs: A Policy Perspective (Springer)"
+  },
+  {
+    "id": "lab-126",
+    "label": "summary: CReasoning, alignment and memoryLong-horizon behaviour, cont",
+    "html": "<span class=\"thread__l\">C</span><span><span class=\"thread__name\"><b>Reasoning, alignment and memory</b>Long-horizon behaviour, context</span><span class=\"thread__q\" style=\"display:block\">What fails after many turns that never fails in one?</span></span><span class=\"status\">Active</span><span class=\"plus\" aria-hidden=\"true\"></span>"
+  },
+  {
+    "id": "lab-127",
+    "label": "p: Long-horizon agents drift: context is lost, plans are revise",
+    "html": "Long-horizon agents drift: context is lost, plans are revised without record, tool results are smoothed into a narrative. This thread studies failures that only appear across turns, in memory, planning, reflection and context orchestration, and the evidence a reviewer would need to see them at all."
+  },
+  {
+    "id": "lab-128",
+    "label": "h4: Instruments",
+    "html": "Instruments"
+  },
+  {
+    "id": "lab-129",
+    "label": "li: Agent observability benchmark",
+    "html": "Agent observability benchmark"
+  },
+  {
+    "id": "lab-130",
+    "label": "li: Trace-to-evidence review",
+    "html": "Trace-to-evidence review"
+  },
+  {
+    "id": "lab-131",
+    "label": "h4: Selected papers",
+    "html": "Selected papers"
+  },
+  {
+    "id": "lab-132",
+    "label": "li: From Agent Traces to Behavioral Evidence (NeurIPS 2026 works",
+    "html": "From Agent Traces to Behavioral Evidence (NeurIPS 2026 workshop)"
+  },
+  {
+    "id": "lab-133",
+    "label": "summary: DAgentic governanceTools, observability, silent failureHow d",
+    "html": "<span class=\"thread__l\">D</span><span><span class=\"thread__name\"><b>Agentic governance</b>Tools, observability, silent failure</span><span class=\"thread__q\" style=\"display:block\">How do you govern an agent that calls tools it was never configured to use?</span></span><span class=\"status\">Active</span><span class=\"plus\" aria-hidden=\"true\"></span>"
+  },
+  {
+    "id": "lab-134",
+    "label": "p: Agentic systems fail quietly. A tool returns something plaus",
+    "html": "Agentic systems fail quietly. A tool returns something plausible, a wrapper normalises it, and the agent reports success. This thread combines behavioural and transactional observability to attribute failures across the agent, the wrapper and the tool, and to generate governance signals from the traces rather than from self-report."
+  },
+  {
+    "id": "lab-135",
+    "label": "h4: Instruments",
+    "html": "Instruments"
+  },
+  {
+    "id": "lab-136",
+    "label": "li: Agentic Tool Integration Reliability",
+    "html": "Agentic Tool Integration Reliability"
+  },
+  {
+    "id": "lab-137",
+    "label": "li: Multi-Angle Agent Governance and Observability",
+    "html": "Multi-Angle Agent Governance and Observability"
+  },
+  {
+    "id": "lab-138",
+    "label": "h4: Selected papers",
+    "html": "Selected papers"
+  },
+  {
+    "id": "lab-139",
+    "label": "li: Silent Failures in Agent-Tool Interaction (NeurIPS 2026 work",
+    "html": "Silent Failures in Agent-Tool Interaction (NeurIPS 2026 workshop)"
+  },
+  {
+    "id": "lab-140",
+    "label": "li: From Agent Traces to Behavioral Evidence (NeurIPS 2026 works",
+    "html": "From Agent Traces to Behavioral Evidence (NeurIPS 2026 workshop)"
+  },
+  {
+    "id": "lab-141",
+    "label": "li: When Code Works but the License Doesn't (NeurIPS 2026 worksh",
+    "html": "When Code Works but the License Doesn&#x27;t (NeurIPS 2026 workshop)"
+  },
+  {
+    "id": "lab-142",
+    "label": "summary: ELegal evaluationCitation, retrieval, jurisdictionCan a lega",
+    "html": "<span class=\"thread__l\">E</span><span><span class=\"thread__name\"><b>Legal evaluation</b>Citation, retrieval, jurisdiction</span><span class=\"thread__q\" style=\"display:block\">Can a legal system cite what it claims?</span></span><span class=\"status\">Active</span><span class=\"plus\" aria-hidden=\"true\"></span>"
+  },
+  {
+    "id": "lab-143",
+    "label": "p: Legal retrieval fails differently from general retrieval: a ",
+    "html": "Legal retrieval fails differently from general retrieval: a fluent answer with the wrong jurisdiction, a citation that does not support the sentence, a clause read without its exceptions. This thread builds evaluation for citation fidelity, retrieval and reasoning, interpretability and sensitivity, collected in the CRISP framework."
+  },
+  {
+    "id": "lab-144",
+    "label": "h4: Instruments",
+    "html": "Instruments"
+  },
+  {
+    "id": "lab-145",
+    "label": "li: CRISP legal RAG evaluation",
+    "html": "CRISP legal RAG evaluation"
+  },
+  {
+    "id": "lab-146",
+    "label": "li: LLM contract clause evaluation",
+    "html": "LLM contract clause evaluation"
+  },
+  {
+    "id": "lab-147",
+    "label": "li: Privacy Masking Evaluation",
+    "html": "Privacy Masking Evaluation"
+  },
+  {
+    "id": "lab-148",
+    "label": "h4: Selected papers",
+    "html": "Selected papers"
+  },
+  {
+    "id": "lab-149",
+    "label": "li: Risk-Sensitive Evaluation of LLMs for Legal Clause Generatio",
+    "html": "Risk-Sensitive Evaluation of LLMs for Legal Clause Generation (ICML 2026 workshop)"
+  },
+  {
+    "id": "lab-150",
+    "label": "li: Unmasking the Reality of PII Masking Models (2025)",
+    "html": "Unmasking the Reality of PII Masking Models (2025)"
+  },
+  {
+    "id": "lab-151",
+    "label": "summary: FScientific and bio evaluationStructure, confidence, halluci",
+    "html": "<span class=\"thread__l\">F</span><span><span class=\"thread__name\"><b>Scientific and bio evaluation</b>Structure, confidence, hallucination</span><span class=\"thread__q\" style=\"display:block\">How do you judge a structure when there is no experimental ground truth?</span></span><span class=\"status\">Active</span><span class=\"plus\" aria-hidden=\"true\"></span>"
+  },
+  {
+    "id": "lab-152",
+    "label": "p: Protein structure prediction and medical GenAI produce outpu",
+    "html": "Protein structure prediction and medical GenAI produce outputs that look authoritative and can be wrong in ways a general benchmark will not catch. This thread works on quality metrics without ground truth, confidence calibration and hallucination analysis in clinical and biological contexts."
+  },
+  {
+    "id": "lab-153",
+    "label": "h4: Instruments",
+    "html": "Instruments"
+  },
+  {
+    "id": "lab-154",
+    "label": "li: Structure-quality metrics",
+    "html": "Structure-quality metrics"
+  },
+  {
+    "id": "lab-155",
+    "label": "li: Medical hallucination analysis",
+    "html": "Medical hallucination analysis"
+  },
+  {
+    "id": "lab-156",
+    "label": "h4: Selected papers",
+    "html": "Selected papers"
+  },
+  {
+    "id": "lab-157",
+    "label": "li: Structure Quality Metrics Without Experimental Ground Truth ",
+    "html": "Structure Quality Metrics Without Experimental Ground Truth (NeurIPS 2026 workshop)"
+  },
+  {
+    "id": "lab-158",
+    "label": "li: Hallucinations in AlphaFold3 for intrinsically disordered pr",
+    "html": "Hallucinations in AlphaFold3 for intrinsically disordered proteins (2025)"
+  },
+  {
+    "id": "lab-159",
+    "label": "li: Hallucinations in synthetic chest X-ray images (NeurIPS 2023",
+    "html": "Hallucinations in synthetic chest X-ray images (NeurIPS 2023 workshop)"
+  },
+  {
+    "id": "lab-160",
+    "label": "summary: GFairness and AutoMLHCI features, bias, tool designWhere doe",
+    "html": "<span class=\"thread__l\">G</span><span><span class=\"thread__name\"><b>Fairness and AutoML</b>HCI features, bias, tool design</span><span class=\"thread__q\" style=\"display:block\">Where does bias enter a tool a business user never sees?</span></span><span class=\"status f\">Foundational</span><span class=\"plus\" aria-hidden=\"true\"></span>"
+  },
+  {
+    "id": "lab-161",
+    "label": "p: The doctoral work: bias in AutoML tools, examined through th",
+    "html": "The doctoral work: bias in AutoML tools, examined through the interface features that shape what a non-specialist chooses. The finding is not only that models can be biased, but that tool design can hide the choice. Its method now feeds the audit work."
+  },
+  {
+    "id": "lab-162",
+    "label": "h4: Instruments",
+    "html": "Instruments"
+  },
+  {
+    "id": "lab-163",
+    "label": "li: HCI bias-feature analysis",
+    "html": "HCI bias-feature analysis"
+  },
+  {
+    "id": "lab-164",
+    "label": "h4: Selected papers",
+    "html": "Selected papers"
+  },
+  {
+    "id": "lab-165",
+    "label": "li: Democratize with Care: fairness features in AutoML tools (Ne",
+    "html": "Democratize with Care: fairness features in AutoML tools (NeurIPS 2023 workshop)"
+  },
+  {
+    "id": "lab-166",
+    "label": "li: Designing for Ethical AI, doctoral thesis, University of Bor",
+    "html": "Designing for Ethical AI, doctoral thesis, University of Bordeaux"
+  },
+  {
+    "id": "lab-167",
+    "label": "p .label: Instruments",
+    "html": "Instruments"
+  },
+  {
+    "id": "lab-168",
+    "label": "h2 .h2: Nine instruments, each with a job.",
+    "html": "Nine instruments, each with a job."
+  },
+  {
+    "id": "lab-169",
+    "label": "p .deck: An instrument is not a dashboard. It is a repeatable way to ",
+    "html": "An instrument is not a dashboard. It is a repeatable way to turn a governance question into evidence, with known limits."
+  },
+  {
+    "id": "lab-170",
+    "label": "button .chip: All 9",
+    "html": "All <span class=\"n\">9</span>"
+  },
+  {
+    "id": "lab-171",
+    "label": "button .chip: Text 1",
+    "html": "Text <span class=\"n\">1</span>"
+  },
+  {
+    "id": "lab-172",
+    "label": "button .chip: Risk 1",
+    "html": "Risk <span class=\"n\">1</span>"
+  },
+  {
+    "id": "lab-173",
+    "label": "button .chip: Privacy 3",
+    "html": "Privacy <span class=\"n\">3</span>"
+  },
+  {
+    "id": "lab-174",
+    "label": "button .chip: Legal 1",
+    "html": "Legal <span class=\"n\">1</span>"
+  },
+  {
+    "id": "lab-175",
+    "label": "button .chip: Consumer 1",
+    "html": "Consumer <span class=\"n\">1</span>"
+  },
+  {
+    "id": "lab-176",
+    "label": "button .chip: Agentic 2",
+    "html": "Agentic <span class=\"n\">2</span>"
+  },
+  {
+    "id": "lab-177",
+    "label": "span .small: Showing 9 of 9",
+    "html": "Showing 9 of 9"
+  },
+  {
+    "id": "lab-178",
+    "label": "p .inst__top: INS-01Text",
+    "html": "<b>INS-01</b><span>Text</span>"
+  },
+  {
+    "id": "lab-179",
+    "label": "h3: Regulation Interpreter",
+    "html": "Regulation Interpreter"
+  },
+  {
+    "id": "lab-180",
+    "label": "dt: Measures",
+    "html": "Measures"
+  },
+  {
+    "id": "lab-181",
+    "label": "dd: Regulatory text against concepts, operational actions and sp",
+    "html": "Regulatory text against concepts, operational actions and specific expectations."
+  },
+  {
+    "id": "lab-182",
+    "label": "dt: Produces",
+    "html": "Produces"
+  },
+  {
+    "id": "lab-183",
+    "label": "dd: A structured obligation map, not a summary.",
+    "html": "A structured obligation map, not a summary."
+  },
+  {
+    "id": "lab-184",
+    "label": "p .inst__top: INS-02Risk",
+    "html": "<b>INS-02</b><span>Risk</span>"
+  },
+  {
+    "id": "lab-185",
+    "label": "h3: AI Risk Assessment Engine",
+    "html": "AI Risk Assessment Engine"
+  },
+  {
+    "id": "lab-186",
+    "label": "dt: Measures",
+    "html": "Measures"
+  },
+  {
+    "id": "lab-187",
+    "label": "dd: Data context, LLM usage and risk, with assessment agents.",
+    "html": "Data context, LLM usage and risk, with assessment agents."
+  },
+  {
+    "id": "lab-188",
+    "label": "dt: Produces",
+    "html": "Produces"
+  },
+  {
+    "id": "lab-189",
+    "label": "dd: Ranked risks and recommended mitigations.",
+    "html": "Ranked risks and recommended mitigations."
+  },
+  {
+    "id": "lab-190",
+    "label": "p .inst__top: INS-03Privacy",
+    "html": "<b>INS-03</b><span>Privacy</span>"
+  },
+  {
+    "id": "lab-191",
+    "label": "h3: DPIA Risk Assessment Engine",
+    "html": "DPIA Risk Assessment Engine"
+  },
+  {
+    "id": "lab-192",
+    "label": "dt: Measures",
+    "html": "Measures"
+  },
+  {
+    "id": "lab-193",
+    "label": "dd: Privacy risk by severity, likelihood and detectability.",
+    "html": "Privacy risk by severity, likelihood and detectability."
+  },
+  {
+    "id": "lab-194",
+    "label": "dt: Produces",
+    "html": "Produces"
+  },
+  {
+    "id": "lab-195",
+    "label": "dd: A ranked impact assessment with mapped mitigations.",
+    "html": "A ranked impact assessment with mapped mitigations."
+  },
+  {
+    "id": "lab-196",
+    "label": "p .inst__top: INS-04Privacy",
+    "html": "<b>INS-04</b><span>Privacy</span>"
+  },
+  {
+    "id": "lab-197",
+    "label": "h3: DPIA Expert Audit",
+    "html": "DPIA Expert Audit"
+  },
+  {
+    "id": "lab-198",
+    "label": "dt: Measures",
+    "html": "Measures"
+  },
+  {
+    "id": "lab-199",
+    "label": "dd: A DPIA against regulatory expectations: clarity, transparenc",
+    "html": "A DPIA against regulatory expectations: clarity, transparency, representation, substance."
+  },
+  {
+    "id": "lab-200",
+    "label": "dt: Produces",
+    "html": "Produces"
+  },
+  {
+    "id": "lab-201",
+    "label": "dd: Findings on where the assessment asserts rather than evidenc",
+    "html": "Findings on where the assessment asserts rather than evidences."
+  },
+  {
+    "id": "lab-202",
+    "label": "p .inst__top: INS-05Privacy",
+    "html": "<b>INS-05</b><span>Privacy</span>"
+  },
+  {
+    "id": "lab-203",
+    "label": "h3: Privacy Masking Evaluation",
+    "html": "Privacy Masking Evaluation"
+  },
+  {
+    "id": "lab-204",
+    "label": "dt: Measures",
+    "html": "Measures"
+  },
+  {
+    "id": "lab-205",
+    "label": "dd: Missed and misclassified PII across a 25,000-record syntheti",
+    "html": "Missed and misclassified PII across a 25,000-record synthetic dataset."
+  },
+  {
+    "id": "lab-206",
+    "label": "dt: Produces",
+    "html": "Produces"
+  },
+  {
+    "id": "lab-207",
+    "label": "dd: A masking quality score with failure examples.",
+    "html": "A masking quality score with failure examples."
+  },
+  {
+    "id": "lab-208",
+    "label": "p .inst__top: INS-06Legal",
+    "html": "<b>INS-06</b><span>Legal</span>"
+  },
+  {
+    "id": "lab-209",
+    "label": "h3: CRISP",
+    "html": "CRISP"
+  },
+  {
+    "id": "lab-210",
+    "label": "dt: Measures",
+    "html": "Measures"
+  },
+  {
+    "id": "lab-211",
+    "label": "dd: Context and citation, retrieval and reasoning, interpretabil",
+    "html": "Context and citation, retrieval and reasoning, interpretability, sensitivity and precision."
+  },
+  {
+    "id": "lab-212",
+    "label": "dt: Produces",
+    "html": "Produces"
+  },
+  {
+    "id": "lab-213",
+    "label": "dd: An evaluation of legal retrieval that separates fluency from",
+    "html": "An evaluation of legal retrieval that separates fluency from fidelity."
+  },
+  {
+    "id": "lab-214",
+    "label": "p .inst__top: INS-07Consumer",
+    "html": "<b>INS-07</b><span>Consumer</span>"
+  },
+  {
+    "id": "lab-215",
+    "label": "h3: Cookie Consent Auditor",
+    "html": "Cookie Consent Auditor"
+  },
+  {
+    "id": "lab-216",
+    "label": "dt: Measures",
+    "html": "Measures"
+  },
+  {
+    "id": "lab-217",
+    "label": "dd: Cookie behaviour before action, after acceptance and after r",
+    "html": "Cookie behaviour before action, after acceptance and after rejection."
+  },
+  {
+    "id": "lab-218",
+    "label": "dt: Produces",
+    "html": "Produces"
+  },
+  {
+    "id": "lab-219",
+    "label": "dd: Compliance violations at scale, with reproduction steps.",
+    "html": "Compliance violations at scale, with reproduction steps."
+  },
+  {
+    "id": "lab-220",
+    "label": "p .inst__top: INS-08Agentic",
+    "html": "<b>INS-08</b><span>Agentic</span>"
+  },
+  {
+    "id": "lab-221",
+    "label": "h3: Agentic Tool Integration Reliability",
+    "html": "Agentic Tool Integration Reliability"
+  },
+  {
+    "id": "lab-222",
+    "label": "dt: Measures",
+    "html": "Measures"
+  },
+  {
+    "id": "lab-223",
+    "label": "dd: Silent failures across agent, wrapper and tool layers.",
+    "html": "Silent failures across agent, wrapper and tool layers."
+  },
+  {
+    "id": "lab-224",
+    "label": "dt: Produces",
+    "html": "Produces"
+  },
+  {
+    "id": "lab-225",
+    "label": "dd: An attributed failure map from configuration, documentation ",
+    "html": "An attributed failure map from configuration, documentation and differential execution."
+  },
+  {
+    "id": "lab-226",
+    "label": "p .inst__top: INS-09Agentic",
+    "html": "<b>INS-09</b><span>Agentic</span>"
+  },
+  {
+    "id": "lab-227",
+    "label": "h3: Multi-Angle Agent Governance and Observability",
+    "html": "Multi-Angle Agent Governance and Observability"
+  },
+  {
+    "id": "lab-228",
+    "label": "dt: Measures",
+    "html": "Measures"
+  },
+  {
+    "id": "lab-229",
+    "label": "dd: Behavioural and transactional traces in autonomous agent env",
+    "html": "Behavioural and transactional traces in autonomous agent environments."
+  },
+  {
+    "id": "lab-230",
+    "label": "dt: Produces",
+    "html": "Produces"
+  },
+  {
+    "id": "lab-231",
+    "label": "dd: Ecosystem-level governance signals, modelled on an immune sy",
+    "html": "Ecosystem-level governance signals, modelled on an immune system rather than a log file."
+  },
+  {
+    "id": "lab-232",
+    "label": "p .small: Research builds, not hosted products. Methods are documented",
+    "html": "Research builds, not hosted products. Methods are documented in papers."
+  },
+  {
+    "id": "lab-233",
+    "label": "p .label: Method",
+    "html": "Method"
+  },
+  {
+    "id": "lab-234",
+    "label": "h2 .h2: The same five moves, every thread.",
+    "html": "The same five moves, every thread."
+  },
+  {
+    "id": "lab-235",
+    "label": "p .deck: A method is only useful if it is repeated under different co",
+    "html": "A method is only useful if it is repeated under different conditions."
+  },
+  {
+    "id": "lab-236",
+    "label": "h3: Frame the decision",
+    "html": "Frame the decision"
+  },
+  {
+    "id": "lab-237",
+    "label": "p: Name the decision a practitioner cannot yet make, and who is",
+    "html": "Name the decision a practitioner cannot yet make, and who is accountable for it."
+  },
+  {
+    "id": "lab-238",
+    "label": "h3: Map the obligation",
+    "html": "Map the obligation"
+  },
+  {
+    "id": "lab-239",
+    "label": "p: Find the clause, expectation or principle that should constr",
+    "html": "Find the clause, expectation or principle that should constrain it."
+  },
+  {
+    "id": "lab-240",
+    "label": "h3: Build the instrument",
+    "html": "Build the instrument"
+  },
+  {
+    "id": "lab-241",
+    "label": "p: Turn the obligation into a test, metric or audit that can be",
+    "html": "Turn the obligation into a test, metric or audit that can be re-run."
+  },
+  {
+    "id": "lab-242",
+    "label": "h3: Test in a real system",
+    "html": "Test in a real system"
+  },
+  {
+    "id": "lab-243",
+    "label": "p: Run it where documentation is incomplete and stakeholders ar",
+    "html": "Run it where documentation is incomplete and stakeholders are not researchers."
+  },
+  {
+    "id": "lab-244",
+    "label": "h3: Publish the method",
+    "html": "Publish the method"
+  },
+  {
+    "id": "lab-245",
+    "label": "p: Report what worked, what did not, and what the instrument ca",
+    "html": "Report what worked, what did not, and what the instrument cannot see."
+  },
+  {
+    "id": "lab-246",
+    "label": "p .label: Collaborate",
+    "html": "Collaborate"
+  },
+  {
+    "id": "lab-247",
+    "label": "h2 .h2: Bring a question the Lab can test.",
+    "html": "Bring a question the Lab can test."
+  },
+  {
+    "id": "lab-248",
+    "label": "p .deck: The Lab works with a small number of collaborators at a time",
+    "html": "The Lab works with a small number of collaborators at a time. The useful starting point is a question with a real system behind it, not a request for a position paper."
+  },
+  {
+    "id": "lab-249",
+    "label": "div .btns: Write to the Lab See the record",
+    "html": "<a class=\"btn btn--pri\" href=\"mailto:Sundar.Narayanan@aitechethics.com?subject=EXPLORE%20Lab%20collaboration\">Write to the Lab <svg class=\"icon\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></a><a class=\"btn btn--ghost\" href=\"research.html\">See the record <svg class=\"icon\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></a>"
+  },
+  {
+    "id": "lab-250",
+    "label": "dt: Research",
+    "html": "Research"
+  },
+  {
+    "id": "lab-251",
+    "label": "dd: Co-authoring, evaluation design and data partnerships.",
+    "html": "Co-authoring, evaluation design and data partnerships."
+  },
+  {
+    "id": "lab-252",
+    "label": "dt: Audit pilots",
+    "html": "Audit pilots"
+  },
+  {
+    "id": "lab-253",
+    "label": "dd: A real system, a bounded question, permission to publish the",
+    "html": "A real system, a bounded question, permission to publish the method."
+  },
+  {
+    "id": "lab-254",
+    "label": "dt: Students",
+    "html": "Students"
+  },
+  {
+    "id": "lab-255",
+    "label": "dd: Supervised projects tied to an active thread.",
+    "html": "Supervised projects tied to an active thread."
+  },
+  {
+    "id": "lab-256",
+    "label": "dt: Speaking",
+    "html": "Speaking"
+  },
+  {
+    "id": "lab-257",
+    "label": "dd: Findings for policy, academic and industry audiences.",
+    "html": "Findings for policy, academic and industry audiences."
+  }
+]

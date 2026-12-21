@@ -26,6 +26,18 @@ window.SITE_INDEX = [
 },
 {
 "k": "Page",
+"t": "LinkedIn posts",
+"d": "Selected posts from LinkedIn",
+"u": "content.html#linkedin"
+},
+{
+"k": "Page",
+"t": "Content",
+"d": "Images, videos, presentations, podcasts and LinkedIn posts",
+"u": "content.html"
+},
+{
+"k": "Page",
 "t": "Contact",
 "d": "Sundar.Narayanan@aitechethics.com",
 "u": "contact.html"
