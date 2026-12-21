@@ -109,7 +109,7 @@ Paste the Drive link (PDF, PPTX, native Google Slides or another Drive file) and
 Fallback: if `drive` is empty, an entry may use `"pdf": "assets/decks/file.pdf"` for a PDF stored in the repository.
 
 ### Framework
-Set **Type** to Framework and paste the Drive link of the framework image (PNG or JPG, shared as Anyone with the link: Viewer). Frameworks appear in their own **Frameworks** carousel, right after Presentations. The card shows the Drive thumbnail, and clicking the centre card opens the larger image. The Frameworks section stays hidden while it has no entries.
+Set **Type** to Framework and paste the Drive link of the framework image (PNG or JPG, shared as Anyone with the link: Viewer). Frameworks appear in their own **Frameworks** carousel, right after Presentations. The card shows the Drive thumbnail, and clicking the centre card opens the larger image. A framework image can also be uploaded with **Upload an image or cover** (the current framework images are stored in `assets/frameworks/` and referenced by `image`); an uploaded image is shown instead of the Drive thumbnail, both on the card and in the larger view. The Frameworks section stays hidden while it has no entries.
 
 ```json
 { "drive": "https://drive.google.com/file/d/<ID>/view?usp=sharing", "type": "framework", "title": "CRISP Framework" }

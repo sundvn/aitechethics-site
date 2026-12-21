@@ -613,79 +613,92 @@
     "drive": "https://drive.google.com/file/d/1eLf-PHXVjXd24CZcnRjbSH_pQydki8_g/view?usp=sharing",
     "type": "framework",
     "title": "RE-SPIRITED Framework",
-    "placeholder": false
+    "placeholder": false,
+    "image": "assets/frameworks/re-spirited-framework.webp"
   },
   {
     "drive": "https://drive.google.com/file/d/1Fs2_ET8MvjQ8YGFAkKn94tiROJIWE-uX/view?usp=sharing",
     "type": "framework",
     "title": "AI Governance Framework",
-    "placeholder": false
+    "placeholder": false,
+    "image": "assets/frameworks/ai-governance-framework.webp"
   },
   {
     "drive": "https://drive.google.com/file/d/1FsFUUuNyGHbDTuqpbKf2zi6zIBuZvH1M/view?usp=sharing",
     "type": "framework",
     "title": "GPP Framework",
-    "placeholder": false
+    "placeholder": false,
+    "image": "assets/frameworks/gpp-framework.webp"
   },
   {
     "drive": "https://drive.google.com/file/d/13KO9kJMe6KubkipyVQm4OgcnT3awQ5h0/view?usp=sharing",
     "type": "framework",
     "title": "CRISP Framework",
-    "placeholder": false
+    "placeholder": false,
+    "image": "assets/frameworks/crisp-framework.webp"
   },
   {
     "drive": "https://drive.google.com/file/d/164eRiKdbuxnXkxJpwupvj_EYZqIKr9H_/view?usp=sharing",
     "type": "framework",
     "title": "CLAUSE Framework",
-    "placeholder": false
+    "placeholder": false,
+    "image": "assets/frameworks/clause-framework.webp"
   },
   {
     "drive": "https://drive.google.com/file/d/1J9ONlkJ83o8ovt1jiJ_uxWP3CicIlZ5P/view?usp=sharing",
     "type": "framework",
     "title": "CLEAR Framework",
-    "placeholder": false
+    "placeholder": false,
+    "image": "assets/frameworks/clear-framework.webp"
   },
   {
     "drive": "https://drive.google.com/file/d/1GJmiXyJ-R4KYkm5TnvWKQTpYUtXONpTu/view?usp=sharing",
     "type": "framework",
     "title": "FLARE: Five Principles for Practical AI Adoption",
-    "placeholder": false
+    "placeholder": false,
+    "image": "assets/frameworks/flare-framework.webp"
   },
   {
     "drive": "https://drive.google.com/file/d/1UdJxcWD0z7hzKavelLhLI2gVaKBw-4p5/view?usp=sharing",
     "type": "framework",
     "title": "MASCOT Framework",
-    "placeholder": false
+    "placeholder": false,
+    "image": "assets/frameworks/mascot-framework.webp"
   },
   {
     "drive": "https://drive.google.com/file/d/1zflxEIRrvAooZyELfUzkPzfpFuyjGY5G/view?usp=sharing",
     "type": "framework",
     "title": "LLM Risk Framework",
-    "placeholder": false
+    "placeholder": false,
+    "image": "assets/frameworks/llm-risk-framework.webp"
   },
   {
     "drive": "https://drive.google.com/file/d/1tDUniBAZfQVYR9vxyTucJ3-YGr9B7Jqc/view?usp=sharing",
     "type": "framework",
     "title": "HATCH Framework",
-    "placeholder": false
+    "placeholder": false,
+    "image": "assets/frameworks/hatch-framework.webp"
   },
   {
     "drive": "https://drive.google.com/file/d/1QG2q8hxWNweWjwih57j2x-SCaFfivATA/view?usp=sharing",
     "type": "framework",
     "title": "HUMANE Policy Framework for AI/ML use in Healthcare",
-    "placeholder": false
+    "placeholder": false,
+    "image": "assets/frameworks/humane-policy-framework.webp"
   },
   {
     "drive": "https://drive.google.com/file/d/1qDEniRICVkqeFADZHvT9pBHmqG69CvIV/view?usp=sharing",
     "type": "framework",
     "title": "VERIFY Framework",
-    "placeholder": false
+    "placeholder": false,
+    "image": "assets/frameworks/verify-framework.webp"
   },
   {
     "drive": "https://drive.google.com/file/d/13EWgR-byUQ9C-Ox-jwiFhsZIWEn_mwtn/view?usp=sharing",
     "type": "framework",
     "title": "LENS-CRAFT Framework",
-    "placeholder": false
+    "placeholder": false,
+    "image": "assets/frameworks/lens-craft-framework.webp"
   },
   {
     "type": "lecture",

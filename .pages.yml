@@ -146,7 +146,7 @@ content:
     options:
       media: content_images
       path: assets/img/content
-    description: 'Secondary option: upload an image instead of using Drive, or a cover picture for a podcast or video. If both are set, the uploaded image is shown on the card.'
+    description: 'Secondary option: upload an image instead of using Drive, or a cover picture for a podcast or video. For a framework, upload its image here: the uploaded image is shown on the card and in the larger view, instead of the Drive thumbnail. If both are set, the uploaded image is shown on the card.'
   - name: pages
     label: Number of pages (PDF cartoons, optional)
     type: number
