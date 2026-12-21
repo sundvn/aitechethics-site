@@ -9,18 +9,20 @@
     "placeholder": true
   },
   {
-    "type": "meme",
+    "type": "image",
     "title": "Placeholder meme title",
     "date": "Month Year",
     "image": "/assets/img/content/PLACEHOLDER-meme.png",
-    "placeholder": true
+    "placeholder": true,
+    "tag": "Meme"
   },
   {
-    "type": "cartoon",
+    "type": "image",
     "title": "Placeholder cartoon title",
     "date": "Month Year",
     "description": "Placeholder description.",
     "drive": "https://drive.google.com/file/d/PLACEHOLDER_FILE_ID_2/view?usp=sharing",
-    "placeholder": true
+    "placeholder": true,
+    "tag": "Cartoon"
   }
 ]

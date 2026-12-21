@@ -28,12 +28,12 @@ window.SITE_INDEX = [
 "k": "Page",
 "t": "LinkedIn posts",
 "d": "Selected posts from LinkedIn",
-"u": "linkedin.html"
+"u": "content.html#linkedin"
 },
 {
 "k": "Page",
 "t": "Content",
-"d": "Presentations, memes, cartoons and other work",
+"d": "Images, videos, presentations, podcasts and LinkedIn posts",
 "u": "content.html"
 },
 {

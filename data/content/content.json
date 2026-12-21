@@ -11,12 +11,12 @@
   },
   {
     "id": "content-3",
-    "label": "p .lede: Presentations, memes, cartoons and other work, in one place.",
-    "html": "Presentations, memes, cartoons and other work, in one place."
+    "label": "p .lede: Images, videos, presentations, podcasts and LinkedIn posts, in one place.",
+    "html": "Images, videos, presentations, podcasts and LinkedIn posts, in one place."
   },
   {
     "id": "content-4",
-    "label": "span: Nothing added yet. Presentations, memes and cartoons will appear here.",
-    "html": "<strong>Nothing added yet.</strong> Presentations, memes and cartoons will appear here."
+    "label": "span: Nothing added yet. Images, videos, presentations, podcasts and LinkedIn posts will appear here.",
+    "html": "<strong>Nothing added yet.</strong> Images, videos, presentations, podcasts and LinkedIn posts will appear here."
   }
 ]
