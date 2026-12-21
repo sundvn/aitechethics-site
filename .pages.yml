@@ -1,0 +1,303 @@
+media:
+- name: images
+  label: Logos and images
+  input: assets/img
+  output: /assets/img
+  categories:
+  - image
+content:
+- name: site
+  label: Site title and logo
+  type: file
+  path: data/site.json
+  operations:
+    create: false
+    delete: false
+  fields:
+  - name: site_title
+    label: Site title
+    type: string
+    description: Shown in the browser tab on the home page, in the header next to the logo, and after page names on other pages.
+  - name: logo_light
+    label: Logo for light backgrounds
+    type: image
+    description: Blue logo used in the header on light backgrounds.
+  - name: logo_dark
+    label: Logo for dark backgrounds
+    type: image
+    description: Gold logo used in the header on dark backgrounds (home page top, dark mode, Lab pages).
+  - name: linkedin_profile
+    label: LinkedIn profile URL
+    type: string
+    description: Used by the "Follow on LinkedIn" link on the LinkedIn posts page.
+- name: linkedin
+  label: LinkedIn posts
+  type: file
+  path: data/linkedin.json
+  list: true
+  operations:
+    create: false
+    delete: false
+  fields:
+  - name: embed
+    label: Embed URL
+    type: string
+    required: true
+    description: 'On LinkedIn: post''s ⋯ menu > Embed this post > copy the URL inside src="...". It looks like https://www.linkedin.com/embed/feed/update/urn:li:share:1234 or urn:li:activity:1234.'
+  - name: caption
+    label: Caption (optional)
+    type: text
+  - name: placeholder
+    label: Placeholder (hidden on the site)
+    type: boolean
+    description: Leave on only for example entries. Turn it off, or delete the entry, for real posts.
+- name: presentations
+  label: Presentations
+  type: file
+  path: data/presentations.json
+  list: true
+  operations:
+    create: false
+    delete: false
+  fields:
+  - name: title
+    label: Title
+    type: string
+    required: true
+  - name: event
+    label: Event or venue
+    type: string
+  - name: date
+    label: Date
+    type: string
+    description: Free text, for example "March 2026".
+  - name: description
+    label: Description
+    type: text
+  - name: drive
+    label: Google Drive link
+    type: string
+    description: 'Paste the share link from Google Drive, or just the file ID. The file must be shared as ''Anyone with the link: Viewer''.'
+  - name: type
+    label: File type (optional)
+    type: select
+    options:
+      values:
+      - file
+      - slides
+    description: Only needed when you enter a bare file ID for a native Google Slides deck. Choose "slides" in that case.
+  - name: placeholder
+    label: Placeholder (hidden on the site)
+    type: boolean
+    description: Leave on only for example entries. Turn it off for real presentations.
+- name: pages
+  label: Page text
+  type: group
+  items:
+  - name: home_text
+    label: Home page
+    path: data/content/home.json
+    type: file
+    list: true
+    operations:
+      create: false
+      delete: false
+    fields:
+    - name: label
+      label: Where it appears
+      type: string
+      readonly: true
+    - name: html
+      label: Text
+      type: code
+      options:
+        format: html
+      description: Plain text, or text with simple HTML such as <em>, <strong> or <a href="..."> links. Keep any <svg> icons as they are.
+    - name: id
+      label: ID (do not change)
+      type: string
+      readonly: true
+  - name: capabilities_text
+    label: Work with me
+    path: data/content/capabilities.json
+    type: file
+    list: true
+    operations:
+      create: false
+      delete: false
+    fields:
+    - name: label
+      label: Where it appears
+      type: string
+      readonly: true
+    - name: html
+      label: Text
+      type: code
+      options:
+        format: html
+      description: Plain text, or text with simple HTML such as <em>, <strong> or <a href="..."> links. Keep any <svg> icons as they are.
+    - name: id
+      label: ID (do not change)
+      type: string
+      readonly: true
+  - name: record_text
+    label: Record
+    path: data/content/record.json
+    type: file
+    list: true
+    operations:
+      create: false
+      delete: false
+    fields:
+    - name: label
+      label: Where it appears
+      type: string
+      readonly: true
+    - name: html
+      label: Text
+      type: code
+      options:
+        format: html
+      description: Plain text, or text with simple HTML such as <em>, <strong> or <a href="..."> links. Keep any <svg> icons as they are.
+    - name: id
+      label: ID (do not change)
+      type: string
+      readonly: true
+  - name: contact_text
+    label: Contact
+    path: data/content/contact.json
+    type: file
+    list: true
+    operations:
+      create: false
+      delete: false
+    fields:
+    - name: label
+      label: Where it appears
+      type: string
+      readonly: true
+    - name: html
+      label: Text
+      type: code
+      options:
+        format: html
+      description: Plain text, or text with simple HTML such as <em>, <strong> or <a href="..."> links. Keep any <svg> icons as they are.
+    - name: id
+      label: ID (do not change)
+      type: string
+      readonly: true
+  - name: linkedin_text
+    label: LinkedIn page
+    path: data/content/linkedin.json
+    type: file
+    list: true
+    operations:
+      create: false
+      delete: false
+    fields:
+    - name: label
+      label: Where it appears
+      type: string
+      readonly: true
+    - name: html
+      label: Text
+      type: code
+      options:
+        format: html
+      description: Plain text, or text with simple HTML such as <em>, <strong> or <a href="..."> links. Keep any <svg> icons as they are.
+    - name: id
+      label: ID (do not change)
+      type: string
+      readonly: true
+  - name: presentations_text
+    label: Presentations page
+    path: data/content/presentations.json
+    type: file
+    list: true
+    operations:
+      create: false
+      delete: false
+    fields:
+    - name: label
+      label: Where it appears
+      type: string
+      readonly: true
+    - name: html
+      label: Text
+      type: code
+      options:
+        format: html
+      description: Plain text, or text with simple HTML such as <em>, <strong> or <a href="..."> links. Keep any <svg> icons as they are.
+    - name: id
+      label: ID (do not change)
+      type: string
+      readonly: true
+  - name: lab_text
+    label: EXPLORE Lab
+    path: data/content/lab.json
+    type: file
+    list: true
+    operations:
+      create: false
+      delete: false
+    fields:
+    - name: label
+      label: Where it appears
+      type: string
+      readonly: true
+    - name: html
+      label: Text
+      type: code
+      options:
+        format: html
+      description: Plain text, or text with simple HTML such as <em>, <strong> or <a href="..."> links. Keep any <svg> icons as they are.
+    - name: id
+      label: ID (do not change)
+      type: string
+      readonly: true
+  - name: lab_research_text
+    label: Lab papers and patents
+    path: data/content/lab-research.json
+    type: file
+    list: true
+    operations:
+      create: false
+      delete: false
+    fields:
+    - name: label
+      label: Where it appears
+      type: string
+      readonly: true
+    - name: html
+      label: Text
+      type: code
+      options:
+        format: html
+      description: Plain text, or text with simple HTML such as <em>, <strong> or <a href="..."> links. Keep any <svg> icons as they are.
+    - name: id
+      label: ID (do not change)
+      type: string
+      readonly: true
+  - name: not_found_text
+    label: Page not found
+    path: data/content/not-found.json
+    type: file
+    list: true
+    operations:
+      create: false
+      delete: false
+    fields:
+    - name: label
+      label: Where it appears
+      type: string
+      readonly: true
+    - name: html
+      label: Text
+      type: code
+      options:
+        format: html
+      description: Plain text, or text with simple HTML such as <em>, <strong> or <a href="..."> links. Keep any <svg> icons as they are.
+    - name: id
+      label: ID (do not change)
+      type: string
+      readonly: true

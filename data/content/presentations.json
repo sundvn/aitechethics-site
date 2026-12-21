@@ -1,0 +1,22 @@
+[
+  {
+    "id": "presentations-1",
+    "label": "p .crumb: Sundar / Presentations",
+    "html": "<a href=\"index.html\">Sundar</a><span>/</span><span>Presentations</span>"
+  },
+  {
+    "id": "presentations-2",
+    "label": "h1 .display: Presentations.",
+    "html": "Presentations."
+  },
+  {
+    "id": "presentations-3",
+    "label": "p .lede: Selected decks from talks, panels and workshops.",
+    "html": "Selected decks from talks, panels and workshops."
+  },
+  {
+    "id": "presentations-4",
+    "label": "span: No presentations added yet. Selected decks will appear here",
+    "html": "<strong>No presentations added yet.</strong> Selected decks will appear here."
+  }
+]

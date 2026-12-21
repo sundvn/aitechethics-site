@@ -1,0 +1,11 @@
+[
+  {
+    "embed": "https://www.linkedin.com/embed/feed/update/urn:li:share:PLACEHOLDER_POST_ID_1",
+    "caption": "Placeholder caption (optional)",
+    "placeholder": true
+  },
+  {
+    "embed": "https://www.linkedin.com/embed/feed/update/urn:li:activity:PLACEHOLDER_POST_ID_2",
+    "placeholder": true
+  }
+]

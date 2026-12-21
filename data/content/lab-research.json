@@ -1,0 +1,1387 @@
+[
+  {
+    "id": "lab-research-1",
+    "label": "p .crumb: The EXPLORE Lab/Papers and patents",
+    "html": "<a href=\"index.html\">The EXPLORE Lab</a><span>/</span><span>Papers and patents</span>"
+  },
+  {
+    "id": "lab-research-2",
+    "label": "h1 .display: Everything, in one place.",
+    "html": "Everything, in one place."
+  },
+  {
+    "id": "lab-research-3",
+    "label": "p .lede: Every paper, chapter and preprint, and every patent applicat",
+    "html": "Every paper, chapter and preprint, and every patent application, grouped by topic. Sundaraparipurnan Narayanan is an author on all of them; names of Lab members link to their profiles."
+  },
+  {
+    "id": "lab-research-4",
+    "label": "div: Papers29",
+    "html": "<span>Papers</span><b>29</b>"
+  },
+  {
+    "id": "lab-research-5",
+    "label": "div: Workshop11",
+    "html": "<span>Workshop</span><b>11</b>"
+  },
+  {
+    "id": "lab-research-6",
+    "label": "div: NeurIPS 202605",
+    "html": "<span>NeurIPS 2026</span><b>05</b>"
+  },
+  {
+    "id": "lab-research-7",
+    "label": "div: Chapters03",
+    "html": "<span>Chapters</span><b>03</b>"
+  },
+  {
+    "id": "lab-research-8",
+    "label": "div: Patents14",
+    "html": "<span>Patents</span><b>14</b>"
+  },
+  {
+    "id": "lab-research-9",
+    "label": "div: With FairPatterns07",
+    "html": "<span>With FairPatterns</span><b>07</b>"
+  },
+  {
+    "id": "lab-research-10",
+    "label": "div: UpdatedDecember 2026",
+    "html": "<span>Updated</span><b class=\"s\">December 2026</b>"
+  },
+  {
+    "id": "lab-research-11",
+    "label": "div .shell.subnav__in: PapersAgentic AI governanceConsumer protection and deceptive",
+    "html": "<a href=\"#papers\">Papers</a><a href=\"#papers-agentic\">Agentic AI governance</a><a href=\"#papers-consumer\">Consumer protection and deceptive design</a><a href=\"#papers-legal\">Legal evaluation and privacy</a><a href=\"#papers-science\">Scientific, bio and healthcare AI</a><a href=\"#papers-risk\">Risk, compliance and responsible AI</a><a href=\"#papers-fairness\">Fairness and AutoML</a><a href=\"#patents\">Patents</a><a href=\"#essays\">Essays</a>"
+  },
+  {
+    "id": "lab-research-12",
+    "label": "p .label: Papers",
+    "html": "Papers"
+  },
+  {
+    "id": "lab-research-13",
+    "label": "h2 .h2: Stacked by topic, newest first.",
+    "html": "Stacked by topic, newest first."
+  },
+  {
+    "id": "lab-research-14",
+    "label": "p .deck: Selected marks a paper accepted at a 2026 workshop. Links go",
+    "html": "Selected marks a paper accepted at a 2026 workshop. Links go to arXiv, SSRN, Zenodo, the publisher or Google Scholar."
+  },
+  {
+    "id": "lab-research-15",
+    "label": "a .arrow-link: Google Scholar profile",
+    "html": "Google Scholar profile <svg class=\"icon\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg>"
+  },
+  {
+    "id": "lab-research-16",
+    "label": "button .chip: All 29",
+    "html": "All <span class=\"n\">29</span>"
+  },
+  {
+    "id": "lab-research-17",
+    "label": "button .chip: Workshop papers 11",
+    "html": "Workshop papers <span class=\"n\">11</span>"
+  },
+  {
+    "id": "lab-research-18",
+    "label": "button .chip: Book chapters 3",
+    "html": "Book chapters <span class=\"n\">3</span>"
+  },
+  {
+    "id": "lab-research-19",
+    "label": "button .chip: Preprints 13",
+    "html": "Preprints <span class=\"n\">13</span>"
+  },
+  {
+    "id": "lab-research-20",
+    "label": "button .chip: Doctoral thesiss 1",
+    "html": "Doctoral thesiss <span class=\"n\">1</span>"
+  },
+  {
+    "id": "lab-research-21",
+    "label": "button .chip: Journal articles 1",
+    "html": "Journal articles <span class=\"n\">1</span>"
+  },
+  {
+    "id": "lab-research-22",
+    "label": "span .small: Showing 29 of 29",
+    "html": "Showing 29 of 29"
+  },
+  {
+    "id": "lab-research-23",
+    "label": "h3: Agentic AI governance",
+    "html": "Agentic AI governance"
+  },
+  {
+    "id": "lab-research-24",
+    "label": "p: Tool use, observability, memory, reasoning and silent failur",
+    "html": "Tool use, observability, memory, reasoning and silent failure in autonomous agents."
+  },
+  {
+    "id": "lab-research-25",
+    "label": "span .mono: 3 papers",
+    "html": "3 papers"
+  },
+  {
+    "id": "lab-research-26",
+    "label": "span .pub__y: 2026",
+    "html": "2026"
+  },
+  {
+    "id": "lab-research-27",
+    "label": "p .pub__t: When Code Works but the License Doesn't: Evaluating License ",
+    "html": "When Code Works but the License Doesn&#x27;t: Evaluating License Constraint Handling in Coding Agents"
+  },
+  {
+    "id": "lab-research-28",
+    "label": "p .pub__v: Selected Workshop paper. NeurIPS 2026 VeriCodeGen workshop",
+    "html": "<span class=\"pill sel\">Selected</span> Workshop paper. NeurIPS 2026 VeriCodeGen workshop"
+  },
+  {
+    "id": "lab-research-29",
+    "label": "p .pub__a: Sundaraparipurnan Narayanan, Sandeep Vishwakarma",
+    "html": "<b>Sundaraparipurnan Narayanan</b>, <a class=\"au\" href=\"../lab/index.html#p-sandeep-vishwakarma\">Sandeep Vishwakarma</a>"
+  },
+  {
+    "id": "lab-research-30",
+    "label": "a .pub__go: Read",
+    "html": "Read <svg class=\"icon\" aria-hidden=\"true\"><use href=\"#i-out\"/></svg>"
+  },
+  {
+    "id": "lab-research-31",
+    "label": "span .pub__y: 2026",
+    "html": "2026"
+  },
+  {
+    "id": "lab-research-32",
+    "label": "p .pub__t: Silent Failures in Agent-Tool Interaction: An Audit of ToolU",
+    "html": "Silent Failures in Agent-Tool Interaction: An Audit of ToolUniverse"
+  },
+  {
+    "id": "lab-research-33",
+    "label": "p .pub__v: Selected Workshop paper. NeurIPS 2026 GenAI4Health and Agent",
+    "html": "<span class=\"pill sel\">Selected</span> Workshop paper. NeurIPS 2026 GenAI4Health and AgenticLS workshops"
+  },
+  {
+    "id": "lab-research-34",
+    "label": "p .pub__a: Devansh Singh, Shreya Gopalan, Sundaraparipurnan Narayanan",
+    "html": "<a class=\"au\" href=\"../lab/index.html#p-devansh-singh\">Devansh Singh</a>, <a class=\"au\" href=\"../lab/index.html#p-shreya-gopalan\">Shreya Gopalan</a>, <b>Sundaraparipurnan Narayanan</b>"
+  },
+  {
+    "id": "lab-research-35",
+    "label": "a .pub__go: Read",
+    "html": "Read <svg class=\"icon\" aria-hidden=\"true\"><use href=\"#i-out\"/></svg>"
+  },
+  {
+    "id": "lab-research-36",
+    "label": "span .pub__y: 2026",
+    "html": "2026"
+  },
+  {
+    "id": "lab-research-37",
+    "label": "p .pub__t: From Agent Traces to Behavioral Evidence: Benchmarking Obser",
+    "html": "From Agent Traces to Behavioral Evidence: Benchmarking Observability Across Five Coding Agents"
+  },
+  {
+    "id": "lab-research-38",
+    "label": "p .pub__v: Selected Workshop paper. NeurIPS 2026 IAB workshop",
+    "html": "<span class=\"pill sel\">Selected</span> Workshop paper. NeurIPS 2026 IAB workshop"
+  },
+  {
+    "id": "lab-research-39",
+    "label": "p .pub__a: Purvi Jain, Malhar Shinde, Sundaraparipurnan Narayanan",
+    "html": "<a class=\"au\" href=\"../lab/index.html#p-purvi-jain\">Purvi Jain</a>, Malhar Shinde, <b>Sundaraparipurnan Narayanan</b>"
+  },
+  {
+    "id": "lab-research-40",
+    "label": "a .pub__go: Read",
+    "html": "Read <svg class=\"icon\" aria-hidden=\"true\"><use href=\"#i-out\"/></svg>"
+  },
+  {
+    "id": "lab-research-41",
+    "label": "h3: Consumer protection and deceptive design",
+    "html": "Consumer protection and deceptive design"
+  },
+  {
+    "id": "lab-research-42",
+    "label": "p: Dark patterns, consent, manipulative interfaces and unfair p",
+    "html": "Dark patterns, consent, manipulative interfaces and unfair practices."
+  },
+  {
+    "id": "lab-research-43",
+    "label": "span .mono: 4 papers",
+    "html": "4 papers"
+  },
+  {
+    "id": "lab-research-44",
+    "label": "span .pub__y: 2026",
+    "html": "2026"
+  },
+  {
+    "id": "lab-research-45",
+    "label": "p .pub__t: From Design Specification to Manipulative UI: Auditing Speci",
+    "html": "From Design Specification to Manipulative UI: Auditing Specification-to-Behavior Failures in Agentic UI Generation"
+  },
+  {
+    "id": "lab-research-46",
+    "label": "p .pub__v: Selected Workshop paper. NeurIPS 2026 AI4GOOD workshop",
+    "html": "<span class=\"pill sel\">Selected</span> Workshop paper. NeurIPS 2026 AI4GOOD workshop"
+  },
+  {
+    "id": "lab-research-47",
+    "label": "p .pub__a: Purvi Jain, Sandeep Vishwakarma, Sundaraparipurnan Narayanan",
+    "html": "<a class=\"au\" href=\"../lab/index.html#p-purvi-jain\">Purvi Jain</a>, <a class=\"au\" href=\"../lab/index.html#p-sandeep-vishwakarma\">Sandeep Vishwakarma</a>, <b>Sundaraparipurnan Narayanan</b>"
+  },
+  {
+    "id": "lab-research-48",
+    "label": "a .pub__go: Read",
+    "html": "Read <svg class=\"icon\" aria-hidden=\"true\"><use href=\"#i-out\"/></svg>"
+  },
+  {
+    "id": "lab-research-49",
+    "label": "span .pub__y: 2026",
+    "html": "2026"
+  },
+  {
+    "id": "lab-research-50",
+    "label": "p .pub__t: Bias and Discrimination in the Agentic Web and How Project N",
+    "html": "Bias and Discrimination in the Agentic Web and How Project NANDA Can Support Mitigation"
+  },
+  {
+    "id": "lab-research-51",
+    "label": "p .pub__v: Workshop paper. ICML 2026, Second Workshop on Agents in the ",
+    "html": "Workshop paper. ICML 2026, Second Workshop on Agents in the Wild"
+  },
+  {
+    "id": "lab-research-52",
+    "label": "p .pub__a: Sundaraparipurnan Narayanan",
+    "html": "<b>Sundaraparipurnan Narayanan</b>"
+  },
+  {
+    "id": "lab-research-53",
+    "label": "a .pub__go: Read",
+    "html": "Read <svg class=\"icon\" aria-hidden=\"true\"><use href=\"#i-out\"/></svg>"
+  },
+  {
+    "id": "lab-research-54",
+    "label": "span .pub__y: 2024",
+    "html": "2024"
+  },
+  {
+    "id": "lab-research-55",
+    "label": "p .pub__t: Decoding the Digital Fine Print: Navigating the Potholes in ",
+    "html": "Decoding the Digital Fine Print: Navigating the Potholes in Terms of Service of GenAI Tools"
+  },
+  {
+    "id": "lab-research-56",
+    "label": "p .pub__v: Preprint. Preprint, arXiv",
+    "html": "Preprint. Preprint, arXiv"
+  },
+  {
+    "id": "lab-research-57",
+    "label": "p .pub__a: Sundaraparipurnan Narayanan",
+    "html": "<b>Sundaraparipurnan Narayanan</b>"
+  },
+  {
+    "id": "lab-research-58",
+    "label": "a .pub__go: Read",
+    "html": "Read <svg class=\"icon\" aria-hidden=\"true\"><use href=\"#i-out\"/></svg>"
+  },
+  {
+    "id": "lab-research-59",
+    "label": "span .pub__y: 2022",
+    "html": "2022"
+  },
+  {
+    "id": "lab-research-60",
+    "label": "p .pub__t: Mind Control: Privacy, Age-Appropriateness, Deceptive Design",
+    "html": "Mind Control: Privacy, Age-Appropriateness, Deceptive Design Patterns and Other Ethical Issues in Apps Used by Adolescents"
+  },
+  {
+    "id": "lab-research-61",
+    "label": "p .pub__v: Preprint. Funded by the Notre Dame Tech Ethics Lab",
+    "html": "Preprint. Funded by the Notre Dame Tech Ethics Lab"
+  },
+  {
+    "id": "lab-research-62",
+    "label": "p .pub__a: Sundaraparipurnan Narayanan",
+    "html": "<b>Sundaraparipurnan Narayanan</b>"
+  },
+  {
+    "id": "lab-research-63",
+    "label": "a .pub__go: Read",
+    "html": "Read <svg class=\"icon\" aria-hidden=\"true\"><use href=\"#i-out\"/></svg>"
+  },
+  {
+    "id": "lab-research-64",
+    "label": "h3: Legal evaluation and privacy",
+    "html": "Legal evaluation and privacy"
+  },
+  {
+    "id": "lab-research-65",
+    "label": "p: Legal clause generation, evidentiary use, de-identification ",
+    "html": "Legal clause generation, evidentiary use, de-identification and PII masking."
+  },
+  {
+    "id": "lab-research-66",
+    "label": "span .mono: 3 papers",
+    "html": "3 papers"
+  },
+  {
+    "id": "lab-research-67",
+    "label": "span .pub__y: 2026",
+    "html": "2026"
+  },
+  {
+    "id": "lab-research-68",
+    "label": "p .pub__t: Beyond Accuracy and Surface Fluency: Risk-Sensitive Evaluati",
+    "html": "Beyond Accuracy and Surface Fluency: Risk-Sensitive Evaluation of LLMs for Legal Clause Generation"
+  },
+  {
+    "id": "lab-research-69",
+    "label": "p .pub__v: Workshop paper. ICML 2026 AI for Law workshop",
+    "html": "Workshop paper. ICML 2026 AI for Law workshop"
+  },
+  {
+    "id": "lab-research-70",
+    "label": "p .pub__a: Devansh Singh, Sundaraparipurnan Narayanan",
+    "html": "<a class=\"au\" href=\"../lab/index.html#p-devansh-singh\">Devansh Singh</a>, <b>Sundaraparipurnan Narayanan</b>"
+  },
+  {
+    "id": "lab-research-71",
+    "label": "a .pub__go: Read",
+    "html": "Read <svg class=\"icon\" aria-hidden=\"true\"><use href=\"#i-out\"/></svg>"
+  },
+  {
+    "id": "lab-research-72",
+    "label": "span .pub__y: 2026",
+    "html": "2026"
+  },
+  {
+    "id": "lab-research-73",
+    "label": "p .pub__t: Beyond Accuracy: Evaluating LLMs for Evidentiary Use in Lega",
+    "html": "Beyond Accuracy: Evaluating LLMs for Evidentiary Use in Legal Contexts"
+  },
+  {
+    "id": "lab-research-74",
+    "label": "p .pub__v: Book chapter. Chapter in Artificial Intelligence and Legal E",
+    "html": "Book chapter. Chapter in Artificial Intelligence and Legal Evidence: The Indian Policy and Perspective (Routledge)"
+  },
+  {
+    "id": "lab-research-75",
+    "label": "p .pub__a: Sundaraparipurnan Narayanan, Marie Potel, V Mithal",
+    "html": "<b>Sundaraparipurnan Narayanan</b>, Marie Potel, V Mithal"
+  },
+  {
+    "id": "lab-research-76",
+    "label": "a .pub__go: Read",
+    "html": "Read <svg class=\"icon\" aria-hidden=\"true\"><use href=\"#i-out\"/></svg>"
+  },
+  {
+    "id": "lab-research-77",
+    "label": "span .pub__y: 2025",
+    "html": "2025"
+  },
+  {
+    "id": "lab-research-78",
+    "label": "p .pub__t: Unmasking the Reality of PII Masking Models: Performance Gap",
+    "html": "Unmasking the Reality of PII Masking Models: Performance Gaps and the Call for Accountability"
+  },
+  {
+    "id": "lab-research-79",
+    "label": "p .pub__v: Preprint. Preprint, arXiv",
+    "html": "Preprint. Preprint, arXiv"
+  },
+  {
+    "id": "lab-research-80",
+    "label": "p .pub__a: Devansh Singh, Sundaraparipurnan Narayanan",
+    "html": "<a class=\"au\" href=\"../lab/index.html#p-devansh-singh\">Devansh Singh</a>, <b>Sundaraparipurnan Narayanan</b>"
+  },
+  {
+    "id": "lab-research-81",
+    "label": "a .pub__go: Read",
+    "html": "Read <svg class=\"icon\" aria-hidden=\"true\"><use href=\"#i-out\"/></svg>"
+  },
+  {
+    "id": "lab-research-82",
+    "label": "h3: Scientific, bio and healthcare AI",
+    "html": "Scientific, bio and healthcare AI"
+  },
+  {
+    "id": "lab-research-83",
+    "label": "p: Protein structure prediction, biological workflows and medic",
+    "html": "Protein structure prediction, biological workflows and medical GenAI."
+  },
+  {
+    "id": "lab-research-84",
+    "label": "span .mono: 6 papers",
+    "html": "6 papers"
+  },
+  {
+    "id": "lab-research-85",
+    "label": "span .pub__y: 2026",
+    "html": "2026"
+  },
+  {
+    "id": "lab-research-86",
+    "label": "p .pub__t: From Measurement to Confidence: Interpreting Structure Quali",
+    "html": "From Measurement to Confidence: Interpreting Structure Quality Metrics for Predicted Structures Without Experimental Ground Truth"
+  },
+  {
+    "id": "lab-research-87",
+    "label": "p .pub__v: Selected Workshop paper. NeurIPS 2026 ICBINB-BIO workshop",
+    "html": "<span class=\"pill sel\">Selected</span> Workshop paper. NeurIPS 2026 ICBINB-BIO workshop"
+  },
+  {
+    "id": "lab-research-88",
+    "label": "p .pub__a: Shreya Gopalan, Devansh Singh, Sundaraparipurnan Narayanan",
+    "html": "<a class=\"au\" href=\"../lab/index.html#p-shreya-gopalan\">Shreya Gopalan</a>, <a class=\"au\" href=\"../lab/index.html#p-devansh-singh\">Devansh Singh</a>, <b>Sundaraparipurnan Narayanan</b>"
+  },
+  {
+    "id": "lab-research-89",
+    "label": "a .pub__go: Read",
+    "html": "Read <svg class=\"icon\" aria-hidden=\"true\"><use href=\"#i-out\"/></svg>"
+  },
+  {
+    "id": "lab-research-90",
+    "label": "span .pub__y: 2026",
+    "html": "2026"
+  },
+  {
+    "id": "lab-research-91",
+    "label": "p .pub__t: Structural Validation for Protein Complexes: Homodimers Reve",
+    "html": "Structural Validation for Protein Complexes: Homodimers Reveal the Next Challenge in Predicted Protein Structure Evaluation"
+  },
+  {
+    "id": "lab-research-92",
+    "label": "p .pub__v: Preprint. Preprint, SSRN",
+    "html": "Preprint. Preprint, SSRN"
+  },
+  {
+    "id": "lab-research-93",
+    "label": "p .pub__a: Shreya Gopalan, Devansh Singh, Sundaraparipurnan Narayanan",
+    "html": "<a class=\"au\" href=\"../lab/index.html#p-shreya-gopalan\">Shreya Gopalan</a>, <a class=\"au\" href=\"../lab/index.html#p-devansh-singh\">Devansh Singh</a>, <b>Sundaraparipurnan Narayanan</b>"
+  },
+  {
+    "id": "lab-research-94",
+    "label": "a .pub__go: Read",
+    "html": "Read <svg class=\"icon\" aria-hidden=\"true\"><use href=\"#i-out\"/></svg>"
+  },
+  {
+    "id": "lab-research-95",
+    "label": "span .pub__y: 2026",
+    "html": "2026"
+  },
+  {
+    "id": "lab-research-96",
+    "label": "p .pub__t: Verification Debt in Automated Biological Research Workflows",
+    "html": "Verification Debt in Automated Biological Research Workflows: A Proof-of-Concept"
+  },
+  {
+    "id": "lab-research-97",
+    "label": "p .pub__v: Preprint. Preprint, bioRxiv",
+    "html": "Preprint. Preprint, bioRxiv"
+  },
+  {
+    "id": "lab-research-98",
+    "label": "p .pub__a: Shreya Gopalan, Sundaraparipurnan Narayanan",
+    "html": "<a class=\"au\" href=\"../lab/index.html#p-shreya-gopalan\">Shreya Gopalan</a>, <b>Sundaraparipurnan Narayanan</b>"
+  },
+  {
+    "id": "lab-research-99",
+    "label": "a .pub__go: Read",
+    "html": "Read <svg class=\"icon\" aria-hidden=\"true\"><use href=\"#i-out\"/></svg>"
+  },
+  {
+    "id": "lab-research-100",
+    "label": "span .pub__y: 2025",
+    "html": "2025"
+  },
+  {
+    "id": "lab-research-101",
+    "label": "p .pub__t: Hallucinations in AlphaFold3 for Intrinsically Disordered Pr",
+    "html": "Hallucinations in AlphaFold3 for Intrinsically Disordered Proteins with Disorder in Biological Process Residues"
+  },
+  {
+    "id": "lab-research-102",
+    "label": "p .pub__v: Preprint. Preprint, arXiv",
+    "html": "Preprint. Preprint, arXiv"
+  },
+  {
+    "id": "lab-research-103",
+    "label": "p .pub__a: Shreya Gopalan, Sundaraparipurnan Narayanan",
+    "html": "<a class=\"au\" href=\"../lab/index.html#p-shreya-gopalan\">Shreya Gopalan</a>, <b>Sundaraparipurnan Narayanan</b>"
+  },
+  {
+    "id": "lab-research-104",
+    "label": "a .pub__go: Read",
+    "html": "Read <svg class=\"icon\" aria-hidden=\"true\"><use href=\"#i-out\"/></svg>"
+  },
+  {
+    "id": "lab-research-105",
+    "label": "span .pub__y: 2025",
+    "html": "2025"
+  },
+  {
+    "id": "lab-research-106",
+    "label": "p .pub__t: The Changing Dynamics of Policy and Governance for AI Use in",
+    "html": "The Changing Dynamics of Policy and Governance for AI Use in Healthcare"
+  },
+  {
+    "id": "lab-research-107",
+    "label": "p .pub__v: Preprint. Preprint, SSRN",
+    "html": "Preprint. Preprint, SSRN"
+  },
+  {
+    "id": "lab-research-108",
+    "label": "p .pub__a: Sundaraparipurnan Narayanan, Shreya Gopalan",
+    "html": "<b>Sundaraparipurnan Narayanan</b>, <a class=\"au\" href=\"../lab/index.html#p-shreya-gopalan\">Shreya Gopalan</a>"
+  },
+  {
+    "id": "lab-research-109",
+    "label": "a .pub__go: Read",
+    "html": "Read <svg class=\"icon\" aria-hidden=\"true\"><use href=\"#i-out\"/></svg>"
+  },
+  {
+    "id": "lab-research-110",
+    "label": "span .pub__y: 2023",
+    "html": "2023"
+  },
+  {
+    "id": "lab-research-111",
+    "label": "p .pub__t: On the Notion of Hallucinations from the Lens of Bias and Va",
+    "html": "On the Notion of Hallucinations from the Lens of Bias and Validity in Synthetic CXR Images"
+  },
+  {
+    "id": "lab-research-112",
+    "label": "p .pub__v: Workshop paper. NeurIPS 2023, Medical Imaging Meets NeurIPS ",
+    "html": "Workshop paper. NeurIPS 2023, Medical Imaging Meets NeurIPS workshop"
+  },
+  {
+    "id": "lab-research-113",
+    "label": "p .pub__a: Gauri Bhardwaj, Yuvaraj Govindarajulu, Sundaraparipurnan Nar",
+    "html": "Gauri Bhardwaj, Yuvaraj Govindarajulu, <b>Sundaraparipurnan Narayanan</b>, Pavan Kulkarni, Manojkumar Parmar"
+  },
+  {
+    "id": "lab-research-114",
+    "label": "a .pub__go: Read",
+    "html": "Read <svg class=\"icon\" aria-hidden=\"true\"><use href=\"#i-out\"/></svg>"
+  },
+  {
+    "id": "lab-research-115",
+    "label": "h3: Risk, compliance and responsible AI",
+    "html": "Risk, compliance and responsible AI"
+  },
+  {
+    "id": "lab-research-116",
+    "label": "p: Risk engines, liability, terms of service, data ethics and r",
+    "html": "Risk engines, liability, terms of service, data ethics and responsible business."
+  },
+  {
+    "id": "lab-research-117",
+    "label": "span .mono: 8 papers",
+    "html": "8 papers"
+  },
+  {
+    "id": "lab-research-118",
+    "label": "span .pub__y: 2026",
+    "html": "2026"
+  },
+  {
+    "id": "lab-research-119",
+    "label": "p .pub__t: AI Alignment for Downstream Applications of Large Language M",
+    "html": "AI Alignment for Downstream Applications of Large Language Models: A Policy Perspective"
+  },
+  {
+    "id": "lab-research-120",
+    "label": "p .pub__v: Book chapter. Springer book chapter",
+    "html": "Book chapter. Springer book chapter"
+  },
+  {
+    "id": "lab-research-121",
+    "label": "span .pub__go.pub__go--off: Link to come",
+    "html": "Link to come"
+  },
+  {
+    "id": "lab-research-122",
+    "label": "span .pub__y: 2024",
+    "html": "2024"
+  },
+  {
+    "id": "lab-research-123",
+    "label": "p .pub__t: GUARD-D-LLM: An LLM-Based Risk Assessment Engine for the Dow",
+    "html": "GUARD-D-LLM: An LLM-Based Risk Assessment Engine for the Downstream Uses of LLMs"
+  },
+  {
+    "id": "lab-research-124",
+    "label": "p .pub__v: Preprint. Preprint, arXiv",
+    "html": "Preprint. Preprint, arXiv"
+  },
+  {
+    "id": "lab-research-125",
+    "label": "p .pub__a: Sundaraparipurnan Narayanan, Sandeep Vishwakarma",
+    "html": "<b>Sundaraparipurnan Narayanan</b>, <a class=\"au\" href=\"../lab/index.html#p-sandeep-vishwakarma\">Sandeep Vishwakarma</a>"
+  },
+  {
+    "id": "lab-research-126",
+    "label": "a .pub__go: Read",
+    "html": "Read <svg class=\"icon\" aria-hidden=\"true\"><use href=\"#i-out\"/></svg>"
+  },
+  {
+    "id": "lab-research-127",
+    "label": "span .pub__y: 2023",
+    "html": "2023"
+  },
+  {
+    "id": "lab-research-128",
+    "label": "p .pub__t: A Risk-Based Approach to Assessing Liability Risk for AI-Dri",
+    "html": "A Risk-Based Approach to Assessing Liability Risk for AI-Driven Harms Considering EU Liability Directive"
+  },
+  {
+    "id": "lab-research-129",
+    "label": "p .pub__v: Preprint. Preprint, arXiv",
+    "html": "Preprint. Preprint, arXiv"
+  },
+  {
+    "id": "lab-research-130",
+    "label": "p .pub__a: Sundaraparipurnan Narayanan, Mark Potkewitz",
+    "html": "<b>Sundaraparipurnan Narayanan</b>, Mark Potkewitz"
+  },
+  {
+    "id": "lab-research-131",
+    "label": "a .pub__go: Read",
+    "html": "Read <svg class=\"icon\" aria-hidden=\"true\"><use href=\"#i-out\"/></svg>"
+  },
+  {
+    "id": "lab-research-132",
+    "label": "span .pub__y: 2023",
+    "html": "2023"
+  },
+  {
+    "id": "lab-research-133",
+    "label": "p .pub__t: Developing Responsible AI Business Model",
+    "html": "Developing Responsible AI Business Model"
+  },
+  {
+    "id": "lab-research-134",
+    "label": "p .pub__v: Book chapter. Springer chapter in Responsible Artificial Int",
+    "html": "Book chapter. Springer chapter in Responsible Artificial Intelligence: Challenges for Sustainable Management"
+  },
+  {
+    "id": "lab-research-135",
+    "label": "p .pub__a: Sundaraparipurnan Narayanan",
+    "html": "<b>Sundaraparipurnan Narayanan</b>"
+  },
+  {
+    "id": "lab-research-136",
+    "label": "a .pub__go: Read",
+    "html": "Read <svg class=\"icon\" aria-hidden=\"true\"><use href=\"#i-out\"/></svg>"
+  },
+  {
+    "id": "lab-research-137",
+    "label": "span .pub__y: 2023",
+    "html": "2023"
+  },
+  {
+    "id": "lab-research-138",
+    "label": "p .pub__t: Linguistic Colonialism in the Age of Large Language Models: ",
+    "html": "Linguistic Colonialism in the Age of Large Language Models: A Need for Diverse and Inclusive Regional Language Considerations"
+  },
+  {
+    "id": "lab-research-139",
+    "label": "p .pub__v: Workshop paper. NeurIPS 2023, Global South in AI workshop",
+    "html": "Workshop paper. NeurIPS 2023, Global South in AI workshop"
+  },
+  {
+    "id": "lab-research-140",
+    "label": "p .pub__a: Sundaraparipurnan Narayanan",
+    "html": "<b>Sundaraparipurnan Narayanan</b>"
+  },
+  {
+    "id": "lab-research-141",
+    "label": "span .pub__go.pub__go--off: Link to come",
+    "html": "Link to come"
+  },
+  {
+    "id": "lab-research-142",
+    "label": "span .pub__y: 2022",
+    "html": "2022"
+  },
+  {
+    "id": "lab-research-143",
+    "label": "p .pub__t: Automated Misinformation: Mistranslation of News Feed Using ",
+    "html": "Automated Misinformation: Mistranslation of News Feed Using Multi-Lingual Translation Systems in Facebook"
+  },
+  {
+    "id": "lab-research-144",
+    "label": "p .pub__v: Workshop paper. NeurIPS 2022, Global South in AI workshop",
+    "html": "Workshop paper. NeurIPS 2022, Global South in AI workshop"
+  },
+  {
+    "id": "lab-research-145",
+    "label": "p .pub__a: Sundaraparipurnan Narayanan",
+    "html": "<b>Sundaraparipurnan Narayanan</b>"
+  },
+  {
+    "id": "lab-research-146",
+    "label": "a .pub__go: Read",
+    "html": "Read <svg class=\"icon\" aria-hidden=\"true\"><use href=\"#i-out\"/></svg>"
+  },
+  {
+    "id": "lab-research-147",
+    "label": "span .pub__y: 2020",
+    "html": "2020"
+  },
+  {
+    "id": "lab-research-148",
+    "label": "p .pub__t: Sustainability Principles for Data Ethics: An Explorative Re",
+    "html": "Sustainability Principles for Data Ethics: An Explorative Research"
+  },
+  {
+    "id": "lab-research-149",
+    "label": "p .pub__v: Preprint. Preprint, SSRN",
+    "html": "Preprint. Preprint, SSRN"
+  },
+  {
+    "id": "lab-research-150",
+    "label": "p .pub__a: Sundaraparipurnan Narayanan",
+    "html": "<b>Sundaraparipurnan Narayanan</b>"
+  },
+  {
+    "id": "lab-research-151",
+    "label": "a .pub__go: Read",
+    "html": "Read <svg class=\"icon\" aria-hidden=\"true\"><use href=\"#i-out\"/></svg>"
+  },
+  {
+    "id": "lab-research-152",
+    "label": "span .pub__y: 2020",
+    "html": "2020"
+  },
+  {
+    "id": "lab-research-153",
+    "label": "p .pub__t: Challenges in Fighting Hate Speech, False Propaganda and Abu",
+    "html": "Challenges in Fighting Hate Speech, False Propaganda and Abuse on Twitter in the Indian Context"
+  },
+  {
+    "id": "lab-research-154",
+    "label": "p .pub__v: Preprint. Preprint",
+    "html": "Preprint. Preprint"
+  },
+  {
+    "id": "lab-research-155",
+    "label": "p .pub__a: Sundaraparipurnan Narayanan",
+    "html": "<b>Sundaraparipurnan Narayanan</b>"
+  },
+  {
+    "id": "lab-research-156",
+    "label": "a .pub__go: Read",
+    "html": "Read <svg class=\"icon\" aria-hidden=\"true\"><use href=\"#i-out\"/></svg>"
+  },
+  {
+    "id": "lab-research-157",
+    "label": "h3: Fairness and AutoML",
+    "html": "Fairness and AutoML"
+  },
+  {
+    "id": "lab-research-158",
+    "label": "p: Bias in AutoML tools, fairness trade-offs and the doctoral r",
+    "html": "Bias in AutoML tools, fairness trade-offs and the doctoral research."
+  },
+  {
+    "id": "lab-research-159",
+    "label": "span .mono: 5 papers",
+    "html": "5 papers"
+  },
+  {
+    "id": "lab-research-160",
+    "label": "span .pub__y: 2026",
+    "html": "2026"
+  },
+  {
+    "id": "lab-research-161",
+    "label": "p .pub__t: Designing for Ethical AI: HCI Feature Considerations to Impr",
+    "html": "Designing for Ethical AI: HCI Feature Considerations to Improve Fairness and User Experience in AutoML use for Human Resources"
+  },
+  {
+    "id": "lab-research-162",
+    "label": "p .pub__v: Doctoral thesis. Doctoral thesis, University of Bordeaux",
+    "html": "Doctoral thesis. Doctoral thesis, University of Bordeaux"
+  },
+  {
+    "id": "lab-research-163",
+    "label": "p .pub__a: Sundaraparipurnan Narayanan",
+    "html": "<b>Sundaraparipurnan Narayanan</b>"
+  },
+  {
+    "id": "lab-research-164",
+    "label": "a .pub__go: Read",
+    "html": "Read <svg class=\"icon\" aria-hidden=\"true\"><use href=\"#i-out\"/></svg>"
+  },
+  {
+    "id": "lab-research-165",
+    "label": "span .pub__y: 2023",
+    "html": "2023"
+  },
+  {
+    "id": "lab-research-166",
+    "label": "p .pub__t: Democratize with Care: The Need for Fairness Specific Featur",
+    "html": "Democratize with Care: The Need for Fairness Specific Features in User-Interface Based Open Source AutoML Tools"
+  },
+  {
+    "id": "lab-research-167",
+    "label": "p .pub__v: Workshop paper. NeurIPS 2023 workshop",
+    "html": "Workshop paper. NeurIPS 2023 workshop"
+  },
+  {
+    "id": "lab-research-168",
+    "label": "p .pub__a: Sundaraparipurnan Narayanan",
+    "html": "<b>Sundaraparipurnan Narayanan</b>"
+  },
+  {
+    "id": "lab-research-169",
+    "label": "a .pub__go: Read",
+    "html": "Read <svg class=\"icon\" aria-hidden=\"true\"><use href=\"#i-out\"/></svg>"
+  },
+  {
+    "id": "lab-research-170",
+    "label": "span .pub__y: 2023",
+    "html": "2023"
+  },
+  {
+    "id": "lab-research-171",
+    "label": "p .pub__t: Fairness-Accuracy Tradeoff: Activation Function Choice in a ",
+    "html": "Fairness-Accuracy Tradeoff: Activation Function Choice in a Neural Network"
+  },
+  {
+    "id": "lab-research-172",
+    "label": "p .pub__v: Journal article. AI and Ethics 3 (4), 1423-1432",
+    "html": "Journal article. AI and Ethics 3 (4), 1423-1432"
+  },
+  {
+    "id": "lab-research-173",
+    "label": "p .pub__a: MB McCarthy, Sundaraparipurnan Narayanan",
+    "html": "MB McCarthy, <b>Sundaraparipurnan Narayanan</b>"
+  },
+  {
+    "id": "lab-research-174",
+    "label": "a .pub__go: Read",
+    "html": "Read <svg class=\"icon\" aria-hidden=\"true\"><use href=\"#i-out\"/></svg>"
+  },
+  {
+    "id": "lab-research-175",
+    "label": "p .pub__t: Business Implications of Discrimination Caused by AI-Driven ",
+    "html": "Business Implications of Discrimination Caused by AI-Driven Recruitment Tools, with a Focus on AutoML"
+  },
+  {
+    "id": "lab-research-176",
+    "label": "p .pub__v: Preprint. Preprint, Zenodo",
+    "html": "Preprint. Preprint, Zenodo"
+  },
+  {
+    "id": "lab-research-177",
+    "label": "p .pub__a: Sundaraparipurnan Narayanan",
+    "html": "<b>Sundaraparipurnan Narayanan</b>"
+  },
+  {
+    "id": "lab-research-178",
+    "label": "a .pub__go: Read",
+    "html": "Read <svg class=\"icon\" aria-hidden=\"true\"><use href=\"#i-out\"/></svg>"
+  },
+  {
+    "id": "lab-research-179",
+    "label": "p .pub__t: An Evaluation Framework for AutoML",
+    "html": "An Evaluation Framework for AutoML"
+  },
+  {
+    "id": "lab-research-180",
+    "label": "p .pub__v: Preprint. Preprint, Zenodo",
+    "html": "Preprint. Preprint, Zenodo"
+  },
+  {
+    "id": "lab-research-181",
+    "label": "p .pub__a: Sundaraparipurnan Narayanan",
+    "html": "<b>Sundaraparipurnan Narayanan</b>"
+  },
+  {
+    "id": "lab-research-182",
+    "label": "a .pub__go: Read",
+    "html": "Read <svg class=\"icon\" aria-hidden=\"true\"><use href=\"#i-out\"/></svg>"
+  },
+  {
+    "id": "lab-research-183",
+    "label": "p .label: Patent applications",
+    "html": "Patent applications"
+  },
+  {
+    "id": "lab-research-184",
+    "label": "h2 .h2: 14 applications, pending.",
+    "html": "14 applications, pending."
+  },
+  {
+    "id": "lab-research-185",
+    "label": "p .deck: Grouped by the same topics. 7 applications developed with Fa",
+    "html": "Grouped by the same topics. 7 applications developed with FairPatterns are assigned to FairPatterns."
+  },
+  {
+    "id": "lab-research-186",
+    "label": "h3: Agentic AI governance",
+    "html": "Agentic AI governance"
+  },
+  {
+    "id": "lab-research-187",
+    "label": "p: Tool use, observability, memory, reasoning and silent failur",
+    "html": "Tool use, observability, memory, reasoning and silent failure in autonomous agents."
+  },
+  {
+    "id": "lab-research-188",
+    "label": "span .mono: 5 applications",
+    "html": "5 applications"
+  },
+  {
+    "id": "lab-research-189",
+    "label": "span .pub__y: 06",
+    "html": "06"
+  },
+  {
+    "id": "lab-research-190",
+    "label": "p .pub__t: System and Method for Differential Detection and Causal Attr",
+    "html": "System and Method for Differential Detection and Causal Attribution of Silent Tool-Integration Failures in LLM-Based Agentic Environments"
+  },
+  {
+    "id": "lab-research-191",
+    "label": "p .pub__v: Patent application, pending. AI Tech Ethics",
+    "html": "Patent application, pending. AI Tech Ethics"
+  },
+  {
+    "id": "lab-research-192",
+    "label": "p .pub__a: Inventors: Shreya, Devansh, Sundar · EXPLORE Lab: Devansh Si",
+    "html": "Inventors: Shreya, Devansh, Sundar &middot; EXPLORE Lab: <a class=\"au\" href=\"../lab/index.html#p-devansh-singh\">Devansh Singh</a>, <a class=\"au\" href=\"../lab/index.html#p-shreya-gopalan\">Shreya Gopalan</a>"
+  },
+  {
+    "id": "lab-research-193",
+    "label": "span .pub__go.pub__go--off: Pending",
+    "html": "Pending"
+  },
+  {
+    "id": "lab-research-194",
+    "label": "span .pub__y: 07",
+    "html": "07"
+  },
+  {
+    "id": "lab-research-195",
+    "label": "p .pub__t: System and Method for Multi-Angle Governance Observability i",
+    "html": "System and Method for Multi-Angle Governance Observability in Autonomous Agent Environments"
+  },
+  {
+    "id": "lab-research-196",
+    "label": "p .pub__v: Patent application, pending. AI Tech Ethics, Nijoswo Technol",
+    "html": "Patent application, pending. AI Tech Ethics, Nijoswo Technologies, SovereignAI"
+  },
+  {
+    "id": "lab-research-197",
+    "label": "p .pub__a: Inventors: Malhar, Purvi, Sundar, Abhijnan, Manoj · EXPLORE ",
+    "html": "Inventors: Malhar, Purvi, Sundar, Abhijnan, Manoj &middot; EXPLORE Lab: <a class=\"au\" href=\"../lab/index.html#p-purvi-jain\">Purvi Jain</a>"
+  },
+  {
+    "id": "lab-research-198",
+    "label": "span .pub__go.pub__go--off: Pending",
+    "html": "Pending"
+  },
+  {
+    "id": "lab-research-199",
+    "label": "span .pub__y: 12",
+    "html": "12"
+  },
+  {
+    "id": "lab-research-200",
+    "label": "p .pub__t: A Dynamic Signal-Driven Memory Architecture for Large Langua",
+    "html": "A Dynamic Signal-Driven Memory Architecture for Large Language Model Agents"
+  },
+  {
+    "id": "lab-research-201",
+    "label": "p .pub__v: Patent application, pending. Assigned to FairPatterns",
+    "html": "Patent application, pending. <span class=\"pill\">Assigned to FairPatterns</span>"
+  },
+  {
+    "id": "lab-research-202",
+    "label": "p .pub__a: Inventors: Marie Potel, Sundar Narayanan, Sandeep Vishwakarm",
+    "html": "Inventors: Marie Potel, Sundar Narayanan, Sandeep Vishwakarma &middot; EXPLORE Lab: <a class=\"au\" href=\"../lab/index.html#p-sandeep-vishwakarma\">Sandeep Vishwakarma</a>"
+  },
+  {
+    "id": "lab-research-203",
+    "label": "span .pub__go.pub__go--off: Pending",
+    "html": "Pending"
+  },
+  {
+    "id": "lab-research-204",
+    "label": "span .pub__y: 13",
+    "html": "13"
+  },
+  {
+    "id": "lab-research-205",
+    "label": "p .pub__t: A System and Method for Granular Analysis of Reasoning Steps",
+    "html": "A System and Method for Granular Analysis of Reasoning Steps in Large Language Models"
+  },
+  {
+    "id": "lab-research-206",
+    "label": "p .pub__v: Patent application, pending. Assigned to FairPatterns",
+    "html": "Patent application, pending. <span class=\"pill\">Assigned to FairPatterns</span>"
+  },
+  {
+    "id": "lab-research-207",
+    "label": "p .pub__a: Inventors: Marie Potel, Sundar Narayanan, Sandeep Vishwakarm",
+    "html": "Inventors: Marie Potel, Sundar Narayanan, Sandeep Vishwakarma &middot; EXPLORE Lab: <a class=\"au\" href=\"../lab/index.html#p-sandeep-vishwakarma\">Sandeep Vishwakarma</a>"
+  },
+  {
+    "id": "lab-research-208",
+    "label": "span .pub__go.pub__go--off: Pending",
+    "html": "Pending"
+  },
+  {
+    "id": "lab-research-209",
+    "label": "span .pub__y: 14",
+    "html": "14"
+  },
+  {
+    "id": "lab-research-210",
+    "label": "p .pub__t: System and Method for Adaptive Alignment of Large Language M",
+    "html": "System and Method for Adaptive Alignment of Large Language Model Agents Using Multi-Modal Intervention Strategies"
+  },
+  {
+    "id": "lab-research-211",
+    "label": "p .pub__v: Patent application, pending. Assigned to FairPatterns",
+    "html": "Patent application, pending. <span class=\"pill\">Assigned to FairPatterns</span>"
+  },
+  {
+    "id": "lab-research-212",
+    "label": "p .pub__a: Inventors: Marie Potel, Sundar Narayanan, Sandeep Vishwakarm",
+    "html": "Inventors: Marie Potel, Sundar Narayanan, Sandeep Vishwakarma &middot; EXPLORE Lab: <a class=\"au\" href=\"../lab/index.html#p-sandeep-vishwakarma\">Sandeep Vishwakarma</a>"
+  },
+  {
+    "id": "lab-research-213",
+    "label": "span .pub__go.pub__go--off: Pending",
+    "html": "Pending"
+  },
+  {
+    "id": "lab-research-214",
+    "label": "h3: Consumer protection and deceptive design",
+    "html": "Consumer protection and deceptive design"
+  },
+  {
+    "id": "lab-research-215",
+    "label": "p: Dark patterns, consent, manipulative interfaces and unfair p",
+    "html": "Dark patterns, consent, manipulative interfaces and unfair practices."
+  },
+  {
+    "id": "lab-research-216",
+    "label": "span .mono: 4 applications",
+    "html": "4 applications"
+  },
+  {
+    "id": "lab-research-217",
+    "label": "span .pub__y: 08",
+    "html": "08"
+  },
+  {
+    "id": "lab-research-218",
+    "label": "p .pub__t: A System for Automated Compliance Analysis of Website Cookie",
+    "html": "A System for Automated Compliance Analysis of Website Cookie Consent Mechanisms"
+  },
+  {
+    "id": "lab-research-219",
+    "label": "p .pub__v: Patent application, pending. Assigned to FairPatterns",
+    "html": "Patent application, pending. <span class=\"pill\">Assigned to FairPatterns</span>"
+  },
+  {
+    "id": "lab-research-220",
+    "label": "p .pub__a: Inventors: Marie Potel, Sundar Narayanan, Sandeep Vishwakarm",
+    "html": "Inventors: Marie Potel, Sundar Narayanan, Sandeep Vishwakarma &middot; EXPLORE Lab: <a class=\"au\" href=\"../lab/index.html#p-sandeep-vishwakarma\">Sandeep Vishwakarma</a>"
+  },
+  {
+    "id": "lab-research-221",
+    "label": "span .pub__go.pub__go--off: Pending",
+    "html": "Pending"
+  },
+  {
+    "id": "lab-research-222",
+    "label": "span .pub__y: 09",
+    "html": "09"
+  },
+  {
+    "id": "lab-research-223",
+    "label": "p .pub__t: Hierarchical Multi-Agent System for Detection and Validation",
+    "html": "Hierarchical Multi-Agent System for Detection and Validation of Dark Patterns in User Interfaces"
+  },
+  {
+    "id": "lab-research-224",
+    "label": "p .pub__v: Patent application, pending. Assigned to FairPatterns",
+    "html": "Patent application, pending. <span class=\"pill\">Assigned to FairPatterns</span>"
+  },
+  {
+    "id": "lab-research-225",
+    "label": "p .pub__a: Inventors: Marie Potel, Sundar Narayanan, Sandeep Vishwakarm",
+    "html": "Inventors: Marie Potel, Sundar Narayanan, Sandeep Vishwakarma &middot; EXPLORE Lab: <a class=\"au\" href=\"../lab/index.html#p-sandeep-vishwakarma\">Sandeep Vishwakarma</a>"
+  },
+  {
+    "id": "lab-research-226",
+    "label": "span .pub__go.pub__go--off: Pending",
+    "html": "Pending"
+  },
+  {
+    "id": "lab-research-227",
+    "label": "span .pub__y: 10",
+    "html": "10"
+  },
+  {
+    "id": "lab-research-228",
+    "label": "p .pub__t: System and Method for Context-Aware Legal Validation of Dark",
+    "html": "System and Method for Context-Aware Legal Validation of Dark Patterns"
+  },
+  {
+    "id": "lab-research-229",
+    "label": "p .pub__v: Patent application, pending. Assigned to FairPatterns",
+    "html": "Patent application, pending. <span class=\"pill\">Assigned to FairPatterns</span>"
+  },
+  {
+    "id": "lab-research-230",
+    "label": "p .pub__a: Inventors: Marie Potel, Sundar Narayanan, Sandeep Vishwakarm",
+    "html": "Inventors: Marie Potel, Sundar Narayanan, Sandeep Vishwakarma &middot; EXPLORE Lab: <a class=\"au\" href=\"../lab/index.html#p-sandeep-vishwakarma\">Sandeep Vishwakarma</a>"
+  },
+  {
+    "id": "lab-research-231",
+    "label": "span .pub__go.pub__go--off: Pending",
+    "html": "Pending"
+  },
+  {
+    "id": "lab-research-232",
+    "label": "span .pub__y: 11",
+    "html": "11"
+  },
+  {
+    "id": "lab-research-233",
+    "label": "p .pub__t: A Multimodal AI-Driven System for Automated Detection of Dar",
+    "html": "A Multimodal AI-Driven System for Automated Detection of Dark Patterns in Influencer Marketing Videos"
+  },
+  {
+    "id": "lab-research-234",
+    "label": "p .pub__v: Patent application, pending. Assigned to FairPatterns",
+    "html": "Patent application, pending. <span class=\"pill\">Assigned to FairPatterns</span>"
+  },
+  {
+    "id": "lab-research-235",
+    "label": "p .pub__a: Inventors: Marie Potel, Sundar Narayanan, Sandeep Vishwakarm",
+    "html": "Inventors: Marie Potel, Sundar Narayanan, Sandeep Vishwakarma &middot; EXPLORE Lab: <a class=\"au\" href=\"../lab/index.html#p-sandeep-vishwakarma\">Sandeep Vishwakarma</a>"
+  },
+  {
+    "id": "lab-research-236",
+    "label": "span .pub__go.pub__go--off: Pending",
+    "html": "Pending"
+  },
+  {
+    "id": "lab-research-237",
+    "label": "h3: Legal evaluation and privacy",
+    "html": "Legal evaluation and privacy"
+  },
+  {
+    "id": "lab-research-238",
+    "label": "p: Legal clause generation, evidentiary use, de-identification ",
+    "html": "Legal clause generation, evidentiary use, de-identification and PII masking."
+  },
+  {
+    "id": "lab-research-239",
+    "label": "span .mono: 2 applications",
+    "html": "2 applications"
+  },
+  {
+    "id": "lab-research-240",
+    "label": "span .pub__y: 04",
+    "html": "04"
+  },
+  {
+    "id": "lab-research-241",
+    "label": "p .pub__t: A System and Method for On-Device Privacy Policy Compliance ",
+    "html": "A System and Method for On-Device Privacy Policy Compliance Assessment"
+  },
+  {
+    "id": "lab-research-242",
+    "label": "p .pub__v: Patent application, pending. AI Tech Ethics",
+    "html": "Patent application, pending. AI Tech Ethics"
+  },
+  {
+    "id": "lab-research-243",
+    "label": "p .pub__a: Inventors: Devansh, Sandeep, Sundar · EXPLORE Lab: Sandeep V",
+    "html": "Inventors: Devansh, Sandeep, Sundar &middot; EXPLORE Lab: <a class=\"au\" href=\"../lab/index.html#p-sandeep-vishwakarma\">Sandeep Vishwakarma</a>, <a class=\"au\" href=\"../lab/index.html#p-devansh-singh\">Devansh Singh</a>"
+  },
+  {
+    "id": "lab-research-244",
+    "label": "span .pub__go.pub__go--off: Pending",
+    "html": "Pending"
+  },
+  {
+    "id": "lab-research-245",
+    "label": "span .pub__y: 05",
+    "html": "05"
+  },
+  {
+    "id": "lab-research-246",
+    "label": "p .pub__t: A Computer-Implemented System and Method for Privacy-Preserv",
+    "html": "A Computer-Implemented System and Method for Privacy-Preserving Evaluation of Retrieval-Augmented Generation Systems"
+  },
+  {
+    "id": "lab-research-247",
+    "label": "p .pub__v: Patent application, pending. Nijoswo Technologies, AI Tech E",
+    "html": "Patent application, pending. Nijoswo Technologies, AI Tech Ethics"
+  },
+  {
+    "id": "lab-research-248",
+    "label": "p .pub__a: Inventors: Abhijnan, Avishek, Devansh, Sundar · EXPLORE Lab:",
+    "html": "Inventors: Abhijnan, Avishek, Devansh, Sundar &middot; EXPLORE Lab: <a class=\"au\" href=\"../lab/index.html#p-devansh-singh\">Devansh Singh</a>"
+  },
+  {
+    "id": "lab-research-249",
+    "label": "span .pub__go.pub__go--off: Pending",
+    "html": "Pending"
+  },
+  {
+    "id": "lab-research-250",
+    "label": "h3: Scientific, bio and healthcare AI",
+    "html": "Scientific, bio and healthcare AI"
+  },
+  {
+    "id": "lab-research-251",
+    "label": "p: Protein structure prediction, biological workflows and medic",
+    "html": "Protein structure prediction, biological workflows and medical GenAI."
+  },
+  {
+    "id": "lab-research-252",
+    "label": "span .mono: 1 application",
+    "html": "1 application"
+  },
+  {
+    "id": "lab-research-253",
+    "label": "span .pub__y: 03",
+    "html": "03"
+  },
+  {
+    "id": "lab-research-254",
+    "label": "p .pub__t: A Computer-Implemented System for Knowledge-Graph-Driven Fai",
+    "html": "A Computer-Implemented System for Knowledge-Graph-Driven Failure Reasoning and Validation Rationalization of a Predicted Protein Structure"
+  },
+  {
+    "id": "lab-research-255",
+    "label": "p .pub__v: Patent application, pending. AI Tech Ethics",
+    "html": "Patent application, pending. AI Tech Ethics"
+  },
+  {
+    "id": "lab-research-256",
+    "label": "p .pub__a: Inventors: Shreya, Devansh, Sundar · EXPLORE Lab: Devansh Si",
+    "html": "Inventors: Shreya, Devansh, Sundar &middot; EXPLORE Lab: <a class=\"au\" href=\"../lab/index.html#p-devansh-singh\">Devansh Singh</a>, <a class=\"au\" href=\"../lab/index.html#p-shreya-gopalan\">Shreya Gopalan</a>"
+  },
+  {
+    "id": "lab-research-257",
+    "label": "span .pub__go.pub__go--off: Pending",
+    "html": "Pending"
+  },
+  {
+    "id": "lab-research-258",
+    "label": "h3: Risk, compliance and responsible AI",
+    "html": "Risk, compliance and responsible AI"
+  },
+  {
+    "id": "lab-research-259",
+    "label": "p: Risk engines, liability, terms of service, data ethics and r",
+    "html": "Risk engines, liability, terms of service, data ethics and responsible business."
+  },
+  {
+    "id": "lab-research-260",
+    "label": "span .mono: 2 applications",
+    "html": "2 applications"
+  },
+  {
+    "id": "lab-research-261",
+    "label": "span .pub__y: 01",
+    "html": "01"
+  },
+  {
+    "id": "lab-research-262",
+    "label": "p .pub__t: System and Method for Context-Aware Agentic LLM Compliance R",
+    "html": "System and Method for Context-Aware Agentic LLM Compliance Risk Assessment with Automated Multi-Document Control Verification"
+  },
+  {
+    "id": "lab-research-263",
+    "label": "p .pub__v: Patent application, pending. AI Tech Ethics",
+    "html": "Patent application, pending. AI Tech Ethics"
+  },
+  {
+    "id": "lab-research-264",
+    "label": "p .pub__a: Inventors: Devansh, Sandeep, Sundar · EXPLORE Lab: Sandeep V",
+    "html": "Inventors: Devansh, Sandeep, Sundar &middot; EXPLORE Lab: <a class=\"au\" href=\"../lab/index.html#p-sandeep-vishwakarma\">Sandeep Vishwakarma</a>, <a class=\"au\" href=\"../lab/index.html#p-devansh-singh\">Devansh Singh</a>"
+  },
+  {
+    "id": "lab-research-265",
+    "label": "span .pub__go.pub__go--off: Pending",
+    "html": "Pending"
+  },
+  {
+    "id": "lab-research-266",
+    "label": "span .pub__y: 02",
+    "html": "02"
+  },
+  {
+    "id": "lab-research-267",
+    "label": "p .pub__t: A System and Method for Automated Deep Research and Factual ",
+    "html": "A System and Method for Automated Deep Research and Factual Validation Using Stateful Workflows"
+  },
+  {
+    "id": "lab-research-268",
+    "label": "p .pub__v: Patent application, pending. AI Tech Ethics",
+    "html": "Patent application, pending. AI Tech Ethics"
+  },
+  {
+    "id": "lab-research-269",
+    "label": "p .pub__a: Inventors: Devansh, Sundar · EXPLORE Lab: Devansh Singh",
+    "html": "Inventors: Devansh, Sundar &middot; EXPLORE Lab: <a class=\"au\" href=\"../lab/index.html#p-devansh-singh\">Devansh Singh</a>"
+  },
+  {
+    "id": "lab-research-270",
+    "label": "span .pub__go.pub__go--off: Pending",
+    "html": "Pending"
+  },
+  {
+    "id": "lab-research-271",
+    "label": "p .label: Essays and open resources",
+    "html": "Essays and open resources"
+  },
+  {
+    "id": "lab-research-272",
+    "label": "h2 .h2: Shorter pieces and public tools.",
+    "html": "Shorter pieces and public tools."
+  },
+  {
+    "id": "lab-research-273",
+    "label": "li: A Cautionary Tale: Multi-Stakeholder Feedback in AI EthicsTo",
+    "html": "<b><a href=\"https://towardsdatascience.com/a-cautionary-tale-multi-stakeholder-feedback-in-ai-ethics-2ba1a03ef59d\" target=\"_blank\" rel=\"noopener\">A Cautionary Tale: Multi-Stakeholder Feedback in AI Ethics</a></b><span>Towards Data Science</span>"
+  },
+  {
+    "id": "lab-research-274",
+    "label": "li: Human-in-the-Loop or On-the-Loop Is Not a Silver BulletMediu",
+    "html": "<b><a href=\"https://medium.com/mlearning-ai/human-in-the-loop-or-on-the-loop-is-not-a-silver-bullet-evaluate-their-effectiveness-82f37835d765\" target=\"_blank\" rel=\"noopener\">Human-in-the-Loop or On-the-Loop Is Not a Silver Bullet</a></b><span>Medium</span>"
+  },
+  {
+    "id": "lab-research-275",
+    "label": "li: GitHub Pre-Trained Models: A Keyhole View of Bias Amplificat",
+    "html": "<b><a href=\"https://towardsdatascience.com/github-pre-trained-model-a-keyhole-view-643c6526bc13\" target=\"_blank\" rel=\"noopener\">GitHub Pre-Trained Models: A Keyhole View of Bias Amplification</a></b><span>Towards Data Science</span>"
+  },
+  {
+    "id": "lab-research-276",
+    "label": "li: Game as a Model for Skill Enhancement to Handle BiasPaper",
+    "html": "<b><a href=\"https://drive.google.com/file/d/1Ct6sf6p9epbrD3ZHIitinOdUnRo67EED/view\" target=\"_blank\" rel=\"noopener\">Game as a Model for Skill Enhancement to Handle Bias</a></b><span>Paper</span>"
+  },
+  {
+    "id": "lab-research-277",
+    "label": "li: Open Repository of Bias Metrics Across Data Types, with Patr",
+    "html": "<b><a href=\"https://airtable.com/apppstqp17mMjTYX9/shrnCZyZlt7oaFRQW\" target=\"_blank\" rel=\"noopener\">Open Repository of Bias Metrics Across Data Types, with Patrick Hall and GWU</a></b><span>Open-source resource</span>"
+  }
+]

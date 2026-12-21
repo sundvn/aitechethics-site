@@ -24,7 +24,7 @@ assets/site.js        Navigation, search (Ctrl K or /), hero network, explorer, 
 assets/search-index.js  Search entries and hero network data
 assets/fonts/         Newsreader, Instrument Sans, JetBrains Mono (SIL Open Font License)
 assets/og.png         1200x630 social preview image
-assets/favicon.svg    Favicon
+assets/img/           Logo (light and dark variants, trimmed), favicon and apple-touch-icon
 CNAME, robots.txt, sitemap.xml, .nojekyll
 ```
 

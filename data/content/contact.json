@@ -1,0 +1,197 @@
+[
+  {
+    "id": "contact-1",
+    "label": "p .crumb: Sundar/Contact",
+    "html": "<a href=\"index.html\">Sundar</a><span>/</span><span>Contact</span>"
+  },
+  {
+    "id": "contact-2",
+    "label": "h1 .display: Start with the decision you have to defend.",
+    "html": "Start with the decision you have to defend."
+  },
+  {
+    "id": "contact-3",
+    "label": "p .lede: A short note is enough: what has to be decided, who will rea",
+    "html": "A short note is enough: what has to be decided, who will read it, and when it is needed. That is more useful than a brief."
+  },
+  {
+    "id": "contact-4",
+    "label": "p .small: Email, direct. No assistant gate and no contact form: email ",
+    "html": "Email, direct. No assistant gate and no contact form: email keeps the record in your inbox."
+  },
+  {
+    "id": "contact-5",
+    "label": "a .mailcard__addr: Sundar.Narayanan@aitechethics.com",
+    "html": "Sundar.Narayanan@aitechethics.com"
+  },
+  {
+    "id": "contact-6",
+    "label": "button .btn.btn--light: Copy address",
+    "html": "<svg class=\"icon\" aria-hidden=\"true\"><use href=\"#i-copy\"/></svg> Copy address"
+  },
+  {
+    "id": "contact-7",
+    "label": "a .btn.btn--line-light: LinkedIn",
+    "html": "LinkedIn <svg class=\"icon\" aria-hidden=\"true\"><use href=\"#i-out\"/></svg>"
+  },
+  {
+    "id": "contact-8",
+    "label": "a .btn.btn--line-light: Google Scholar",
+    "html": "Google Scholar <svg class=\"icon\" aria-hidden=\"true\"><use href=\"#i-out\"/></svg>"
+  },
+  {
+    "id": "contact-9",
+    "label": "p .label: Routes",
+    "html": "Routes"
+  },
+  {
+    "id": "contact-10",
+    "label": "h2 .h2: Four reasons to write.",
+    "html": "Four reasons to write."
+  },
+  {
+    "id": "contact-11",
+    "label": "p .deck: Each link opens an email with the subject filled in.",
+    "html": "Each link opens an email with the subject filled in."
+  },
+  {
+    "id": "contact-12",
+    "label": "h3: Advisory or audit",
+    "html": "Advisory or audit"
+  },
+  {
+    "id": "contact-13",
+    "label": "p: A time-boxed engagement around a decision, a control environ",
+    "html": "A time-boxed engagement around a decision, a control environment or an independent test. Include the reader and the deadline."
+  },
+  {
+    "id": "contact-14",
+    "label": "a .arrow-link: Write about this",
+    "html": "Write about this <svg class=\"icon\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg>"
+  },
+  {
+    "id": "contact-15",
+    "label": "h3: Lab collaboration",
+    "html": "Lab collaboration"
+  },
+  {
+    "id": "contact-16",
+    "label": "p: A research question with a real system behind it: co-authori",
+    "html": "A research question with a real system behind it: co-authoring, evaluation design, an audit pilot or a student project."
+  },
+  {
+    "id": "contact-17",
+    "label": "a .arrow-link: Write about this",
+    "html": "Write about this <svg class=\"icon\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg>"
+  },
+  {
+    "id": "contact-18",
+    "label": "h3: Teaching or speaking",
+    "html": "Teaching or speaking"
+  },
+  {
+    "id": "contact-19",
+    "label": "p: Graduate courses, executive sessions, workshops or a public ",
+    "html": "Graduate courses, executive sessions, workshops or a public conversation on AI governance and assurance."
+  },
+  {
+    "id": "contact-20",
+    "label": "a .arrow-link: Write about this",
+    "html": "Write about this <svg class=\"icon\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg>"
+  },
+  {
+    "id": "contact-21",
+    "label": "h3: Media, committee or policy",
+    "html": "Media, committee or policy"
+  },
+  {
+    "id": "contact-22",
+    "label": "p: Comment, a standards enquiry, a policy briefing or an invita",
+    "html": "Comment, a standards enquiry, a policy briefing or an invitation to contribute. Say which body you represent."
+  },
+  {
+    "id": "contact-23",
+    "label": "a .arrow-link: Write about this",
+    "html": "Write about this <svg class=\"icon\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg>"
+  },
+  {
+    "id": "contact-24",
+    "label": "p .label: What to include",
+    "html": "What to include"
+  },
+  {
+    "id": "contact-25",
+    "label": "h2 .h2: Five lines make a useful first note.",
+    "html": "Five lines make a useful first note."
+  },
+  {
+    "id": "contact-26",
+    "label": "p .deck: On fit: I take a small number of time-boxed engagements alon",
+    "html": "On fit: I take a small number of time-boxed engagements alongside FairPatterns. If the work is not a fit, I will say so early."
+  },
+  {
+    "id": "contact-27",
+    "label": "span: 01",
+    "html": "01"
+  },
+  {
+    "id": "contact-28",
+    "label": "p: The decision. What has to be defended, and against which obl",
+    "html": "<b>The decision.</b> What has to be defended, and against which obligation or test."
+  },
+  {
+    "id": "contact-29",
+    "label": "span: 02",
+    "html": "02"
+  },
+  {
+    "id": "contact-30",
+    "label": "p: The reader. Board, regulator, auditor, customer or student: ",
+    "html": "<b>The reader.</b> Board, regulator, auditor, customer or student: the answer changes with the audience."
+  },
+  {
+    "id": "contact-31",
+    "label": "span: 03",
+    "html": "03"
+  },
+  {
+    "id": "contact-32",
+    "label": "p: The deadline. When the answer is needed, and what happens if",
+    "html": "<b>The deadline.</b> When the answer is needed, and what happens if it is late."
+  },
+  {
+    "id": "contact-33",
+    "label": "span: 04",
+    "html": "04"
+  },
+  {
+    "id": "contact-34",
+    "label": "p: What exists. Policies, assessments, logs, model documentatio",
+    "html": "<b>What exists.</b> Policies, assessments, logs, model documentation, previous findings."
+  },
+  {
+    "id": "contact-35",
+    "label": "span: 05",
+    "html": "05"
+  },
+  {
+    "id": "contact-36",
+    "label": "p: What is confidential. Name the constraints before sending ma",
+    "html": "<b>What is confidential.</b> Name the constraints before sending material. Agree a secure route before sending confidential documents."
+  },
+  {
+    "id": "contact-37",
+    "label": "p .label: Location",
+    "html": "Location"
+  },
+  {
+    "id": "contact-38",
+    "label": "h2 .h2: Bangalore, working across time zones.",
+    "html": "Bangalore, working across time zones."
+  },
+  {
+    "id": "contact-39",
+    "label": "p .deck: India Standard Time is UTC+5:30. For calls with Europe or th",
+    "html": "India Standard Time is UTC+5:30. For calls with Europe or the United States, propose two windows and I will confirm one."
+  }
+]

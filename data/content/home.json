@@ -1,0 +1,722 @@
+[
+  {
+    "id": "home-1",
+    "label": "p .notice: New10+ papers at NeurIPS and ICML workshops",
+    "html": "<a href=\"lab/research.html\"><span class=\"tag\">New</span>10+ papers at NeurIPS and ICML workshops <svg class=\"icon\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></a>"
+  },
+  {
+    "id": "home-2",
+    "label": "p .hero__kicker: Sundaraparipurnan NarayananAI Ethicist, at the intersection ",
+    "html": "<b>Sundaraparipurnan Narayanan</b><span>AI Ethicist, at the intersection of AI, risk, ethics and governance</span>"
+  },
+  {
+    "id": "home-3",
+    "label": "h1 .display: Governance that survives contact with real systems.",
+    "html": "Governance that survives contact with <em>real systems.</em>"
+  },
+  {
+    "id": "home-4",
+    "label": "p .lede: I advise on ethics, risk and governance, teach, build produc",
+    "html": "I advise on ethics, risk and governance, teach, build products and patents, co-founded FairPatterns, and advise TrustEthica (Australia) and Sovereign AI Security. I sit on government committees at MeitY and TEC, represent India at ISO/IEC JTC 1/SC 42, serve as a Senior Fellow of Nasscom AI, and publish at NeurIPS and ICML with my research team, the EXPLORE Lab."
+  },
+  {
+    "id": "home-5",
+    "label": "div .btns: Work with me Meet the EXPLORE Lab",
+    "html": "<a class=\"btn btn--light\" href=\"capabilities.html\">Work with me <svg class=\"icon\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></a>\n          <a class=\"btn btn--line-light\" href=\"lab/index.html\">Meet the EXPLORE Lab <svg class=\"icon\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></a>"
+  },
+  {
+    "id": "home-6",
+    "label": "div .graph__legend: PracticeStandards bodiesLab threadsInstruments",
+    "html": "<span style=\"--c:#ffffff\">Practice</span><span style=\"--c:#7b9bff\">Standards bodies</span><span style=\"--c:#3ddc97\">Lab threads</span><span style=\"--c:#5b7590\">Instruments</span>"
+  },
+  {
+    "id": "home-7",
+    "label": "li: Advisory and governance design",
+    "html": "<a href=\"capabilities.html#advisory\">Advisory and governance design</a>"
+  },
+  {
+    "id": "home-8",
+    "label": "li: Assurance and audit",
+    "html": "<a href=\"capabilities.html#assurance\">Assurance and audit</a>"
+  },
+  {
+    "id": "home-9",
+    "label": "li: Standards and policy",
+    "html": "<a href=\"capabilities.html#standards\">Standards and policy</a>"
+  },
+  {
+    "id": "home-10",
+    "label": "li: Product and instrument design",
+    "html": "<a href=\"capabilities.html#product\">Product and instrument design</a>"
+  },
+  {
+    "id": "home-11",
+    "label": "li: Teaching and field building",
+    "html": "<a href=\"capabilities.html#teaching\">Teaching and field building</a>"
+  },
+  {
+    "id": "home-12",
+    "label": "div .stat: 20+Years in ethics, risk and compliance",
+    "html": "<span class=\"stat__n\" data-count=\"20\" data-suffix=\"+\">20+</span><span class=\"stat__l\">Years in ethics, risk and compliance</span>"
+  },
+  {
+    "id": "home-13",
+    "label": "div .stat: 14Patent applications pending",
+    "html": "<span class=\"stat__n\" data-count=\"14\" data-suffix=\"\">14</span><span class=\"stat__l\">Patent applications pending</span>"
+  },
+  {
+    "id": "home-14",
+    "label": "div .stat: 11NeurIPS and ICML workshop papers, 2022 to 2026",
+    "html": "<span class=\"stat__n\" data-count=\"11\" data-suffix=\"\">11</span><span class=\"stat__l\">NeurIPS and ICML workshop papers, 2022 to 2026</span>"
+  },
+  {
+    "id": "home-15",
+    "label": "div .stat: 5Papers at NeurIPS 2026 workshops",
+    "html": "<span class=\"stat__n\" data-count=\"5\" data-suffix=\"\">5</span><span class=\"stat__l\">Papers at NeurIPS 2026 workshops</span>"
+  },
+  {
+    "id": "home-16",
+    "label": "p .label: What I do",
+    "html": "What I do"
+  },
+  {
+    "id": "home-17",
+    "label": "h2 .h2: One through-line, ten ways of working.",
+    "html": "One through-line, ten ways of working."
+  },
+  {
+    "id": "home-18",
+    "label": "p .deck: Each is a way of turning an AI governance principle into som",
+    "html": "Each is a way of turning an AI governance principle into something that can be tested, evidenced and defended."
+  },
+  {
+    "id": "home-19",
+    "label": "a .arrow-link: How engagements run",
+    "html": "How engagements run <svg class=\"icon\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg>"
+  },
+  {
+    "id": "home-20",
+    "label": "div .segs: AdvisoryEthics, risk and governance advisory for AI develope",
+    "html": "<a class=\"seg reveal\" href=\"capabilities.html#advisory\"><span class=\"seg__t\">Advisory</span><span class=\"seg__d\">Ethics, risk and governance advisory for AI developers, a top-three model provider and enterprises. Advisor to TrustEthica, Australia, and Sovereign AI Security.</span><span class=\"seg__a\"><svg class=\"icon\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></span></a><a class=\"seg reveal\" href=\"capabilities.html#roles\"><span class=\"seg__t\">Retainers</span><span class=\"seg__d\">Retained by a leading law firm, a policy firm and a large technology company on AI policy, strategy and governance.</span><span class=\"seg__a\"><svg class=\"icon\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></span></a><a class=\"seg reveal\" href=\"capabilities.html#product\"><span class=\"seg__t\">Startup</span><span class=\"seg__d\">Co-Founder of FairPatterns, building deceptive-pattern audits and automated compliance tooling for digital interfaces.</span><span class=\"seg__a\"><svg class=\"icon\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></span></a><a class=\"seg reveal\" href=\"lab/research.html#patents\"><span class=\"seg__t\">Products and patents</span><span class=\"seg__d\">Nine governance instruments, from regulation interpretation to agent observability, and fourteen pending patent applications.</span><span class=\"seg__a\"><svg class=\"icon\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></span></a><a class=\"seg reveal\" href=\"lab/research.html\"><span class=\"seg__t\">Research</span><span class=\"seg__d\">Eleven NeurIPS and ICML workshop papers since 2022, plus chapters and preprints, written with the EXPLORE Lab.</span><span class=\"seg__a\"><svg class=\"icon\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></span></a><a class=\"seg reveal\" href=\"index.html#standards\"><span class=\"seg__t\">International standards</span><span class=\"seg__d\">Expert representing India at ISO/IEC JTC 1/SC 42 through BIS LITD 30, and CEN-CENELEC work on nudges.</span><span class=\"seg__a\"><svg class=\"icon\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></span></a><a class=\"seg reveal\" href=\"index.html#standards\"><span class=\"seg__t\">Government committees</span><span class=\"seg__d\">Committee member for MeitY&#x27;s India AI Risk Management Framework, and for TEC standards and guidance on AI.</span><span class=\"seg__a\"><svg class=\"icon\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></span></a><a class=\"seg reveal\" href=\"index.html#standards\"><span class=\"seg__t\">Nasscom AI</span><span class=\"seg__d\">Senior Fellow, working on agentic AI governance guidelines for industry.</span><span class=\"seg__a\"><svg class=\"icon\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></span></a><a class=\"seg reveal\" href=\"index.html#policy\"><span class=\"seg__t\">Policy</span><span class=\"seg__d\">Perspectives on AI policy, developed with law firms and policy firms on specific opportunities, and briefings for Members of Parliament.</span><span class=\"seg__a\"><svg class=\"icon\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></span></a><a class=\"seg reveal\" href=\"capabilities.html#teaching\"><span class=\"seg__t\">Teaching</span><span class=\"seg__d\">London Business School, Symbiosis Institute of Technology, Manipal Law School and IIT Kharagpur.</span><span class=\"seg__a\"><svg class=\"icon\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></span></a>"
+  },
+  {
+    "id": "home-21",
+    "label": "p .label: Two ways in",
+    "html": "Two ways in"
+  },
+  {
+    "id": "home-22",
+    "label": "h2 .h2: My own practice, and the team I research with.",
+    "html": "My own practice, and the team I research with."
+  },
+  {
+    "id": "home-23",
+    "label": "p .deck: My practice is the advisory, assurance, standards and teachi",
+    "html": "My practice is the advisory, assurance, standards and teaching work I do personally. The EXPLORE Lab is my research team of six people that builds instruments and publishes. They inform each other; they are not the same offer."
+  },
+  {
+    "id": "home-24",
+    "label": "p .world__k: Sundar's practice",
+    "html": "Sundar's practice"
+  },
+  {
+    "id": "home-25",
+    "label": "h3 .world__t: Advisory, assurance and teaching for decisions that must be ",
+    "html": "Advisory, assurance and teaching for decisions that must be defended."
+  },
+  {
+    "id": "home-26",
+    "label": "p .world__d: Time-boxed work with enterprises, public bodies, law firms a",
+    "html": "Time-boxed work with enterprises, public bodies, law firms and universities, alongside my operating role at FairPatterns."
+  },
+  {
+    "id": "home-27",
+    "label": "li: Governance frameworks and control libraries",
+    "html": "Governance frameworks and control libraries"
+  },
+  {
+    "id": "home-28",
+    "label": "li: Independent audits and evaluation",
+    "html": "Independent audits and evaluation"
+  },
+  {
+    "id": "home-29",
+    "label": "li: Standards, policy and committee work",
+    "html": "Standards, policy and committee work"
+  },
+  {
+    "id": "home-30",
+    "label": "li: Graduate and executive teaching",
+    "html": "Graduate and executive teaching"
+  },
+  {
+    "id": "home-31",
+    "label": "span .world__go: See how I work",
+    "html": "See how I work <svg class=\"icon\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg>"
+  },
+  {
+    "id": "home-32",
+    "label": "p .world__k: The EXPLORE Lab",
+    "html": "The EXPLORE Lab"
+  },
+  {
+    "id": "home-33",
+    "label": "h3 .world__t: A research team. Seven threads. Nine instruments.",
+    "html": "A research team. Seven threads. Nine instruments."
+  },
+  {
+    "id": "home-34",
+    "label": "p .world__d: An instrument-first research team for AI governance. The Lab",
+    "html": "An instrument-first research team for AI governance. The Lab runs the experiments and keeps the record; the practice carries the methods into organisations."
+  },
+  {
+    "id": "home-35",
+    "label": "li: Consumer protection and deceptive design",
+    "html": "Consumer protection and deceptive design"
+  },
+  {
+    "id": "home-36",
+    "label": "li: Agentic governance and observability",
+    "html": "Agentic governance and observability"
+  },
+  {
+    "id": "home-37",
+    "label": "li: Legal, scientific and bio evaluation",
+    "html": "Legal, scientific and bio evaluation"
+  },
+  {
+    "id": "home-38",
+    "label": "li: Fairness, risk and human oversight",
+    "html": "Fairness, risk and human oversight"
+  },
+  {
+    "id": "home-39",
+    "label": "span .world__go: Enter the Lab",
+    "html": "Enter the Lab <svg class=\"icon\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg>"
+  },
+  {
+    "id": "home-40",
+    "label": "p .label: From clause to control",
+    "html": "From clause to control"
+  },
+  {
+    "id": "home-41",
+    "label": "h2 .h2: Pick a concern. Watch the method run.",
+    "html": "Pick a concern. Watch the method run."
+  },
+  {
+    "id": "home-42",
+    "label": "p .deck: The subject changes: an agent, a consent banner, a risk fram",
+    "html": "The subject changes: an agent, a consent banner, a risk framework. The four moves do not. Each example uses an instrument from the record."
+  },
+  {
+    "id": "home-43",
+    "label": "a .arrow-link: How standards shape the instruments",
+    "html": "How standards shape the instruments <svg class=\"icon\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg>"
+  },
+  {
+    "id": "home-44",
+    "label": "button .chip: India AI RMF",
+    "html": "India AI RMF"
+  },
+  {
+    "id": "home-45",
+    "label": "button .chip: Nudges and deceptive design",
+    "html": "Nudges and deceptive design"
+  },
+  {
+    "id": "home-46",
+    "label": "button .chip: Cookie consent",
+    "html": "Cookie consent"
+  },
+  {
+    "id": "home-47",
+    "label": "button .chip: Agent reliability",
+    "html": "Agent reliability"
+  },
+  {
+    "id": "home-48",
+    "label": "button .chip: Legal RAG",
+    "html": "Legal RAG"
+  },
+  {
+    "id": "home-49",
+    "label": "button .chip: Privacy impact",
+    "html": "Privacy impact"
+  },
+  {
+    "id": "home-50",
+    "label": "span .link__step: Frame",
+    "html": "Frame"
+  },
+  {
+    "id": "home-51",
+    "label": "p .link__k: The decision",
+    "html": "The decision"
+  },
+  {
+    "id": "home-52",
+    "label": "p .link__v: Which GenAI uses in this enterprise carry risk the governanc",
+    "html": "Which GenAI uses in this enterprise carry risk the governance team must defend?"
+  },
+  {
+    "id": "home-53",
+    "label": "span .link__step: Map",
+    "html": "Map"
+  },
+  {
+    "id": "home-54",
+    "label": "p .link__k: The obligation",
+    "html": "The obligation"
+  },
+  {
+    "id": "home-55",
+    "label": "p .link__v: India AI Risk Management Framework expectations, turned into",
+    "html": "India AI Risk Management Framework expectations, turned into controls, owners and escalation paths"
+  },
+  {
+    "id": "home-56",
+    "label": "span .link__step: Build",
+    "html": "Build"
+  },
+  {
+    "id": "home-57",
+    "label": "p .link__k: The instrument",
+    "html": "The instrument"
+  },
+  {
+    "id": "home-58",
+    "label": "p .link__v: AI Risk Assessment Engine: data context, LLM usage and asses",
+    "html": "AI Risk Assessment Engine: data context, LLM usage and assessment agents"
+  },
+  {
+    "id": "home-59",
+    "label": "span .link__step: Hand over",
+    "html": "Hand over"
+  },
+  {
+    "id": "home-60",
+    "label": "p .link__k: The evidence",
+    "html": "The evidence"
+  },
+  {
+    "id": "home-61",
+    "label": "p .link__v: A context-specific risk register with ranked risks and recom",
+    "html": "A context-specific risk register with ranked risks and recommended mitigations"
+  },
+  {
+    "id": "home-62",
+    "label": "div .explorer__foot: This shows the method on named instruments. It is not a clie",
+    "html": "<span>This shows the method on named instruments. It is not a client case.</span><a class=\"arrow-link\" href=\"lab/index.html#instruments\">All nine instruments <svg class=\"icon\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></a>"
+  },
+  {
+    "id": "home-63",
+    "label": "p .label: Standards and government",
+    "html": "Standards and government"
+  },
+  {
+    "id": "home-64",
+    "label": "h2 .h2: Where national and international AI rules are written.",
+    "html": "Where national and international AI rules are written."
+  },
+  {
+    "id": "home-65",
+    "label": "p .deck: Committee and standards roles in India and at ISO, and the i",
+    "html": "Committee and standards roles in India and at ISO, and the industry and assurance bodies around them."
+  },
+  {
+    "id": "home-66",
+    "label": "div .irow.irow--h: BodyRoleContribution",
+    "html": "<span>Body</span><span>Role</span><span>Contribution</span>"
+  },
+  {
+    "id": "home-67",
+    "label": "div .irow: MeitY, Government of IndiaCommittee member, government-nomin",
+    "html": "<b>MeitY, Government of India</b><span>Committee member, government-nominated</span><em>India AI Risk Management Framework</em>"
+  },
+  {
+    "id": "home-68",
+    "label": "div .irow: Telecommunication Engineering Centre, Ministry of Communicat",
+    "html": "<b>Telecommunication Engineering Centre, Ministry of Communications</b><span>Expert and working-group contributor</span><em>Standards and guidance on AI, including fairness and robustness</em>"
+  },
+  {
+    "id": "home-69",
+    "label": "div .irow: BIS LITD 30 / ISO/IEC JTC 1/SC 42Member, national mirror com",
+    "html": "<b>BIS LITD 30 / ISO/IEC JTC 1/SC 42</b><span>Member, national mirror committee; expert representing India</span><em>SC 42 work on nudges, GenAI risk, reliability and frontier AI risk</em>"
+  },
+  {
+    "id": "home-70",
+    "label": "div .irow: CEN-CENELECContributor, through ForHumanityWork toward a sta",
+    "html": "<b>CEN-CENELEC</b><span>Contributor, through ForHumanity</span><em>Work toward a standard on nudges</em>"
+  },
+  {
+    "id": "home-71",
+    "label": "div .irow: ForHumanityFellow and Board MemberIndependent audit criteria",
+    "html": "<b>ForHumanity</b><span>Fellow and Board Member</span><em>Independent audit criteria, GDPR and EU AI Act compliance; AI RMF co-authorship</em>"
+  },
+  {
+    "id": "home-72",
+    "label": "div .irow: Nasscom AISenior FellowAgentic AI governance guidelines; AI ",
+    "html": "<b>Nasscom AI</b><span>Senior Fellow</span><em>Agentic AI governance guidelines; AI governance and risk benchmarks for industry</em>"
+  },
+  {
+    "id": "home-73",
+    "label": "p .label: Policy in plain language",
+    "html": "Policy in plain language"
+  },
+  {
+    "id": "home-74",
+    "label": "h3 .h2: The people who decide are rarely the people who read the sta",
+    "html": "The people who decide are rarely the people who read the standard."
+  },
+  {
+    "id": "home-75",
+    "label": "p: I develop perspectives on AI policy with law firms and polic",
+    "html": "I develop perspectives on AI policy with law firms and policy firms on specific opportunities, and have written tailored technology-policy newsletters for Members of Parliament in India."
+  },
+  {
+    "id": "home-76",
+    "label": "p: A standard is only real when it changes an instrument: India",
+    "html": "A standard is only real when it changes an instrument: India's AI Risk Management Framework shaped the AI Risk Assessment Engine, nudge standards shaped the FairPatterns audits, and SC 42 reliability work shaped agent tool-integration auditing."
+  },
+  {
+    "id": "home-77",
+    "label": "p .label: Boundaries",
+    "html": "Boundaries"
+  },
+  {
+    "id": "home-78",
+    "label": "h3 .h3: What I can, and cannot, share.",
+    "html": "What I can, and cannot, share."
+  },
+  {
+    "id": "home-79",
+    "label": "li .y: The public shape of a contribution: the body, the topic, the",
+    "html": "The public shape of a contribution: the body, the topic, the year."
+  },
+  {
+    "id": "home-80",
+    "label": "li .n: Committee drafts, working documents or positions before publ",
+    "html": "Committee drafts, working documents or positions before publication."
+  },
+  {
+    "id": "home-81",
+    "label": "li .y: How a standard changed an instrument I built.",
+    "html": "How a standard changed an instrument I built."
+  },
+  {
+    "id": "home-82",
+    "label": "li .n: Any suggestion that a committee endorses a product or a clie",
+    "html": "Any suggestion that a committee endorses a product or a client's approach."
+  },
+  {
+    "id": "home-83",
+    "label": "li .y: A view on a public consultation.",
+    "html": "A view on a public consultation."
+  },
+  {
+    "id": "home-84",
+    "label": "li .n: Speaking for a committee, a national body or ISO.",
+    "html": "Speaking for a committee, a national body or ISO."
+  },
+  {
+    "id": "home-85",
+    "label": "p .label: Selected research",
+    "html": "Selected research"
+  },
+  {
+    "id": "home-86",
+    "label": "h2 .h2: What fails when agents act and interfaces persuade.",
+    "html": "What fails when agents act and interfaces persuade."
+  },
+  {
+    "id": "home-87",
+    "label": "p .deck: Five papers at NeurIPS 2026 workshops, from the EXPLORE Lab'",
+    "html": "Five papers at NeurIPS 2026 workshops, from the EXPLORE Lab's research threads."
+  },
+  {
+    "id": "home-88",
+    "label": "a .arrow-link: All papers and patents",
+    "html": "All papers and patents <svg class=\"icon\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg>"
+  },
+  {
+    "id": "home-89",
+    "label": "p .card__ey: NeurIPS 2026 VeriCodeGen workshop, selected",
+    "html": "NeurIPS 2026 VeriCodeGen workshop, selected"
+  },
+  {
+    "id": "home-90",
+    "label": "h3 .card__t: When Code Works but the License Doesn't: Evaluating License ",
+    "html": "When Code Works but the License Doesn&#x27;t: Evaluating License Constraint Handling in Coding Agents"
+  },
+  {
+    "id": "home-91",
+    "label": "p .card__d: Sundaraparipurnan Narayanan, Sandeep Vishwakarma",
+    "html": "Sundaraparipurnan Narayanan, Sandeep Vishwakarma"
+  },
+  {
+    "id": "home-92",
+    "label": "div .card__f: EXPLORE Lab research",
+    "html": "<span>EXPLORE Lab research</span><svg class=\"icon\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg>"
+  },
+  {
+    "id": "home-93",
+    "label": "p .card__ey: NeurIPS 2026 GenAI4Health and AgenticLS workshops, selected",
+    "html": "NeurIPS 2026 GenAI4Health and AgenticLS workshops, selected"
+  },
+  {
+    "id": "home-94",
+    "label": "h3 .card__t: Silent Failures in Agent-Tool Interaction: An Audit of ToolU",
+    "html": "Silent Failures in Agent-Tool Interaction: An Audit of ToolUniverse"
+  },
+  {
+    "id": "home-95",
+    "label": "p .card__d: Devansh Singh, Shreya Gopalan, Sundaraparipurnan Narayanan",
+    "html": "Devansh Singh, Shreya Gopalan, Sundaraparipurnan Narayanan"
+  },
+  {
+    "id": "home-96",
+    "label": "div .card__f: EXPLORE Lab research",
+    "html": "<span>EXPLORE Lab research</span><svg class=\"icon\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg>"
+  },
+  {
+    "id": "home-97",
+    "label": "p .card__ey: NeurIPS 2026 AI4GOOD workshop, selected",
+    "html": "NeurIPS 2026 AI4GOOD workshop, selected"
+  },
+  {
+    "id": "home-98",
+    "label": "h3 .card__t: From Design Specification to Manipulative UI: Auditing Speci",
+    "html": "From Design Specification to Manipulative UI: Auditing Specification-to-Behavior Failures in Agentic UI Generation"
+  },
+  {
+    "id": "home-99",
+    "label": "p .card__d: Purvi Jain, Sandeep Vishwakarma, Sundaraparipurnan Narayanan",
+    "html": "Purvi Jain, Sandeep Vishwakarma, Sundaraparipurnan Narayanan"
+  },
+  {
+    "id": "home-100",
+    "label": "div .card__f: EXPLORE Lab research",
+    "html": "<span>EXPLORE Lab research</span><svg class=\"icon\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg>"
+  },
+  {
+    "id": "home-101",
+    "label": "p .card__ey: NeurIPS 2026 IAB workshop, selected",
+    "html": "NeurIPS 2026 IAB workshop, selected"
+  },
+  {
+    "id": "home-102",
+    "label": "h3 .card__t: From Agent Traces to Behavioral Evidence: Benchmarking Obser",
+    "html": "From Agent Traces to Behavioral Evidence: Benchmarking Observability Across Five Coding Agents"
+  },
+  {
+    "id": "home-103",
+    "label": "p .card__d: Purvi Jain, Malhar Shinde, Sundaraparipurnan Narayanan",
+    "html": "Purvi Jain, Malhar Shinde, Sundaraparipurnan Narayanan"
+  },
+  {
+    "id": "home-104",
+    "label": "div .card__f: EXPLORE Lab research",
+    "html": "<span>EXPLORE Lab research</span><svg class=\"icon\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg>"
+  },
+  {
+    "id": "home-105",
+    "label": "p .card__ey: NeurIPS 2026 ICBINB-BIO workshop, selected",
+    "html": "NeurIPS 2026 ICBINB-BIO workshop, selected"
+  },
+  {
+    "id": "home-106",
+    "label": "h3 .card__t: From Measurement to Confidence: Interpreting Structure Quali",
+    "html": "From Measurement to Confidence: Interpreting Structure Quality Metrics for Predicted Structures Without Experimental Ground Truth"
+  },
+  {
+    "id": "home-107",
+    "label": "p .card__d: Shreya Gopalan, Devansh Singh, Sundaraparipurnan Narayanan",
+    "html": "Shreya Gopalan, Devansh Singh, Sundaraparipurnan Narayanan"
+  },
+  {
+    "id": "home-108",
+    "label": "div .card__f: EXPLORE Lab research",
+    "html": "<span>EXPLORE Lab research</span><svg class=\"icon\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg>"
+  },
+  {
+    "id": "home-109",
+    "label": "p .label: The record",
+    "html": "The record"
+  },
+  {
+    "id": "home-110",
+    "label": "h2 .h2: Evidence, controls, and then AI.",
+    "html": "Evidence, controls, and then AI."
+  },
+  {
+    "id": "home-111",
+    "label": "a .arrow-link: Record, patents and talks",
+    "html": "Record, patents and talks <svg class=\"icon\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg>"
+  },
+  {
+    "id": "home-112",
+    "label": "p .quote: The distance between a principle and a control is where gove",
+    "html": "The distance between a principle and a control is where governance succeeds or fails."
+  },
+  {
+    "id": "home-113",
+    "label": "p: I began in forensic accounting at EY and KPMG, tracing inten",
+    "html": "I began in forensic accounting at EY and KPMG, tracing intent through documents and transactions. That instinct, follow the evidence and document everything, carried into ethics and compliance and then into AI. The methods changed. The test did not: can a third party see the evidence and reach the same conclusion?"
+  },
+  {
+    "id": "home-114",
+    "label": "div: Doctorate in Business Administration, AI EthicsUniversity of",
+    "html": "<span>Doctorate in Business Administration, AI Ethics</span><span>University of Bordeaux, 2022 to 2025</span>"
+  },
+  {
+    "id": "home-115",
+    "label": "div: Chartered AccountantICAI",
+    "html": "<span>Chartered Accountant</span><span>ICAI</span>"
+  },
+  {
+    "id": "home-116",
+    "label": "div: Certified Fraud ExaminerACFE",
+    "html": "<span>Certified Fraud Examiner</span><span>ACFE</span>"
+  },
+  {
+    "id": "home-117",
+    "label": "div: Bachelor of Commerce, AccountingUniversity of Madras",
+    "html": "<span>Bachelor of Commerce, Accounting</span><span>University of Madras</span>"
+  },
+  {
+    "id": "home-118",
+    "label": "p .tl__when: 2007 to 2009",
+    "html": "2007 to 2009"
+  },
+  {
+    "id": "home-119",
+    "label": "p .tl__what: Consultant, Forensic",
+    "html": "Consultant, Forensic"
+  },
+  {
+    "id": "home-120",
+    "label": "p .tl__org: EY",
+    "html": "EY"
+  },
+  {
+    "id": "home-121",
+    "label": "p .tl__d: Investigation into documents, transactions and intent: the e",
+    "html": "Investigation into documents, transactions and intent: the evidence discipline the rest of the work still uses."
+  },
+  {
+    "id": "home-122",
+    "label": "p .tl__when: 2009 to 2013",
+    "html": "2009 to 2013"
+  },
+  {
+    "id": "home-123",
+    "label": "p .tl__what: Manager, Fraud Investigation",
+    "html": "Manager, Fraud Investigation"
+  },
+  {
+    "id": "home-124",
+    "label": "p .tl__org: KPMG",
+    "html": "KPMG"
+  },
+  {
+    "id": "home-125",
+    "label": "p .tl__d: Complex investigations across jurisdictions; learning how co",
+    "html": "Complex investigations across jurisdictions; learning how controls fail in practice, not in theory."
+  },
+  {
+    "id": "home-126",
+    "label": "p .tl__when: 2013 to 2015",
+    "html": "2013 to 2015"
+  },
+  {
+    "id": "home-127",
+    "label": "p .tl__what: Founder",
+    "html": "Founder"
+  },
+  {
+    "id": "home-128",
+    "label": "p .tl__org: TRUSTUS Solutions",
+    "html": "TRUSTUS Solutions"
+  },
+  {
+    "id": "home-129",
+    "label": "p .tl__d: Building a compliance and ethics venture: the first time the",
+    "html": "Building a compliance and ethics venture: the first time the method had to survive a market."
+  },
+  {
+    "id": "home-130",
+    "label": "p .tl__when: 2015 to 2021",
+    "html": "2015 to 2021"
+  },
+  {
+    "id": "home-131",
+    "label": "p .tl__what: Director, Ethics and Compliance",
+    "html": "Director, Ethics and Compliance"
+  },
+  {
+    "id": "home-132",
+    "label": "p .tl__org: Nexdigm",
+    "html": "Nexdigm"
+  },
+  {
+    "id": "home-133",
+    "label": "p .tl__d: Running a compliance function at scale; translating principl",
+    "html": "Running a compliance function at scale; translating principle into process, escalation and audit trail."
+  },
+  {
+    "id": "home-134",
+    "label": "p .tl__when: 2021 to now",
+    "html": "2021 to now"
+  },
+  {
+    "id": "home-135",
+    "label": "p .tl__what: Ethics advisor and researcher",
+    "html": "Ethics advisor and researcher"
+  },
+  {
+    "id": "home-136",
+    "label": "p .tl__org: Independent",
+    "html": "Independent"
+  },
+  {
+    "id": "home-137",
+    "label": "p .tl__d: AI governance research, standards, advisory and teaching; do",
+    "html": "AI governance research, standards, advisory and teaching; doctorate in AI ethics, University of Bordeaux, 2025."
+  },
+  {
+    "id": "home-138",
+    "label": "p .tl__when: June 2026 to now",
+    "html": "June 2026 to now"
+  },
+  {
+    "id": "home-139",
+    "label": "p .tl__what: Co-Founder",
+    "html": "Co-Founder"
+  },
+  {
+    "id": "home-140",
+    "label": "p .tl__org: FairPatterns",
+    "html": "FairPatterns"
+  },
+  {
+    "id": "home-141",
+    "label": "p .tl__d: Deceptive-pattern audits and automated compliance tooling fo",
+    "html": "Deceptive-pattern audits and automated compliance tooling for digital interfaces."
+  },
+  {
+    "id": "home-142",
+    "label": "h2: Start with the decision you have to defend.",
+    "html": "Start with the decision you have to defend."
+  },
+  {
+    "id": "home-143",
+    "label": "p: A product launch, an audit, a committee position or a course",
+    "html": "A product launch, an audit, a committee position or a course: the useful conversation starts with what has to be defended, and to whom."
+  },
+  {
+    "id": "home-144",
+    "label": "div .btns: Write to me Collaborate with the Lab",
+    "html": "<a class=\"btn btn--light\" href=\"contact.html\">Write to me <svg class=\"icon\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></a><a class=\"btn btn--line-light\" href=\"lab/index.html#collaborate\">Collaborate with the Lab <svg class=\"icon\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></a>"
+  }
+]

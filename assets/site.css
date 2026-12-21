@@ -897,3 +897,56 @@ mark { background: color-mix(in srgb, var(--blue) 22%, transparent); color: inhe
 .li-feed:not(:has(iframe)) { display: none; }
 .li-stream:has(.li-feed iframe) .li-empty { display: none; }
 .li-stream:has(.li-feed iframe)::after { content: ""; display: block; }
+
+/* 32. Logo in the header ---------------------------------------------------- */
+.brand__logo { display: block; flex: none; width: 56px; height: 56px; position: relative; }
+.brand__logo-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
+.brand__logo-img--dark { display: none; }
+/* Dark backgrounds use the gold-on-black variant. */
+:root[data-theme="dark"] .brand__logo-img--light { display: none; }
+:root[data-theme="dark"] .brand__logo-img--dark { display: block; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .brand__logo-img--light { display: none; }
+  :root:not([data-theme="light"]) .brand__logo-img--dark { display: block; }
+}
+body.lab .brand__logo-img--light { display: none; }
+body.lab .brand__logo-img--dark { display: block; }
+body.hero-dark .hdr:not(.is-solid) .brand__logo-img--light { display: none; }
+body.hero-dark .hdr:not(.is-solid) .brand__logo-img--dark { display: block; }
+@media (max-width: 640px) { .brand__logo { width: 46px; height: 46px; } .brand { gap: 10px; } }
+
+/* 33. LinkedIn posts and presentations -------------------------------------- */
+.feat-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 360px), 1fr)); gap: 22px; align-items: start; }
+.feat-card { display: flex; flex-direction: column; border: 1px solid var(--rule); border-radius: var(--r); background: var(--paper); overflow: hidden; }
+.feat-card__cap { padding: 14px 18px 16px; font-size: 15px; color: var(--ink-2); border-top: 1px solid var(--rule); }
+.li-post iframe { display: block; width: 100%; height: 560px; border: 0; background: #fff; }
+.pres-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 480px), 1fr)); gap: 26px; align-items: start; }
+.pres-card__view { position: relative; aspect-ratio: 16 / 9; background: var(--paper-3); }
+.pres-card__view iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.pres-card__body { padding: 18px 20px 20px; display: flex; flex-direction: column; gap: 8px; }
+.pres-card__meta { font: 500 12.5px/1.4 var(--mono); color: var(--blue); }
+.pres-card__body h3 { font: 500 clamp(20px, 2vw, 24px)/1.2 var(--serif); }
+.pres-card__body p { font-size: 15.5px; color: var(--ink-2); }
+.pres-card__links { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-top: 6px; }
+.feat-empty { margin-top: 0; }
+.feat-empty[hidden] { display: none; }
+.feat-follow { margin-top: 30px; }
+.ftr__end { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 6px 16px; }
+.ftr__edit { display: inline-flex; align-items: center; gap: 5px; color: var(--night-muted); opacity: .7; font-size: 13px; text-decoration: none; }
+.ftr__edit:hover, .ftr__edit:focus-visible { opacity: 1; text-decoration: underline; }
+
+/* 34. Header with the logo and two extra nav items -------------------------- */
+.nav a { white-space: nowrap; }
+.brand__name, .brand__sub { white-space: nowrap; }
+.brand { flex-shrink: 0; }
+@media (min-width: 961px) and (max-width: 1320px) {
+  .nav a { padding-inline: 9px; font-size: 14.5px; }
+  .nav .nav__cta { padding-inline: 13px; }
+  .hdr__in { gap: 14px; }
+  .kbtn .kbtn__t, .kbtn kbd { display: none; }
+  .kbtn { width: 44px; justify-content: center; padding: 0; }
+}
+@media (min-width: 961px) and (max-width: 1120px) {
+  .nav a { padding-inline: 7px; font-size: 14px; }
+  .brand__sub { display: none; }
+}

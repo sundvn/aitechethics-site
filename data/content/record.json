@@ -1,0 +1,327 @@
+[
+  {
+    "id": "record-1",
+    "label": "p .crumb: Sundar/Record",
+    "html": "<a href=\"index.html\">Sundar</a><span>/</span><span>Record</span>"
+  },
+  {
+    "id": "record-2",
+    "label": "h1 .display: The record, kept plainly.",
+    "html": "The record, kept plainly."
+  },
+  {
+    "id": "record-3",
+    "label": "p .lede: Qualifications, talks and the public work in between. Papers",
+    "html": "Qualifications, talks and the public work in between. Papers and patent applications live in one place, with the EXPLORE Lab, grouped by topic."
+  },
+  {
+    "id": "record-4",
+    "label": "dt: Papers",
+    "html": "Papers"
+  },
+  {
+    "id": "record-5",
+    "label": "dd: 29 papers, chapters and preprints",
+    "html": "<a href=\"lab/research.html#papers\">29 papers, chapters and preprints</a>"
+  },
+  {
+    "id": "record-6",
+    "label": "dt: Patents",
+    "html": "Patents"
+  },
+  {
+    "id": "record-7",
+    "label": "dd: 14 applications pending, 7 assigned to FairPatterns",
+    "html": "<a href=\"lab/research.html#patents\">14 applications pending, 7 assigned to FairPatterns</a>"
+  },
+  {
+    "id": "record-8",
+    "label": "dt: Doctorate",
+    "html": "Doctorate"
+  },
+  {
+    "id": "record-9",
+    "label": "dd: AI Ethics, University of Bordeaux, 2025.",
+    "html": "AI Ethics, University of Bordeaux, 2025."
+  },
+  {
+    "id": "record-10",
+    "label": "dt: Designations",
+    "html": "Designations"
+  },
+  {
+    "id": "record-11",
+    "label": "dd: Chartered Accountant, Certified Fraud Examiner.",
+    "html": "Chartered Accountant, Certified Fraud Examiner."
+  },
+  {
+    "id": "record-12",
+    "label": "div .shell.subnav__in: EducationEventsTalksAwareness workPapers and patents",
+    "html": "<a href=\"#education\">Education</a><a href=\"#events\">Events</a><a href=\"#talks\">Talks</a><a href=\"#archive\">Awareness work</a><a href=\"lab/research.html\">Papers and patents</a>"
+  },
+  {
+    "id": "record-13",
+    "label": "p .label: Doctoral research",
+    "html": "Doctoral research"
+  },
+  {
+    "id": "record-14",
+    "label": "h2 .h2: Bias enters through the interface, not only the model.",
+    "html": "Bias enters through the interface, not only the model."
+  },
+  {
+    "id": "record-15",
+    "label": "p: Doctorate in Business Administration, AI Ethics, University ",
+    "html": "Doctorate in Business Administration, AI Ethics, University of Bordeaux, 2022 to 2025. The thesis, <a href=\"https://arxiv.org/abs/2608.07477\" target=\"_blank\" rel=\"noopener\">Designing for Ethical AI</a>, examines fairness in AutoML tools used for hiring through regulation, business strategy and the HCI features that shape what a non-specialist chooses."
+  },
+  {
+    "id": "record-16",
+    "label": "p: If the interface decides which target, features and defaults",
+    "html": "If the interface decides which target, features and defaults a business user chooses, then testing the model after the choice is already too late."
+  },
+  {
+    "id": "record-17",
+    "label": "p .label: Education and designations",
+    "html": "Education and designations"
+  },
+  {
+    "id": "record-18",
+    "label": "div: Doctorate in Business Administration, AI EthicsUniversity of",
+    "html": "<span>Doctorate in Business Administration, AI Ethics</span><span>University of Bordeaux, 2022 to 2025</span>"
+  },
+  {
+    "id": "record-19",
+    "label": "div: Chartered AccountantICAI",
+    "html": "<span>Chartered Accountant</span><span>ICAI</span>"
+  },
+  {
+    "id": "record-20",
+    "label": "div: Certified Fraud ExaminerACFE",
+    "html": "<span>Certified Fraud Examiner</span><span>ACFE</span>"
+  },
+  {
+    "id": "record-21",
+    "label": "div: Bachelor of Commerce, AccountingUniversity of Madras",
+    "html": "<span>Bachelor of Commerce, Accounting</span><span>University of Madras</span>"
+  },
+  {
+    "id": "record-22",
+    "label": "div: Innovation Leadership BootcampMIT",
+    "html": "<span>Innovation Leadership Bootcamp</span><span>MIT</span>"
+  },
+  {
+    "id": "record-23",
+    "label": "div: Introduction to Data EthicsUniversity of San Francisco",
+    "html": "<span>Introduction to Data Ethics</span><span>University of San Francisco</span>"
+  },
+  {
+    "id": "record-24",
+    "label": "p .label: In the room",
+    "html": "In the room"
+  },
+  {
+    "id": "record-25",
+    "label": "h2 .h2: Events, talks and panels.",
+    "html": "Events, talks and panels."
+  },
+  {
+    "id": "record-26",
+    "label": "p .deck: Live from LinkedIn: posts about events where Sundar spoke, b",
+    "html": "Live from LinkedIn: posts about events where Sundar spoke, by him and by the organisers who tagged him."
+  },
+  {
+    "id": "record-27",
+    "label": "div .boundary.li-empty: Event posts from LinkedIn. Talks, panels and sessions, poste",
+    "html": "<span><strong>Event posts from LinkedIn.</strong> Talks, panels and sessions, posted by Sundar and by the organisers who tagged him, appear here as live LinkedIn posts.</span><a class=\"arrow-link\" href=\"https://www.linkedin.com/in/sundaraparipurnann/\" target=\"_blank\" rel=\"noopener\">Follow on LinkedIn <svg class=\"icon\" aria-hidden=\"true\"><use href=\"#i-out\"/></svg></a>"
+  },
+  {
+    "id": "record-28",
+    "label": "p .label: Talks and engagements",
+    "html": "Talks and engagements"
+  },
+  {
+    "id": "record-29",
+    "label": "h2 .h2: Speaking, panels and curriculum work.",
+    "html": "Speaking, panels and curriculum work."
+  },
+  {
+    "id": "record-30",
+    "label": "p .deck: Selected engagements, alongside teaching at London Business ",
+    "html": "Selected engagements, alongside teaching at London Business School, Symbiosis Institute of Technology, Manipal Law School and IIT Kharagpur."
+  },
+  {
+    "id": "record-31",
+    "label": "li: Harvard Kennedy School, Shorenstein CenterLightning talk at ",
+    "html": "<b>Harvard Kennedy School, Shorenstein Center</b><span>Lightning talk at the Product Management and Public Interest convening</span>"
+  },
+  {
+    "id": "record-32",
+    "label": "li: Circle of Sustainable Europe and AI Governance International",
+    "html": "<b>Circle of Sustainable Europe and AI Governance International</b><span>Talk on sustainable data ethics, in the webinar series on AI for sustainable development</span>"
+  },
+  {
+    "id": "record-33",
+    "label": "li: GRC World ForumPanel: Ethics and Consent, how ethical AI can",
+    "html": "<b>GRC World Forum</b><span>Panel: Ethics and Consent, how ethical AI can change the world</span>"
+  },
+  {
+    "id": "record-34",
+    "label": "li: MKAIConference panel: Data Monetization, pay for data",
+    "html": "<b>MKAI</b><span>Conference panel: Data Monetization, pay for data</span>"
+  },
+  {
+    "id": "record-35",
+    "label": "li: CertNexusContributor to the job task analysis for a six-hour",
+    "html": "<b>CertNexus</b><span>Contributor to the job task analysis for a six-hour Data Ethics course</span>"
+  },
+  {
+    "id": "record-36",
+    "label": "li: Society for Ethics Across the Curriculum (SEAC)Selected pres",
+    "html": "<b>Society for Ethics Across the Curriculum (SEAC)</b><span>Selected presenter: capacity building with ethical AI education</span>"
+  },
+  {
+    "id": "record-37",
+    "label": "li: #OpenBoxHost of a public conversation series on AI and machi",
+    "html": "<b>#OpenBox</b><span>Host of a public conversation series on AI and machine learning ethics</span>"
+  },
+  {
+    "id": "record-38",
+    "label": "li: All Tech Is HumanMentor for people entering the responsible-",
+    "html": "<b>All Tech Is Human</b><span>Mentor for people entering the responsible-tech field</span>"
+  },
+  {
+    "id": "record-39",
+    "label": "li: ForHumanity and CertNexusContributor to the EU AI Act Audito",
+    "html": "<b>ForHumanity and CertNexus</b><span>Contributor to the EU AI Act Auditor and Data Ethics certifications</span>"
+  },
+  {
+    "id": "record-40",
+    "label": "p .label: Awareness and open work",
+    "html": "Awareness and open work"
+  },
+  {
+    "id": "record-41",
+    "label": "h2 .h2: Ethics for people who will never read a standard.",
+    "html": "Ethics for people who will never read a standard."
+  },
+  {
+    "id": "record-42",
+    "label": "p .deck: Art, stories, games and open initiatives that carry the voca",
+    "html": "Art, stories, games and open initiatives that carry the vocabulary of AI governance to a wider audience."
+  },
+  {
+    "id": "record-43",
+    "label": "h3: Open source",
+    "html": "Open source"
+  },
+  {
+    "id": "record-44",
+    "label": "p: Public initiatives on AI ethics, open to anyone.",
+    "html": "Public initiatives on AI ethics, open to anyone."
+  },
+  {
+    "id": "record-45",
+    "label": "li: #OpenBox, an open conversation series on AI and ML ethics",
+    "html": "#OpenBox, an open conversation series on AI and ML ethics"
+  },
+  {
+    "id": "record-46",
+    "label": "li: Deceptive designs in children's apps",
+    "html": "Deceptive designs in children&#x27;s apps"
+  },
+  {
+    "id": "record-47",
+    "label": "li: Bias metrics and measures",
+    "html": "Bias metrics and measures"
+  },
+  {
+    "id": "record-48",
+    "label": "h3: Art",
+    "html": "Art"
+  },
+  {
+    "id": "record-49",
+    "label": "p: Ethics, drawn. Pieces from the awareness collection.",
+    "html": "Ethics, drawn. Pieces from the awareness collection."
+  },
+  {
+    "id": "record-50",
+    "label": "li: Diversity: pour-art colours",
+    "html": "Diversity: pour-art colours"
+  },
+  {
+    "id": "record-51",
+    "label": "li: Reckless Strokes",
+    "html": "Reckless Strokes"
+  },
+  {
+    "id": "record-52",
+    "label": "li: Doodle: Betaverse Musings",
+    "html": "Doodle: Betaverse Musings"
+  },
+  {
+    "id": "record-53",
+    "label": "li: Draw the Line",
+    "html": "Draw the Line"
+  },
+  {
+    "id": "record-54",
+    "label": "h3: Short stories",
+    "html": "Short stories"
+  },
+  {
+    "id": "record-55",
+    "label": "p: Privacy and technology, told as fiction.",
+    "html": "Privacy and technology, told as fiction."
+  },
+  {
+    "id": "record-56",
+    "label": "li: Privacy law and the play of words",
+    "html": "Privacy law and the play of words"
+  },
+  {
+    "id": "record-57",
+    "label": "li: The hot gallery and the search engine",
+    "html": "The hot gallery and the search engine"
+  },
+  {
+    "id": "record-58",
+    "label": "h3: Games, memes and Tamil",
+    "html": "Games, memes and Tamil"
+  },
+  {
+    "id": "record-59",
+    "label": "p: Explainers for people who will never read a standard.",
+    "html": "Explainers for people who will never read a standard."
+  },
+  {
+    "id": "record-60",
+    "label": "li: 20+ educational games, doodles and explainers",
+    "html": "20+ educational games, doodles and explainers"
+  },
+  {
+    "id": "record-61",
+    "label": "li: Memes on AI ethics",
+    "html": "Memes on AI ethics"
+  },
+  {
+    "id": "record-62",
+    "label": "li: Responsible AI in Tamil",
+    "html": "Responsible AI in Tamil"
+  },
+  {
+    "id": "record-63",
+    "label": "h2: Cite it, collaborate on it, or challenge it.",
+    "html": "Cite it, collaborate on it, or challenge it."
+  },
+  {
+    "id": "record-64",
+    "label": "p: Preprints and methods are shared where confidentiality allow",
+    "html": "Preprints and methods are shared where confidentiality allows. If a finding does not hold, the record should say so."
+  },
+  {
+    "id": "record-65",
+    "label": "div .btns: Write to me Papers and patents",
+    "html": "<a class=\"btn btn--light\" href=\"contact.html\">Write to me <svg class=\"icon\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></a><a class=\"btn btn--line-light\" href=\"lab/research.html\">Papers and patents <svg class=\"icon\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></a>"
+  }
+]
