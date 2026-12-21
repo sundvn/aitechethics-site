@@ -96,7 +96,7 @@ Add an entry with **Type** set to Book (featured at the top) and paste the book'
 ```
 
 ### Cartoon (hand-drawn)
-Set **Type** to Cartoon (hand-drawn) and paste the Drive link of the drawing. Cartoons appear in their own carousel, right after Memes.
+Set **Type** to Cartoon (hand-drawn) and paste the Drive link of the drawing. Cartoons appear in their own carousel, right after Memes. The drawing can be an image or a PDF in Drive; the card shows the Drive thumbnail (page 1 for a PDF). Opening a single-page PDF shows the large drawing. If a PDF cartoon has several pages, set **Number of pages** to the page count so opening it shows the full Drive preview.
 
 ### Disclaimer
 A small note is shown under the Memes and Cartoons carousels: "These memes and cartoons are contextual references, used to raise awareness of AI ethics issues. They are not meant to portray or malign any organisation or individual." To change it, edit the block with ID `content-5` under **Page text > Content page** in Pages CMS.

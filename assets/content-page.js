@@ -145,6 +145,11 @@
       if (drive) driveThumbs(drive).forEach(function (u) { m.faces.push(u); });
       if (!m.faces.length) return null;
       if (drive) m.openHref = drive.open; else { m.openHref = uploaded; m.openLabel = 'Open image'; }
+      /* Multi-page PDF cartoon ("pages" > 1): open the Drive preview instead of the page-1 thumbnail. */
+      var pages = parseInt(e.pages, 10);
+      if (section === 'cartoons' && drive && !drive.slides && ((pages > 1) || truthy(e.multipage))) {
+        m.kind = 'embed'; m.embed = drive.embed; m.player = 'book';
+      }
       return m;
     }
     if (section === 'videos') {

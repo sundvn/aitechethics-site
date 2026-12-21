@@ -139,6 +139,10 @@ content:
       media: content_images
       path: assets/img/content
     description: 'Secondary option: upload an image instead of using Drive, or a cover picture for a podcast or video. If both are set, the uploaded image is shown on the card.'
+  - name: pages
+    label: Number of pages (PDF cartoons, optional)
+    type: number
+    description: Only for cartoons that are PDFs. Leave empty for a single-page PDF or an image; opening it then shows the large drawing. If the PDF has more than one page, enter the page count (2 or more) so opening it shows the full Drive preview with every page.
   - name: slides
     label: Native Google Slides deck given as a bare ID
     type: boolean
