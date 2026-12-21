@@ -8,7 +8,7 @@ Static website for AI TECH ETHICS: plain HTML, one stylesheet, small scripts and
 | --- | --- |
 | Site title, logos, LinkedIn profile link | `data/site.json` |
 | LinkedIn posts | `data/linkedin.json` (shown in the LinkedIn posts carousel on `content.html`) |
-| Content: images (memes, other images), hand-drawn cartoons, videos, presentations, documents, podcasts | `data/content-items.json` (shown on `content.html`) |
+| Content: book, memes, hand-drawn cartoons, videos, presentations, documents, podcasts, other images | `data/content-items.json` (shown on `content.html`) |
 | Images for memes, cartoons, covers and thumbnails | `assets/img/content/` |
 | Page text, one file per page | `data/content/*.json` |
 | Logo images, favicon | `assets/img/` |
@@ -21,7 +21,7 @@ First-time login:
 1. Open https://app.pagescms.org/github/sundvn/aitechethics-site (the **Edit** link in the site footer goes to the same place).
 2. Choose **Sign in with GitHub** and sign in as `sundvn`.
 3. When GitHub asks, install or authorize the **Pages CMS** GitHub App. Choose **Only select repositories** and pick `aitechethics-site` (or all repositories), then approve.
-4. Back in Pages CMS, open `sundvn/aitechethics-site`. The sidebar lists **Site title and logo**, **Content: LinkedIn posts**, **Content: images, videos, presentations, podcasts**, **Page text** and **Logos and images**.
+4. Back in Pages CMS, open `sundvn/aitechethics-site`. The sidebar lists **Site title and logo**, **Content: LinkedIn posts**, **Content: book, memes, cartoons, videos, presentations, podcasts**, **Page text** and **Logos and images**.
 
 Only a GitHub account with write access to this repository can save changes. Visitors who click Edit but cannot sign in with such an account cannot change anything.
 
@@ -45,9 +45,9 @@ LinkedIn posts are shown in the **LinkedIn posts** carousel on the Content page 
 
 The two entries marked `"placeholder": true` are examples. They are not shown on the site. Replace them or delete them. Only public posts can be embedded. Optional: add a **Title**, a **Date**, or a **Thumbnail image** for the card face. Without a thumbnail the card shows the caption or title. Clicking the centre card opens the LinkedIn embed with a **View on LinkedIn** link. If no posts are listed, the LinkedIn carousel is hidden.
 
-## How to add content (images, videos, presentations, podcasts)
+## How to add content (book, memes, cartoons, videos, presentations, podcasts)
 
-The **Content** page (`content.html`) shows up to six carousels, stacked from top to bottom, each with a heading: **Images** (memes, other images), **Cartoons (hand-drawn)**, **Videos**, **Presentations** (decks and documents), **Podcasts** and **LinkedIn posts**. Links at the top of the page jump to a section. A carousel with no real items is hidden; if every carousel is empty the page shows a short note. The old `presentations.html` and `linkedin.html` redirect to this page.
+The **Content** page (`content.html`) starts with a featured **Book** section, then up to seven carousels stacked from top to bottom, each with a heading: **Memes**, **Cartoons (hand-drawn)**, **Videos**, **Presentations** (decks and documents), **Podcasts**, **LinkedIn posts** and **Images** (other images). Links at the top of the page jump to a section. A section with no real items is hidden; if every section is empty the page shows a short note. The old `presentations.html` and `linkedin.html` redirect to this page.
 
 Images, videos, presentations, documents and podcasts come from `data/content-items.json`. LinkedIn posts come from `data/linkedin.json` (see above).
 
@@ -58,10 +58,11 @@ Each carousel is a 3D coverflow: the centre item is large and flat, and its neig
 | Field | Meaning |
 | --- | --- |
 | `drive` | **Main field.** Google Drive share link or file ID. The file must be shared as **Anyone with the link: Viewer**. |
-| `type` | `image`, `cartoon`, `video`, `presentation`, `document` or `podcast`. This decides the carousel. `cartoon` goes in the separate Cartoons (hand-drawn) carousel. Older `meme` values still work and appear under Images. |
+| `type` | `meme`, `cartoon`, `image`, `video`, `presentation`, `document`, `podcast` or `book`. This decides the section. `meme` goes in Memes, `cartoon` in Cartoons (hand-drawn), `image` in Images at the bottom, `book` in the featured Book section. |
 | `title` | Title shown on the card and when opened. |
 | `link` | A link outside Drive: for podcasts a Spotify, Apple Podcasts or YouTube link; for videos a YouTube link. (`video` is still read as well.) |
-| `tag` | Optional label on the card, for example `Meme` or `Cartoon`. |
+| `tag` | Optional label on the card. |
+| `subtitle`, `author`, `publisher`, `edition`, `year` | Book only, all optional. `year` is shown only when filled in. |
 | `event` | Optional event, venue or show. |
 | `date` | Used to sort newest first within each carousel, for example `March 2026`, `12 March 2026` or `2026-03-12`. Items without a readable date come last. |
 | `description` | Optional one or two lines. |
@@ -73,23 +74,32 @@ Each carousel is a 3D coverflow: the centre item is large and flat, and its neig
 1. Put the file in Google Drive.
 2. Click **Share** and set **General access** to **Anyone with the link: Viewer**. Without this the site cannot show the file.
 3. Click **Copy link**. Links look like `https://drive.google.com/file/d/<ID>/view?usp=sharing`, or `https://docs.google.com/presentation/d/<ID>/edit?usp=sharing` for native Google Slides.
-4. In Pages CMS open **Content: images, videos, presentations, podcasts**, add an entry, paste the link into **Google Drive link (paste here)**, choose the **Type**, fill in **Title**, **Date** and any optional fields, make sure **Placeholder** is off, and save.
+4. In Pages CMS open **Content: book, memes, cartoons, videos, presentations, podcasts**, add an entry, paste the link into **Google Drive link (paste here)**, choose the **Type**, fill in **Title**, **Date** and any optional fields, make sure **Placeholder** is off, and save.
 
 Images and cartoons are shown by linking to Google Drive; do not store copies of them in this repository. Every Drive file must be shared as **Anyone with the link: Viewer**.
 
 The page reads the file ID from the link, so paste the link exactly as Drive gives it (a bare file ID also works).
 
-### Image (meme, other image)
-Paste a Drive link. Optionally set **Label on the card** to Meme.
+### Meme
+Set **Type** to Meme and paste the Drive link. Memes appear in the Memes carousel.
+```json
+{ "drive": "https://drive.google.com/file/d/<ID>/view?usp=sharing", "type": "meme", "title": "Title", "date": "June 2026" }
+```
+
+### Image (other images)
+Set **Type** to Image for images that are not memes or cartoons. They appear in the Images carousel at the bottom of the page.
+
+### Book
+Add an entry with **Type** set to Book (featured at the top) and paste the book's Drive link (a PDF shared as Anyone with the link: Viewer). It appears as a featured section at the top of the Content page, with the cover on the left and a **Read the book** button that opens the full Drive preview. Optional fields: **Subtitle**, **Author**, **Publisher** (shown as "Published by ..."), **Edition and publication date**, and **Publication year** (leave empty to show no year). **Description** can hold several paragraphs; leave a blank line between them. Only the first visible book entry is shown. A **Book** link in the site footer points to `content.html#book`.
+```json
+{ "drive": "https://drive.google.com/file/d/<ID>/view?usp=sharing", "type": "book", "title": "#BetaverseMusings", "subtitle": "Satire, Sarcasm, and Expressions associated with AI Ethics and Governance", "author": "Sundaraparipurnan Narayanan", "publisher": "AI Tech Ethics", "edition": "First edition, August 2024", "year": "" }
+```
 
 ### Cartoon (hand-drawn)
-Set **Type** to Cartoon (hand-drawn) and paste the Drive link of the drawing. Cartoons appear in their own carousel, right after Images.
+Set **Type** to Cartoon (hand-drawn) and paste the Drive link of the drawing. Cartoons appear in their own carousel, right after Memes.
 
 ### Disclaimer
-A small note is shown under the Images and Cartoons carousels: "These memes and cartoons are contextual references, used to raise awareness of AI ethics issues. They are not meant to portray or malign any organisation or individual." To change it, edit the block with ID `content-5` under **Page text > Content page** in Pages CMS.
-```json
-{ "drive": "https://drive.google.com/file/d/<ID>/view?usp=sharing", "type": "image", "tag": "Meme", "title": "Title", "date": "June 2026" }
-```
+A small note is shown under the Memes and Cartoons carousels: "These memes and cartoons are contextual references, used to raise awareness of AI ethics issues. They are not meant to portray or malign any organisation or individual." To change it, edit the block with ID `content-5` under **Page text > Content page** in Pages CMS.
 
 ### Presentation or document
 Paste the Drive link (PDF, PPTX, native Google Slides or another Drive file) and set **Type** to Presentation or Document. Decks and documents open in a viewer with an **Open in Drive** link. Native Google Slides use `https://docs.google.com/presentation/d/<ID>/embed`; other Drive files use `https://drive.google.com/file/d/<ID>/preview`.

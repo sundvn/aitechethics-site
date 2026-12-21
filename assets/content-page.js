@@ -25,12 +25,13 @@
   var carousels = [];
 
   var SECTIONS = [
-    { id: 'images', title: 'Images', labelId: 'content-images' },
+    { id: 'memes', title: 'Memes', labelId: 'content-memes' },
     { id: 'cartoons', title: 'Cartoons (hand-drawn)', labelId: 'content-cartoons' },
     { id: 'videos', title: 'Videos', labelId: 'content-videos' },
     { id: 'presentations', title: 'Presentations', labelId: 'content-presentations' },
     { id: 'podcasts', title: 'Podcasts', labelId: 'content-podcasts' },
-    { id: 'linkedin', title: 'LinkedIn posts', labelId: 'content-linkedin' }
+    { id: 'linkedin', title: 'LinkedIn posts', labelId: 'content-linkedin' },
+    { id: 'images', title: 'Images', labelId: 'content-images' }
   ];
   var SINGULAR = { image: 'Image', meme: 'Meme', cartoon: 'Cartoon', video: 'Video', presentation: 'Presentation', document: 'Document', podcast: 'Podcast', linkedin: 'LinkedIn post' };
 
@@ -121,7 +122,8 @@
   }
   function sectionFor(t) {
     if (t === 'cartoon' || t === 'cartoons' || t === 'doodle' || t === 'hand-drawn') return 'cartoons';
-    if (t === 'image' || t === 'meme' || t === 'photo' || t === 'art') return 'images';
+    if (t === 'meme' || t === 'memes') return 'memes';
+    if (t === 'image' || t === 'photo' || t === 'art') return 'images';
     if (t === 'video') return 'videos';
     if (t === 'podcast' || t === 'audio') return 'podcasts';
     return 'presentations';
@@ -137,7 +139,7 @@
     var section = sectionFor(type);
     var m = { item: e, type: type, section: section, drive: drive, faces: [], kind: 'embed', openHref: null, openLabel: 'Open in Drive', embed: null, badge: e.tag ? String(e.tag) : label(type) };
 
-    if (section === 'images' || section === 'cartoons') {
+    if (section === 'images' || section === 'memes' || section === 'cartoons') {
       m.kind = 'image';
       if (uploaded) m.faces.push(uploaded);
       if (drive) driveThumbs(drive).forEach(function (u) { m.faces.push(u); });
@@ -472,10 +474,61 @@
     if (window.MutationObserver) new MutationObserver(function () { p.innerHTML = src.innerHTML; p.hidden = !src.textContent.trim(); }).observe(src, { childList: true, subtree: true, characterData: true });
   }
 
+
+  /* ---------- featured book ---------- */
+  function renderBook(list) {
+    var hostB = document.getElementById('content-book');
+    if (!hostB) return null;
+    var e = null;
+    for (var i = 0; i < list.length; i++) { var x = list[i]; if (x && typeof x === 'object' && x.placeholder !== true && normType(x.type) === 'book') { e = x; break; } }
+    if (!e) return null;
+    var drive = parseDrive(e.drive, false);
+    if (!drive) return null;
+    var sec = el('section', 'book'); sec.id = 'book'; sec.setAttribute('aria-labelledby', 'book-h');
+    var coverBtn = el('button', 'book__cover'); coverBtn.type = 'button'; coverBtn.setAttribute('aria-label', 'Read the book' + (e.title ? ': ' + e.title : ''));
+    var img = document.createElement('img'); img.alt = e.title ? 'Cover of ' + e.title : 'Book cover'; img.decoding = 'async';
+    var faces = driveThumbs(drive), fi = 0; img.src = faces[0];
+    img.addEventListener('error', function () { fi++; if (fi < faces.length) img.src = faces[fi]; else { img.remove(); coverBtn.classList.add('is-text'); coverBtn.appendChild(el('span', 'book__cover-text', e.title || 'Book')); } });
+    coverBtn.appendChild(img);
+    var body = el('div', 'book__body');
+    body.appendChild(el('p', 'book__kicker mono', 'Book'));
+    var h = el('h2', 'h2 book__title', e.title || 'Book'); h.id = 'book-h'; body.appendChild(h);
+    if (e.subtitle) body.appendChild(el('p', 'book__subtitle', String(e.subtitle)));
+    if (e.author) body.appendChild(el('p', 'book__author', 'by ' + e.author));
+    var meta = [e.publisher ? 'Published by ' + e.publisher : '', e.edition, e.year].filter(Boolean).join('  ·  ');
+    if (meta) body.appendChild(el('p', 'book__meta', meta));
+    if (e.description) {
+      var paras = Array.isArray(e.description) ? e.description : String(e.description).split(/\n\s*\n/);
+      paras.forEach(function (t) { t = String(t).trim(); if (t) body.appendChild(el('p', 'book__desc', t)); });
+    }
+    var actions = el('div', 'book__actions');
+    var read = el('button', 'btn btn--pri', 'Read the book'); read.type = 'button';
+    actions.appendChild(read);
+    var open = el('a', 'arrow-link', 'Open in Drive'); open.href = drive.open; open.target = '_blank'; open.rel = 'noopener';
+    actions.appendChild(open);
+    body.appendChild(actions);
+    sec.appendChild(coverBtn); sec.appendChild(body);
+    function openBook(trigger) {
+      lastFocus = trigger;
+      if (!viewer || typeof viewer.showModal !== 'function') { window.open(drive.open, '_blank', 'noopener'); return; }
+      document.getElementById('viewer-title').textContent = e.title || 'Book';
+      var link = document.getElementById('viewer-open'); link.href = drive.open; link.textContent = 'Open in Drive'; link.hidden = false;
+      var holder = document.getElementById('viewer-frame'); holder.textContent = ''; holder.className = 'viewer__frame viewer__frame--book';
+      var f = document.createElement('iframe'); f.src = drive.embed; f.title = e.title || 'Book'; f.allowFullscreen = true;
+      holder.appendChild(f); viewer.showModal();
+    }
+    read.addEventListener('click', function () { openBook(read); });
+    coverBtn.addEventListener('click', function () { openBook(coverBtn); });
+    hostB.textContent = ''; hostB.appendChild(sec); hostB.hidden = false;
+    return sec;
+  }
+
   Promise.all([loadList(host.getAttribute('data-src')), loadList(host.getAttribute('data-linkedin'))]).then(function (res) {
-    var groups = { images: [], cartoons: [], videos: [], presentations: [], podcasts: [], linkedin: [] };
-    var items = res[0].filter(function (e) { return e && typeof e === 'object' && e.placeholder !== true; })
-      .map(function (e, i) { return { e: e, i: i, t: normType(e.type), d: dateValue(e.date) }; });
+    var bookSec = renderBook(Array.isArray(res[0]) ? res[0] : []);
+    if (bookSec && jump) { var ba = el('a', 'chip', 'Book'); ba.href = '#book'; jump.appendChild(ba); }
+    var groups = { memes: [], images: [], cartoons: [], videos: [], presentations: [], podcasts: [], linkedin: [] };
+    var items = res[0].filter(function (e) { return e && typeof e === 'object' && e.placeholder !== true && normType(e.type) !== 'book'; })
+      .map(function (e, i) { var t = normType(e.type); if (t === 'image' && /^meme$/i.test(String(e.tag || '').trim())) t = 'meme'; return { e: e, i: i, t: t, d: dateValue(e.date) }; });
     items.sort(function (a, b) {
       if (a.d != null && b.d != null && a.d !== b.d) return b.d - a.d;
       if (a.d != null && b.d == null) return -1;
@@ -497,15 +550,17 @@
       if (!groups[s.id].length) return;
       var c = new Carousel(s, groups[s.id]);
       host.appendChild(c.el); carousels.push(c); shown++;
-      if (s.id === 'images' || s.id === 'cartoons') addNote(c.el);
+      if (s.id === 'memes' || s.id === 'cartoons') addNote(c.el);
       if (jump) { var a = el('a', 'chip', s.title); a.href = '#' + s.id; jump.appendChild(a); }
     });
-    if (!shown) { if (empty) empty.hidden = false; return; }
-    if (jump && shown > 1) jump.hidden = false;
+    if (!shown && !bookSec) { if (empty) empty.hidden = false; return; }
+    if (jump && shown + (bookSec ? 1 : 0) > 1) jump.hidden = false;
     relayout();
     if (location.hash) {
-      var target = document.getElementById(location.hash.slice(1));
-      if (target && target.classList.contains('cf-section')) setTimeout(function () { target.scrollIntoView({ block: 'start' }); }, 50);
+      var hash = location.hash.slice(1);
+      if (hash === 'images' && !document.getElementById('images') && document.getElementById('memes')) hash = 'memes';
+      var target = document.getElementById(hash);
+      if (target && (target.classList.contains('cf-section') || target.classList.contains('book'))) setTimeout(function () { target.scrollIntoView({ block: 'start' }); }, 50);
     }
   });
 })();

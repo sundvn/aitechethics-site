@@ -72,7 +72,7 @@ content:
     type: boolean
     description: Leave on only for example entries. Turn it off, or delete the entry, for real posts.
 - name: content_items
-  label: 'Content: images, cartoons, videos, presentations, podcasts'
+  label: 'Content: book, memes, cartoons, videos, presentations, podcasts'
   type: file
   path: data/content-items.json
   list: true
@@ -91,10 +91,12 @@ content:
     required: true
     options:
       values:
-      - value: image
-        label: Image (memes, cartoons, other images)
+      - value: meme
+        label: Meme
       - value: cartoon
         label: Cartoon (hand-drawn)
+      - value: image
+        label: Image (other images)
       - value: video
         label: Video
       - value: presentation
@@ -103,7 +105,10 @@ content:
         label: Document
       - value: podcast
         label: Podcast
-    description: Images go in the Images carousel, cartoons in Cartoons (hand-drawn), videos in Videos, presentations and documents in Presentations, podcasts in Podcasts.
+      - value: book
+        label: Book (featured at the top)
+    description: Memes go in the Memes carousel, cartoons in Cartoons (hand-drawn), videos in Videos, presentations and documents in Presentations, podcasts in Podcasts. Image is for other images, shown in an Images carousel
+      at the bottom. The book is shown as a featured section at the top of the page.
   - name: title
     label: Title
     type: string
@@ -115,7 +120,7 @@ content:
   - name: tag
     label: Label on the card (optional)
     type: string
-    description: Optional label on the card, for example Meme. Leave empty to show the type.
+    description: Optional label on the card. Leave empty to show the type.
   - name: event
     label: Event, venue or show (optional)
     type: string
@@ -126,6 +131,7 @@ content:
   - name: description
     label: Description (optional)
     type: text
+    description: Optional one or two lines. For the book, leave a blank line between paragraphs.
   - name: image
     label: Upload an image or cover (optional)
     type: image
@@ -137,6 +143,24 @@ content:
     label: Native Google Slides deck given as a bare ID
     type: boolean
     description: Turn on only if the Drive field holds a bare file ID of a native Google Slides deck. Full Slides links are detected automatically.
+  - name: subtitle
+    label: Subtitle (book, optional)
+    type: string
+  - name: author
+    label: Author (book, optional)
+    type: string
+  - name: publisher
+    label: Publisher (book, optional)
+    type: string
+    description: Shown as "Published by ...".
+  - name: edition
+    label: Edition and publication date (book, optional)
+    type: string
+    description: For example "First edition, August 2024".
+  - name: year
+    label: Publication year (book, optional)
+    type: string
+    description: Leave empty to show no year.
   - name: placeholder
     label: Placeholder (hidden on the site)
     type: boolean
