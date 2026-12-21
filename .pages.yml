@@ -105,6 +105,8 @@ content:
         label: Document
       - value: podcast
         label: Podcast
+      - value: framework
+        label: Framework
       - value: book
         label: Book (featured at the top)
     description: Memes go in the Memes carousel, cartoons in Cartoons (hand-drawn), videos in Videos, presentations and documents in Presentations, podcasts in Podcasts. Image is for other images, shown in an Images carousel

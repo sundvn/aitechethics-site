@@ -9,6 +9,7 @@
    Reads data/content-items.json and data/linkedin.json. Entries with "placeholder": true are skipped.
    Item fields: type (image | meme | cartoon | video | presentation | document | podcast),
    title, event, date, description, drive (Google Drive link or ID), link (podcast / video URL),
+   type framework goes in the Frameworks carousel (right after Presentations) and behaves like an image.
    image (uploaded cover or image, optional), tag (optional label such as Meme or Cartoon),
    slides (true for a native Google Slides deck given as a bare ID), pdf (fallback PDF in the repo).
    LinkedIn entries: embed, caption, image (optional thumbnail). */
@@ -29,11 +30,12 @@
     { id: 'cartoons', title: 'Cartoons (hand-drawn)', labelId: 'content-cartoons' },
     { id: 'videos', title: 'Videos', labelId: 'content-videos' },
     { id: 'presentations', title: 'Presentations', labelId: 'content-presentations' },
+    { id: 'frameworks', title: 'Frameworks', labelId: 'content-frameworks' },
     { id: 'podcasts', title: 'Podcasts', labelId: 'content-podcasts' },
     { id: 'linkedin', title: 'LinkedIn posts', labelId: 'content-linkedin' },
     { id: 'images', title: 'Images', labelId: 'content-images' }
   ];
-  var SINGULAR = { image: 'Image', meme: 'Meme', cartoon: 'Cartoon', video: 'Video', presentation: 'Presentation', document: 'Document', podcast: 'Podcast', linkedin: 'LinkedIn post' };
+  var SINGULAR = { image: 'Image', meme: 'Meme', cartoon: 'Cartoon', video: 'Video', presentation: 'Presentation', document: 'Document', podcast: 'Podcast', framework: 'Framework', linkedin: 'LinkedIn post' };
 
   function stripJsonc(s) {
     var out = '', i = 0, inStr = false;
@@ -119,7 +121,7 @@
   function normType(t) {
     t = String(t || '').trim().toLowerCase();
     if (!t) return 'presentation';
-    var map = { images: 'image', memes: 'meme', cartoons: 'cartoon', videos: 'video', presentations: 'presentation', documents: 'document', doc: 'document', podcasts: 'podcast', deck: 'presentation', slides: 'presentation' };
+    var map = { images: 'image', memes: 'meme', cartoons: 'cartoon', videos: 'video', presentations: 'presentation', frameworks: 'framework', documents: 'document', doc: 'document', podcasts: 'podcast', deck: 'presentation', slides: 'presentation' };
     return map[t] || t;
   }
   function sectionFor(t) {
@@ -128,6 +130,7 @@
     if (t === 'image' || t === 'photo' || t === 'art') return 'images';
     if (t === 'video') return 'videos';
     if (t === 'podcast' || t === 'audio') return 'podcasts';
+    if (t === 'framework' || t === 'frameworks') return 'frameworks';
     return 'presentations';
   }
   function label(t) { return SINGULAR[t] || (t.charAt(0).toUpperCase() + t.slice(1)); }
@@ -145,7 +148,7 @@
     var section = sectionFor(type);
     var m = { item: e, type: type, section: section, drive: drive, faces: [], kind: 'embed', openHref: null, openLabel: 'Open in Drive', embed: null, badge: e.tag ? String(e.tag) : label(type) };
 
-    if (section === 'images' || section === 'memes' || section === 'cartoons') {
+    if (section === 'images' || section === 'memes' || section === 'cartoons' || section === 'frameworks') {
       m.kind = 'image';
       if (uploaded) m.faces.push(uploaded);
       if (drive) driveThumbs(drive).forEach(function (u) { m.faces.push(u); });
@@ -258,7 +261,7 @@
     this.el = sec; this.stage = stage; this.track = track; this.prev = prev; this.next = next; this.dots = dots; this.count = count; this.caption = caption;
 
     items.forEach(function (m, i) {
-      var s = el('div', 'cf__slide cf__slide--' + m.kind);
+      var s = el('div', 'cf__slide cf__slide--' + m.kind + (m.section === 'frameworks' ? ' cf__slide--framework' : ''));
       s.setAttribute('role', 'group'); s.setAttribute('aria-roledescription', 'slide');
       s.setAttribute('aria-label', (i + 1) + ' of ' + items.length + (m.item.title ? ': ' + m.item.title : ''));
       self.face(m, s);
@@ -537,7 +540,7 @@
   Promise.all([loadList(host.getAttribute('data-src')), loadList(host.getAttribute('data-linkedin'))]).then(function (res) {
     var bookSec = renderBook(Array.isArray(res[0]) ? res[0] : []);
     if (bookSec && jump) { var ba = el('a', 'chip', 'Book'); ba.href = '#book'; jump.appendChild(ba); }
-    var groups = { memes: [], images: [], cartoons: [], videos: [], presentations: [], podcasts: [], linkedin: [] };
+    var groups = { memes: [], images: [], cartoons: [], videos: [], presentations: [], frameworks: [], podcasts: [], linkedin: [] };
     var items = res[0].filter(function (e) { return e && typeof e === 'object' && e.placeholder !== true && normType(e.type) !== 'book'; })
       .map(function (e, i) { var t = normType(e.type); if (t === 'image' && /^meme$/i.test(String(e.tag || '').trim())) t = 'meme'; return { e: e, i: i, t: t, d: dateValue(e.date) }; });
     items.sort(function (a, b) {

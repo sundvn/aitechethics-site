@@ -58,7 +58,7 @@ Each carousel is a 3D coverflow: the centre item is large and flat, and its neig
 | Field | Meaning |
 | --- | --- |
 | `drive` | **Main field.** Google Drive share link or file ID. The file must be shared as **Anyone with the link: Viewer**. |
-| `type` | `meme`, `cartoon`, `image`, `video`, `presentation`, `document`, `podcast` or `book`. This decides the section. `meme` goes in Memes, `cartoon` in Cartoons (hand-drawn), `image` in Images at the bottom, `book` in the featured Book section. |
+| `type` | `meme`, `cartoon`, `image`, `video`, `presentation`, `document`, `framework`, `podcast` or `book`. This decides the section. `meme` goes in Memes, `cartoon` in Cartoons (hand-drawn), `image` in Images at the bottom, `book` in the featured Book section. |
 | `title` | Title shown on the card and when opened. |
 | `link` | A link outside Drive: for podcasts a Spotify, Apple Podcasts or YouTube link; for videos a YouTube link. (`video` is still read as well.) |
 | `tag` | Optional label on the card. |
@@ -107,6 +107,13 @@ Paste the Drive link (PDF, PPTX, native Google Slides or another Drive file) and
 { "drive": "https://drive.google.com/file/d/<ID>/view?usp=sharing", "type": "presentation", "title": "Title of the deck", "event": "Event or venue", "date": "March 2026" }
 ```
 Fallback: if `drive` is empty, an entry may use `"pdf": "assets/decks/file.pdf"` for a PDF stored in the repository.
+
+### Framework
+Set **Type** to Framework and paste the Drive link of the framework image (PNG or JPG, shared as Anyone with the link: Viewer). Frameworks appear in their own **Frameworks** carousel, right after Presentations. The card shows the Drive thumbnail, and clicking the centre card opens the larger image. The Frameworks section stays hidden while it has no entries.
+
+```json
+{ "drive": "https://drive.google.com/file/d/<ID>/view?usp=sharing", "type": "framework", "title": "CRISP Framework" }
+```
 
 ### Video
 Set **Type** to Video and paste a Drive video link into **Google Drive link**, or a YouTube link into **Link outside Drive**.
