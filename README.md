@@ -8,7 +8,8 @@ Static website for AI TECH ETHICS: plain HTML, one stylesheet, small scripts and
 | --- | --- |
 | Site title, logos, LinkedIn profile link | `data/site.json` |
 | Featured LinkedIn posts | `data/linkedin.json` (shown on `linkedin.html`) |
-| Presentations (Google Drive) | `data/presentations.json` (shown on `presentations.html`) |
+| Content: presentations, memes, cartoons, documents, videos | `data/content-items.json` (shown on `content.html`) |
+| Images for memes and cartoons | `assets/img/content/` |
 | Page text, one file per page | `data/content/*.json` |
 | Logo images, favicon | `assets/img/` |
 
@@ -20,7 +21,7 @@ First-time login:
 1. Open https://app.pagescms.org/github/sundvn/aitechethics-site (the **Edit** link in the site footer goes to the same place).
 2. Choose **Sign in with GitHub** and sign in as `sundvn`.
 3. When GitHub asks, install or authorize the **Pages CMS** GitHub App. Choose **Only select repositories** and pick `aitechethics-site` (or all repositories), then approve.
-4. Back in Pages CMS, open `sundvn/aitechethics-site`. The sidebar lists **Site title and logo**, **LinkedIn posts**, **Presentations**, **Page text** and **Logos and images**.
+4. Back in Pages CMS, open `sundvn/aitechethics-site`. The sidebar lists **Site title and logo**, **LinkedIn posts**, **Content (presentations, memes, cartoons)**, **Page text** and **Logos and images**.
 
 Only a GitHub account with write access to this repository can save changes. Visitors who click Edit but cannot sign in with such an account cannot change anything.
 
@@ -42,15 +43,34 @@ Each page has a list of text blocks under **Page text**. `Where it appears` says
 
 The two entries marked `"placeholder": true` are examples. They are not shown on the site. Replace them or delete them. Only public posts can be embedded. If no posts are listed, the page shows a short note and a **Follow on LinkedIn** link.
 
-## How to add a presentation (Google Drive)
+## How to add content (presentations, memes, cartoons, documents, videos)
 
-1. Put the deck in Google Drive (PDF, PPTX or a native Google Slides deck).
+All of these appear on the **Content** page (`content.html`). The old `presentations.html` redirects there. The list is `data/content-items.json`.
+
+Each item has:
+
+| Field | Meaning |
+| --- | --- |
+| `type` | `presentation`, `meme`, `cartoon`, `document` or `video`. Other types also work: they show as an image if an image is given, otherwise as a Drive embed. |
+| `title` | Title shown on the card. |
+| `event` | Optional event or venue. |
+| `date` | Used to sort newest first, for example `March 2026`, `12 March 2026` or `2026-03-12`. Items without a readable date come last. |
+| `description` | Optional one or two lines. |
+| `drive` | Google Drive share link or file ID. |
+| `image` | For memes and cartoons: an image uploaded to `assets/img/content/`. If both `image` and `drive` are set, the uploaded image is shown. |
+| `video` | For videos: a YouTube link. A Drive video link can go in `drive` instead. |
+| `slides` | `true` only if `drive` is a bare file ID of a native Google Slides deck. |
+| `placeholder` | `true` hides the item. |
+
+### Presentation or document from Google Drive
+1. Put the deck or document in Google Drive (PDF, PPTX, a native Google Slides deck, or another Drive file).
 2. In Drive, click **Share** and set **General access** to **Anyone with the link: Viewer**. Without this the embedded viewer cannot load the file.
 3. Click **Copy link**. The link looks like `https://drive.google.com/file/d/<ID>/view?usp=sharing` for PDFs and PPTX files, or `https://docs.google.com/presentation/d/<ID>/edit?usp=sharing` for Google Slides.
-4. In Pages CMS open **Presentations**, add an entry and fill in **Title**, **Event or venue**, **Date**, **Description**, and paste the link into **Google Drive link**. Make sure **Placeholder** is off. Save.
-5. Or edit `data/presentations.json` directly:
+4. In Pages CMS open **Content (presentations, memes, cartoons)**, add an entry, choose the **Type**, fill in **Title**, **Event or venue**, **Date** and **Description**, and paste the link into **Google Drive link or file ID**. Make sure **Placeholder** is off. Save.
+5. Or edit `data/content-items.json` directly:
    ```json
    {
+     "type": "presentation",
      "title": "Title of the deck",
      "event": "Event or venue",
      "date": "March 2026",
@@ -59,12 +79,37 @@ The two entries marked `"placeholder": true` are examples. They are not shown on
    }
    ```
 
-The page reads the file ID from the link, so you can paste the link exactly as Drive gives it (a bare file ID also works). PDFs, PPTX and other Drive files are shown with `https://drive.google.com/file/d/<ID>/preview`; native Google Slides links are shown with `https://docs.google.com/presentation/d/<ID>/embed`. If you enter only a bare ID for a native Google Slides deck, also set `"type": "slides"`. Each card has an **Open in Drive** link.
+The page reads the file ID from the link, so you can paste the link exactly as Drive gives it (a bare file ID also works). PDFs, PPTX and other Drive files are shown with `https://drive.google.com/file/d/<ID>/preview`; native Google Slides links are shown with `https://docs.google.com/presentation/d/<ID>/embed`. Each card has an **Open in Drive** link.
 
 Fallback: if `drive` is empty, an entry may use `"pdf": "assets/decks/file.pdf"` for a PDF stored in the repository.
 
-The placeholder entries are examples and are not shown on the site.
+### Meme or cartoon
+Either upload the image or keep it in Google Drive.
+
+**Upload (Pages CMS):**
+1. In Pages CMS open **Content (presentations, memes, cartoons)** and add an entry.
+2. Set **Type** to Meme or Cartoon, and fill in **Title**, **Date** and optionally **Description**.
+3. Under **Image upload**, upload the image. It is stored in `assets/img/content/`.
+4. Make sure **Placeholder** is off, then save.
+
+**Google Drive:**
+1. Upload the image to Drive and set **General access** to **Anyone with the link: Viewer**.
+2. Copy the link and paste it into **Google Drive link or file ID**.
+
+Drive images are shown with `https://drive.google.com/thumbnail?id=<ID>&sz=w1600`. If that does not load, the page tries `https://lh3.googleusercontent.com/d/<ID>=w1600`, and then the Drive preview viewer. Clicking an image opens it larger; each card also has an **Open in Drive** (or **Open image**) link.
+
+```json
+{ "type": "meme", "title": "Title of the meme", "date": "June 2026", "image": "/assets/img/content/my-meme.png" }
+```
+
+### Video
+Set **Type** to Video and paste a YouTube link into **Video link**, or a Drive video link into **Google Drive link or file ID** (shared as Anyone with the link: Viewer).
+
+### Filters and order
+The filter buttons at the top of the page (All, Presentations, Memes, Cartoons, ...) are built from the types that are present. Items are shown newest first by date.
+
+The placeholder entries are examples and are not shown on the site. While there are no real items, the page shows a short note.
 
 ## Preview locally
 
-Run `python3 -m http.server 8080` in this folder and open http://localhost:8080. The LinkedIn and presentation lists load with JavaScript, so open them through the server, not as local files.
+Run `python3 -m http.server 8080` in this folder and open http://localhost:8080. The LinkedIn and Content lists load with JavaScript, so open them through the server, not as local files.

@@ -1,0 +1,26 @@
+[
+  {
+    "type": "presentation",
+    "title": "Placeholder presentation title",
+    "event": "Placeholder event or venue",
+    "date": "Month Year",
+    "description": "Placeholder description.",
+    "drive": "https://drive.google.com/file/d/PLACEHOLDER_FILE_ID_1/view?usp=sharing",
+    "placeholder": true
+  },
+  {
+    "type": "meme",
+    "title": "Placeholder meme title",
+    "date": "Month Year",
+    "image": "/assets/img/content/PLACEHOLDER-meme.png",
+    "placeholder": true
+  },
+  {
+    "type": "cartoon",
+    "title": "Placeholder cartoon title",
+    "date": "Month Year",
+    "description": "Placeholder description.",
+    "drive": "https://drive.google.com/file/d/PLACEHOLDER_FILE_ID_2/view?usp=sharing",
+    "placeholder": true
+  }
+]

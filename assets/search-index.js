@@ -32,9 +32,9 @@ window.SITE_INDEX = [
 },
 {
 "k": "Page",
-"t": "Presentations",
-"d": "Selected decks from talks, panels and workshops",
-"u": "presentations.html"
+"t": "Content",
+"d": "Presentations, memes, cartoons and other work",
+"u": "content.html"
 },
 {
 "k": "Page",

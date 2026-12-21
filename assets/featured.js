@@ -1,5 +1,5 @@
-/* LinkedIn posts (linkedin.html) and presentations (presentations.html).
-   Reads data/linkedin.json and data/presentations.json. Those files may contain
+/* LinkedIn posts (linkedin.html).
+   Reads data/linkedin.json. Those files may contain
    // comments and trailing commas. Entries with "placeholder": true are skipped. */
 (function () {
   'use strict';
@@ -77,56 +77,5 @@
       if (posts.length) { if (liFollow) liFollow.hidden = false; }
       else if (liEmpty) liEmpty.hidden = false;
     }).catch(function () { if (liEmpty) liEmpty.hidden = false; });
-  }
-
-  /* ---------- Presentations (Google Drive) ---------- */
-  var prBox = document.getElementById('presentations');
-  if (prBox) {
-    var prEmpty = document.getElementById('presentations-empty');
-    function driveInfo(entry) {
-      var raw = String(entry.drive || entry.drive_link || entry.url || '').trim();
-      if (!raw) return null;
-      var id = null, slides = false;
-      if (/^[\w-]{15,}$/.test(raw)) { id = raw; slides = String(entry.type || '').toLowerCase() === 'slides'; }
-      else {
-        var m = raw.match(/docs\.google\.com\/presentation\/(?:u\/\d+\/)?d\/(?:e\/)?([\w-]+)/);
-        if (m) { id = m[1]; slides = !/\/d\/e\//.test(raw); if (/\/d\/e\//.test(raw)) return { embed: 'https://docs.google.com/presentation/d/e/' + id + '/embed', open: raw, kind: 'slides' }; }
-        else {
-          m = raw.match(/drive\.google\.com\/(?:file\/(?:u\/\d+\/)?d\/|open\?(?:[^#]*&)?id=|uc\?(?:[^#]*&)?id=)([\w-]+)/) || raw.match(/[?&]id=([\w-]+)/);
-          if (m) { id = m[1]; slides = String(entry.type || '').toLowerCase() === 'slides'; }
-        }
-      }
-      if (!id || /PLACEHOLDER/i.test(id)) return null;
-      return slides
-        ? { embed: 'https://docs.google.com/presentation/d/' + id + '/embed?start=false&loop=false', open: 'https://docs.google.com/presentation/d/' + id + '/edit', kind: 'slides' }
-        : { embed: 'https://drive.google.com/file/d/' + id + '/preview', open: 'https://drive.google.com/file/d/' + id + '/view', kind: 'file' };
-    }
-    load(prBox.getAttribute('data-src')).then(function (list) {
-      var items = live(list);
-      var shown = 0;
-      items.forEach(function (p) {
-        var info = driveInfo(p);
-        var pdf = !info && p.pdf ? base + String(p.pdf).replace(/^\//, '') : null;   // optional fallback: a PDF in the repo
-        if (!info && !pdf) return;
-        var card = el('article', 'feat-card pres-card');
-        var view = el('div', 'pres-card__view');
-        var f = document.createElement('iframe');
-        f.src = info ? info.embed : pdf; f.loading = 'lazy';
-        f.title = (p.title ? String(p.title) : 'Presentation');
-        f.setAttribute('allowfullscreen', '');
-        view.appendChild(f); card.appendChild(view);
-        var body = el('div', 'pres-card__body');
-        var meta = [p.event, p.date].filter(Boolean).join('  ·  ');
-        if (meta) body.appendChild(el('p', 'pres-card__meta', meta));
-        if (p.title) body.appendChild(el('h3', '', String(p.title)));
-        if (p.description) body.appendChild(el('p', '', String(p.description)));
-        var links = el('div', 'pres-card__links');
-        if (info) links.appendChild(link(info.open, 'Open in Drive', true));
-        else links.appendChild(link(pdf, 'Open PDF', true));
-        body.appendChild(links); card.appendChild(body);
-        prBox.appendChild(card); shown++;
-      });
-      if (!shown && prEmpty) prEmpty.hidden = false;
-    }).catch(function () { if (prEmpty) prEmpty.hidden = false; });
   }
 })();

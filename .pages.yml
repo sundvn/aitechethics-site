@@ -5,6 +5,13 @@ media:
   output: /assets/img
   categories:
   - image
+- name: content_images
+  label: Content images (memes, cartoons)
+  input: assets/img/content
+  output: /assets/img/content
+  categories:
+  - image
+  rename: safe
 content:
 - name: site
   label: Site title and logo
@@ -51,45 +58,68 @@ content:
     label: Placeholder (hidden on the site)
     type: boolean
     description: Leave on only for example entries. Turn it off, or delete the entry, for real posts.
-- name: presentations
-  label: Presentations
+- name: content_items
+  label: Content (presentations, memes, cartoons)
   type: file
-  path: data/presentations.json
+  path: data/content-items.json
   list: true
   operations:
     create: false
     delete: false
   fields:
+  - name: type
+    label: Type
+    type: select
+    required: true
+    options:
+      values:
+      - value: presentation
+        label: Presentation
+      - value: meme
+        label: Meme
+      - value: cartoon
+        label: Cartoon
+      - value: document
+        label: Document
+      - value: video
+        label: Video
+    description: Presentations and documents show an embedded viewer. Memes and cartoons show as images. Videos embed YouTube or a Drive video.
   - name: title
     label: Title
     type: string
     required: true
   - name: event
-    label: Event or venue
+    label: Event or venue (optional)
     type: string
   - name: date
     label: Date
     type: string
-    description: Free text, for example "March 2026".
+    description: 'Used to sort newest first. Examples: "March 2026", "12 March 2026", "2026-03-12". Items without a readable date come last.'
   - name: description
-    label: Description
+    label: Description (optional)
     type: text
   - name: drive
-    label: Google Drive link
+    label: Google Drive link or file ID
     type: string
-    description: 'Paste the share link from Google Drive, or just the file ID. The file must be shared as ''Anyone with the link: Viewer''.'
-  - name: type
-    label: File type (optional)
-    type: select
+    description: 'Paste the share link from Google Drive, or just the file ID. For a video, a YouTube link can go in the Video link field instead. The file must be shared as ''Anyone with the link: Viewer''.'
+  - name: image
+    label: Image upload (memes and cartoons)
+    type: image
     options:
-      values:
-      - file
-      - slides
-    description: Only needed when you enter a bare file ID for a native Google Slides deck. Choose "slides" in that case.
+      media: content_images
+      path: assets/img/content
+    description: Upload or pick an image. If both an image and a Drive link are given, the uploaded image is shown.
+  - name: video
+    label: Video link (YouTube, optional)
+    type: string
+  - name: slides
+    label: Native Google Slides deck given as a bare ID
+    type: boolean
+    description: Turn on only if the Drive field holds a bare file ID of a native Google Slides deck. Full Slides links are detected automatically.
   - name: placeholder
     label: Placeholder (hidden on the site)
     type: boolean
-    description: Leave on only for example entries. Turn it off for real presentations.
+    description: Leave on only for example entries. Turn it off for real items.
 - name: pages
   label: Page text
   type: group
@@ -209,9 +239,9 @@ content:
       label: ID (do not change)
       type: string
       readonly: true
-  - name: presentations_text
-    label: Presentations page
-    path: data/content/presentations.json
+  - name: content_text
+    label: Content page
+    path: data/content/content.json
     type: file
     list: true
     operations:
