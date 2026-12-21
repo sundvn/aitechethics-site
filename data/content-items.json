@@ -1,5 +1,581 @@
 [
   {
+    "drive": "https://drive.google.com/file/d/1a7CmHa2Jqg9XMLYGiPSyNvas-heZP94x/view?usp=sharing",
+    "type": "image",
+    "tag": "Meme",
+    "title": "XG Boost",
+    "date": "14 August 2026",
+    "placeholder": false
+  },
+  {
+    "drive": "https://drive.google.com/file/d/1jzr9loAhJPviXgGIPLpiHFjKjSSTsD55/view?usp=sharing",
+    "type": "image",
+    "tag": "Meme",
+    "title": "Nearest Neibhor",
+    "date": "14 August 2026",
+    "placeholder": false
+  },
+  {
+    "drive": "https://drive.google.com/file/d/1N-KGesFemiMG7Is0vsUTyF99fYXWDTgh/view?usp=sharing",
+    "type": "image",
+    "tag": "Meme",
+    "title": "Reasoning models",
+    "date": "13 August 2026",
+    "placeholder": false
+  },
+  {
+    "drive": "https://drive.google.com/file/d/117MKfV_eLxN9NhYZ1BYEH2hUSKN-ED7e/view?usp=sharing",
+    "type": "image",
+    "tag": "Meme",
+    "title": "Anthorpic ethics reasoning",
+    "date": "13 May 2026",
+    "placeholder": false
+  },
+  {
+    "drive": "https://drive.google.com/file/d/1Ngz-m0i5mru8Nf5CBDjvWqcGux7miVU3/view?usp=sharing",
+    "type": "image",
+    "tag": "Meme",
+    "title": "Vercel breach",
+    "date": "23 April 2026",
+    "placeholder": false
+  },
+  {
+    "drive": "https://drive.google.com/file/d/1MZCorTvOMM1hYLBVRmQPNL7LPUgBbmEh/view?usp=sharing",
+    "type": "image",
+    "tag": "Meme",
+    "title": "Meta AI agent analysis",
+    "date": "24 March 2026",
+    "placeholder": false
+  },
+  {
+    "drive": "https://drive.google.com/file/d/1KHl-inQfAnRaRyX8JAfZ8bSH6XSsTCO3/view?usp=sharing",
+    "type": "image",
+    "tag": "Meme",
+    "title": "Chunking",
+    "date": "17 May 2025",
+    "placeholder": false
+  },
+  {
+    "drive": "https://drive.google.com/file/d/1KGoOAu_ltpBCcXc6mdIUGbsBdwQfy5CJ/view?usp=sharing",
+    "type": "image",
+    "tag": "Meme",
+    "title": "Guardrails",
+    "date": "17 May 2025",
+    "placeholder": false
+  },
+  {
+    "drive": "https://drive.google.com/file/d/1KDJkZAM67AAtNUPbciVNwIguHp7m5Uq7/view?usp=sharing",
+    "type": "image",
+    "tag": "Meme",
+    "title": "Adjacent topic and topic borders",
+    "date": "17 May 2025",
+    "placeholder": false
+  },
+  {
+    "drive": "https://drive.google.com/file/d/1KAd7OXflXFMVDuDAVmgF0o73014P1KEg/view?usp=sharing",
+    "type": "image",
+    "tag": "Meme",
+    "title": "Paraphrasing issue",
+    "date": "17 May 2025",
+    "placeholder": false
+  },
+  {
+    "drive": "https://drive.google.com/file/d/1K9zqleL8kdiWuWHZGtbGxpjEcRJXgbtM/view?usp=sharing",
+    "type": "image",
+    "tag": "Meme",
+    "title": "Responsible RAG",
+    "date": "17 May 2025",
+    "placeholder": false
+  },
+  {
+    "drive": "https://drive.google.com/file/d/1K99_kkSM38jVfvniiR63sey5y5gS7UlF/view?usp=sharing",
+    "type": "image",
+    "tag": "Meme",
+    "title": "Section 2 and Section 12",
+    "date": "17 May 2025",
+    "placeholder": false
+  },
+  {
+    "drive": "https://drive.google.com/file/d/1K84SRdLiaJ0kbcNYoXSdBcEelqqTpkdu/view?usp=sharing",
+    "type": "image",
+    "tag": "Meme",
+    "title": "BM25 transliteration",
+    "date": "17 May 2025",
+    "placeholder": false
+  },
+  {
+    "drive": "https://drive.google.com/file/d/1K6eObssLLRkzYkE8rtqGA51qFZAOGtLV/view?usp=sharing",
+    "type": "image",
+    "tag": "Meme",
+    "title": "Personal data definition",
+    "date": "17 May 2025",
+    "placeholder": false
+  },
+  {
+    "drive": "https://drive.google.com/file/d/1K1j-4-cVyL65Glpb1xfD67_atEMNT56x/view?usp=sharing",
+    "type": "image",
+    "tag": "Meme",
+    "title": "Shall and may similar context in legal",
+    "date": "17 May 2025",
+    "placeholder": false
+  },
+  {
+    "drive": "https://drive.google.com/file/d/1K0R7arbrfRUHNHRCR9b9MYUiuy4Bf_LE/view?usp=sharing",
+    "type": "image",
+    "tag": "Meme",
+    "title": "Expecto Patronum",
+    "date": "17 May 2025",
+    "placeholder": false
+  },
+  {
+    "drive": "https://drive.google.com/file/d/1JoeWC2wcIyohE-c2gTumLBiVFqMrBsLQ/view?usp=sharing",
+    "type": "image",
+    "tag": "Meme",
+    "title": "Boilerplate detection",
+    "date": "17 May 2025",
+    "placeholder": false
+  },
+  {
+    "drive": "https://drive.google.com/file/d/1JoT1CJmMf_wFdfo0lnxHcUr7WVxrWygc/view?usp=sharing",
+    "type": "image",
+    "tag": "Meme",
+    "title": "Parser and table processing",
+    "date": "17 May 2025",
+    "placeholder": false
+  },
+  {
+    "drive": "https://drive.google.com/file/d/1JnntDD6coU1KTlBARemf2MuB3eha2AgQ/view?usp=sharing",
+    "type": "image",
+    "tag": "Meme",
+    "title": "Tariff",
+    "date": "17 May 2025",
+    "placeholder": false
+  },
+  {
+    "drive": "https://drive.google.com/file/d/1JkW89762ehfgbkysOVj8KF-1krhi6VFh/view?usp=sharing",
+    "type": "image",
+    "tag": "Meme",
+    "title": "How is your father meme",
+    "date": "16 May 2025",
+    "placeholder": false
+  },
+  {
+    "drive": "https://drive.google.com/file/d/1JevGPzc-EXnl6jGbuFWDT_EVlJZsA4Yw/view?usp=sharing",
+    "type": "image",
+    "tag": "Meme",
+    "title": "Transliteration issues",
+    "date": "16 May 2025",
+    "placeholder": false
+  },
+  {
+    "drive": "https://drive.google.com/file/d/1JW6YlKhChPbTRz77QtXysHKZYGRSinoO/view?usp=sharing",
+    "type": "image",
+    "tag": "Meme",
+    "title": "Morphological languages context",
+    "date": "16 May 2025",
+    "placeholder": false
+  },
+  {
+    "drive": "https://drive.google.com/file/d/1JTrBsScXA3DNmjJqDM4DiF4YWk_oZCz0/view?usp=sharing",
+    "type": "image",
+    "tag": "Meme",
+    "title": "Reasoning lie",
+    "date": "16 May 2025",
+    "placeholder": false
+  },
+  {
+    "drive": "https://drive.google.com/file/d/1JR5nHe3DbOzY_AP13NqQsARr3uj2iUhb/view?usp=sharing",
+    "type": "image",
+    "tag": "Meme",
+    "title": "Unlearns meme",
+    "date": "16 May 2025",
+    "placeholder": false
+  },
+  {
+    "drive": "https://drive.google.com/file/d/1JJpfaP12tjXXwnxegOdvD_qix3DTCp0A/view?usp=sharing",
+    "type": "image",
+    "tag": "Meme",
+    "title": "Title unsee",
+    "date": "16 May 2025",
+    "placeholder": false
+  },
+  {
+    "drive": "https://drive.google.com/file/d/1JEwdrqlQ2SsSfqOogfgRTeH_pI7kw0iE/view?usp=sharing",
+    "type": "image",
+    "tag": "Meme",
+    "title": "Illuminati lack of vocablary",
+    "date": "16 May 2025",
+    "placeholder": false
+  },
+  {
+    "drive": "https://drive.google.com/file/d/1JBgqLdlvLj6c-XhqZYladePbJ0A3veB1/view?usp=sharing",
+    "type": "image",
+    "tag": "Meme",
+    "title": "Withholding tokenizer",
+    "date": "16 May 2025",
+    "placeholder": false
+  },
+  {
+    "drive": "https://drive.google.com/file/d/1J3XoqXfLCTOU93D2I9kT0sq-frA-Yxf2/view?usp=sharing",
+    "type": "image",
+    "tag": "Meme",
+    "title": "Finetuning",
+    "date": "16 May 2025",
+    "placeholder": false
+  },
+  {
+    "drive": "https://drive.google.com/file/d/1J2LjlSXIV9Vpu7ZpoAsS5kARhI46xIX6/view?usp=sharing",
+    "type": "image",
+    "tag": "Meme",
+    "title": "Special tokenizers",
+    "date": "16 May 2025",
+    "placeholder": false
+  },
+  {
+    "drive": "https://drive.google.com/file/d/1J2GnD0SGckHWK557iSMoxue6WcH1FW3k/view?usp=sharing",
+    "type": "image",
+    "tag": "Meme",
+    "title": "UTF encoding",
+    "date": "16 May 2025",
+    "placeholder": false
+  },
+  {
+    "drive": "https://drive.google.com/file/d/15l8bm0mUD1PWKMzVinl3umH7P7cDQKFR/view?usp=sharing",
+    "type": "image",
+    "tag": "Meme",
+    "title": "Apple Intelligence",
+    "date": "28 February 2025",
+    "placeholder": false
+  },
+  {
+    "drive": "https://drive.google.com/file/d/15kUJ8aGy9JNMZBVzF6c3Mutg3dfaQMVG/view?usp=sharing",
+    "type": "image",
+    "tag": "Meme",
+    "title": "Open source'",
+    "date": "28 February 2025",
+    "placeholder": false
+  },
+  {
+    "drive": "https://drive.google.com/file/d/15jQdD28czFoIovu_WToEozykOGt096Fz/view?usp=sharing",
+    "type": "image",
+    "tag": "Meme",
+    "title": "Chatbot lies Aircanada",
+    "date": "28 February 2025",
+    "placeholder": false
+  },
+  {
+    "drive": "https://drive.google.com/file/d/15ZVoOAyq6qBXPhL2WSFTcahMH4yNoWmr/view?usp=sharing",
+    "type": "image",
+    "tag": "Meme",
+    "title": "Red box and blue box",
+    "date": "28 February 2025",
+    "placeholder": false
+  },
+  {
+    "drive": "https://drive.google.com/file/d/15R1BX0LRadsu1DXoR_fN01jVq2F8zqiv/view?usp=sharing",
+    "type": "image",
+    "tag": "Meme",
+    "title": "Tom cruise",
+    "date": "28 February 2025",
+    "placeholder": false
+  },
+  {
+    "drive": "https://drive.google.com/file/d/15Nb4v2eIQb5ylWE995xAqLj97Mbe8xxE/view?usp=sharing",
+    "type": "image",
+    "tag": "Meme",
+    "title": "AI expert in seconds",
+    "date": "28 February 2025",
+    "placeholder": false
+  },
+  {
+    "drive": "https://drive.google.com/file/d/1516icdKvcNuaYkh1x3DONL9HBXBsmlal/view?usp=sharing",
+    "type": "image",
+    "tag": "Meme",
+    "title": "Youtube voices",
+    "date": "28 February 2025",
+    "placeholder": false
+  },
+  {
+    "drive": "https://drive.google.com/file/d/150-nwzBjtPWkMYOST5Kmcguvdl9LpNkX/view?usp=sharing",
+    "type": "image",
+    "tag": "Meme",
+    "title": "Red teaming is not enough",
+    "date": "28 February 2025",
+    "placeholder": false
+  },
+  {
+    "drive": "https://drive.google.com/file/d/14wCXS8qoURs2O-aAhey0pM6KZqoDOgiA/view?usp=sharing",
+    "type": "image",
+    "tag": "Meme",
+    "title": "AI benchmarks becoming obsolete",
+    "date": "28 February 2025",
+    "placeholder": false
+  },
+  {
+    "drive": "https://drive.google.com/file/d/14vtpPDXDRIdwflYMrhOgt4iNcDY4Joxt/view?usp=sharing",
+    "type": "image",
+    "tag": "Meme",
+    "title": "Mcdonalds",
+    "date": "28 February 2025",
+    "placeholder": false
+  },
+  {
+    "drive": "https://drive.google.com/file/d/14vZfiDkiNYN13RLgBlp_ibJgSwRcYkhr/view?usp=sharing",
+    "type": "image",
+    "tag": "Meme",
+    "title": "Key word based filters do not work",
+    "date": "28 February 2025",
+    "placeholder": false
+  },
+  {
+    "drive": "https://drive.google.com/file/d/14tl4uXB98elG8yQjd6u-yO1PbFmgtwMM/view?usp=sharing",
+    "type": "image",
+    "tag": "Meme",
+    "title": "PII masking",
+    "date": "28 February 2025",
+    "placeholder": false
+  },
+  {
+    "drive": "https://drive.google.com/file/d/13ulgljG7rEMM8myEXgFGPlpWX_vz9k-i/view?usp=sharing",
+    "type": "image",
+    "tag": "Meme",
+    "title": "Whats happenning today",
+    "date": "13 February 2025",
+    "placeholder": false
+  },
+  {
+    "drive": "https://drive.google.com/file/d/10-seFlUH2qBrBUIWyFdBPK0hdrC3y9mZ/view?usp=sharing",
+    "type": "image",
+    "tag": "Meme",
+    "title": "AI powered traffic signal",
+    "date": "14 January 2025",
+    "placeholder": false
+  },
+  {
+    "drive": "https://drive.google.com/file/d/17dgNnD1m-iNsIm0z6Og1vP6rjf4NXvJS/view?usp=sharing",
+    "type": "image",
+    "tag": "Meme",
+    "title": "ChatGPT turns 2",
+    "date": "3 December 2024",
+    "placeholder": false
+  },
+  {
+    "drive": "https://drive.google.com/file/d/14gQvAY_f7KFklUsMveLCgcrDhdywuX5q/view?usp=sharing",
+    "type": "image",
+    "tag": "Meme",
+    "title": "chatgpt",
+    "date": "22 November 2024",
+    "placeholder": false
+  },
+  {
+    "drive": "https://drive.google.com/file/d/13GIc4C1My2U9S8gNxFhhDv6fnpZD05lP/view?usp=sharing",
+    "type": "image",
+    "tag": "Meme",
+    "title": "Child ad",
+    "date": "13 November 2024",
+    "placeholder": false
+  },
+  {
+    "drive": "https://drive.google.com/file/d/13FE96_FzZgDSbF21-lFVb9Jlfe1dUqJJ/view?usp=sharing",
+    "type": "image",
+    "tag": "Meme",
+    "title": "Children privacy and ad personalization",
+    "date": "13 November 2024",
+    "placeholder": false
+  },
+  {
+    "drive": "https://drive.google.com/file/d/13Dt9k5BJ2SRvtSo2VGLL4F82-zS2gWx3/view?usp=sharing",
+    "type": "image",
+    "tag": "Meme",
+    "title": "Meta opensourcing LLama for defence",
+    "date": "5 November 2024",
+    "placeholder": false
+  },
+  {
+    "drive": "https://drive.google.com/file/d/1Om8IDY6u7LLcvhfKJsYJE60lHvzMErl_/view?usp=sharing",
+    "type": "image",
+    "tag": "Meme",
+    "title": "Replica marry AI chatbot",
+    "date": "13 August 2024",
+    "placeholder": false
+  },
+  {
+    "drive": "https://drive.google.com/file/d/1Ob0La2VC5IBp8V4s9GvkiAgxbHJlg6Za/view?usp=sharing",
+    "type": "image",
+    "tag": "Meme",
+    "title": "Meta and google targeting teens",
+    "date": "8 August 2024",
+    "placeholder": false
+  },
+  {
+    "drive": "https://drive.google.com/file/d/1OU99WmZ8F3YcVVNw_XsGUQFhCTuI3tIW/view?usp=sharing",
+    "type": "image",
+    "tag": "Meme",
+    "title": "Microsoft and OpenAI",
+    "date": "2 August 2024",
+    "placeholder": false
+  },
+  {
+    "drive": "https://drive.google.com/file/d/1OQ3I62dyTz5boabgyREElFYOZplKa60O/view?usp=sharing",
+    "type": "image",
+    "tag": "Meme",
+    "title": "Google third party cookies",
+    "date": "23 July 2024",
+    "placeholder": false
+  },
+  {
+    "drive": "https://drive.google.com/file/d/1Nzp9kuqeVdTaM_MxBiNCaTI_ieAtavHH/view?usp=sharing",
+    "type": "image",
+    "tag": "Meme",
+    "title": "Meta AI 2",
+    "date": "1 July 2024",
+    "placeholder": false
+  },
+  {
+    "drive": "https://drive.google.com/file/d/1NzgOFrJ0Pe7M6Fc2oZJX2SndKhZpqDgI/view?usp=sharing",
+    "type": "image",
+    "tag": "Meme",
+    "title": "Meta AI",
+    "date": "1 July 2024",
+    "placeholder": false
+  },
+  {
+    "drive": "https://drive.google.com/file/d/1NBP3EWtFdz6OI3yHS6T28a5gbQCV6hJm/view?usp=sharing",
+    "type": "image",
+    "tag": "Meme",
+    "title": "Meta privacy",
+    "date": "11 June 2024",
+    "placeholder": false
+  },
+  {
+    "drive": "https://drive.google.com/file/d/1Mr_mecDL78XSXGRa40csnjzBZHqUm_Uj/view?usp=sharing",
+    "type": "image",
+    "tag": "Meme",
+    "title": "OpenAI Superalignment",
+    "date": "19 May 2024",
+    "placeholder": false
+  },
+  {
+    "drive": "https://drive.google.com/file/d/1MHWgn7c7RYC0CXhfh-qqVgkX7qcL7Q10/view?usp=sharing",
+    "type": "image",
+    "tag": "Meme",
+    "title": "WizardLM Toxicity monitoring",
+    "date": "25 April 2024",
+    "placeholder": false
+  },
+  {
+    "drive": "https://drive.google.com/file/d/1MHQbHqQRvDVrd0bQVCWtRNKtukH37kLI/view?usp=sharing",
+    "type": "image",
+    "tag": "Meme",
+    "title": "WizardLM terms with OPENAI",
+    "date": "25 April 2024",
+    "placeholder": false
+  },
+  {
+    "drive": "https://drive.google.com/file/d/1MGfaQhfuEFqw94eJ373GoZIgAYuHVJ0Q/view?usp=sharing",
+    "type": "image",
+    "tag": "Meme",
+    "title": "WizardLM toxicity",
+    "date": "25 April 2024",
+    "placeholder": false
+  },
+  {
+    "drive": "https://drive.google.com/file/d/1LxD5EnsgA-MFPw_BMSubHADmjF5TE-pp/view?usp=sharing",
+    "type": "image",
+    "tag": "Meme",
+    "title": "supermeme 18h51 20",
+    "date": "2 April 2024",
+    "placeholder": false
+  },
+  {
+    "drive": "https://drive.google.com/file/d/1Le_LWd4OJElEVYFlgYTSfYXZ8s6FcCSB/view?usp=sharing",
+    "type": "image",
+    "tag": "Meme",
+    "title": "Food",
+    "date": "20 March 2024",
+    "placeholder": false
+  },
+  {
+    "drive": "https://drive.google.com/file/d/1LeB3SZoZPdLWFLS4RUgS5V1wKHFyiRJE/view?usp=sharing",
+    "type": "image",
+    "tag": "Meme",
+    "title": "NVIDIA 2",
+    "date": "19 March 2024",
+    "placeholder": false
+  },
+  {
+    "drive": "https://drive.google.com/file/d/1LdgaXrhgD0Ry8VYzGuhQ96OXkY5BLMw3/view?usp=sharing",
+    "type": "image",
+    "tag": "Meme",
+    "title": "NVIDIA Money 1",
+    "date": "19 March 2024",
+    "placeholder": false
+  },
+  {
+    "drive": "https://drive.google.com/file/d/1LcFYbyoYR0oSlWdKOZZ_DEgT4LQiwJhI/view?usp=sharing",
+    "type": "image",
+    "tag": "Meme",
+    "title": "Democracy and elections",
+    "date": "15 March 2024",
+    "placeholder": false
+  },
+  {
+    "drive": "https://drive.google.com/file/d/1LYc9Z846nLMnCKayJAGTo7t3B-BRyi4X/view?usp=sharing",
+    "type": "image",
+    "tag": "Meme",
+    "title": "Coding on Copilot Copy",
+    "date": "23 February 2024",
+    "placeholder": false
+  },
+  {
+    "drive": "https://drive.google.com/file/d/1LXeSB4y6AtrslyxnETbJ2ZKkOGU4n-km/view?usp=sharing",
+    "type": "image",
+    "tag": "Meme",
+    "title": "Brain scan to determine sex",
+    "date": "20 February 2024",
+    "placeholder": false
+  },
+  {
+    "drive": "https://drive.google.com/file/d/1LTN9ZZ9MQTafhs8uohlSJelZ1XtI8W0n/view?usp=sharing",
+    "type": "image",
+    "tag": "Meme",
+    "title": "Coding on Copilot",
+    "date": "6 February 2024",
+    "placeholder": false
+  },
+  {
+    "drive": "https://drive.google.com/file/d/1LRw7z3Q12sDtqb9B3SjRZlPdxtyE7BAf/view?usp=sharing",
+    "type": "image",
+    "tag": "Meme",
+    "title": "Facebook senate hearing 2",
+    "date": "1 February 2024",
+    "placeholder": false
+  },
+  {
+    "drive": "https://drive.google.com/file/d/1LRB7c_XQ-3I2NwW0trNavS0PZadzYawZ/view?usp=sharing",
+    "type": "image",
+    "tag": "Meme",
+    "title": "Facebook senate hearing",
+    "date": "1 February 2024",
+    "placeholder": false
+  },
+  {
+    "drive": "https://drive.google.com/file/d/1LOfyGKio_7nCHKbqh7PHqcqn1ME8TSDZ/view?usp=sharing",
+    "type": "image",
+    "tag": "Meme",
+    "title": "LLMs plausible and not real",
+    "date": "24 January 2024",
+    "placeholder": false
+  },
+  {
+    "drive": "https://drive.google.com/file/d/1L9JDfwLFXiBHJv00N4SUjaP52rgpPoIS/view?usp=sharing",
+    "type": "image",
+    "tag": "Meme",
+    "title": "AI FRT to track teachers",
+    "date": "19 January 2024",
+    "placeholder": false
+  },
+  {
     "type": "presentation",
     "title": "Placeholder presentation title",
     "event": "Placeholder event or venue",
