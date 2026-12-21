@@ -58,7 +58,7 @@ Each carousel is a 3D coverflow: the centre item is large and flat, and its neig
 | Field | Meaning |
 | --- | --- |
 | `drive` | **Main field.** Google Drive share link or file ID. The file must be shared as **Anyone with the link: Viewer**. |
-| `type` | `meme`, `cartoon`, `image`, `video`, `presentation`, `document`, `framework`, `podcast` or `book`. This decides the section. `meme` goes in Memes, `cartoon` in Cartoons (hand-drawn), `image` in Images at the bottom, `book` in the featured Book section. |
+| `type` | `meme`, `cartoon`, `image`, `video`, `presentation`, `document`, `framework`, `lecture`, `podcast` or `book`. This decides the section. `meme` goes in Memes, `cartoon` in Cartoons (hand-drawn), `image` in Images at the bottom, `book` in the featured Book section. |
 | `title` | Title shown on the card and when opened. |
 | `link` | A link outside Drive: for podcasts a Spotify, Apple Podcasts or YouTube link; for videos a YouTube link. (`video` is still read as well.) |
 | `tag` | Optional label on the card. |
@@ -113,6 +113,13 @@ Set **Type** to Framework and paste the Drive link of the framework image (PNG o
 
 ```json
 { "drive": "https://drive.google.com/file/d/<ID>/view?usp=sharing", "type": "framework", "title": "CRISP Framework" }
+```
+
+### Lecture
+Set **Type** to Lecture and paste the lecture page URL into **Link outside Drive**. Lectures appear in their own **Lectures** carousel, right after Frameworks. If the lecture page has a YouTube video, paste the YouTube link into **Lecture video (YouTube link, optional)**: the card shows the video thumbnail, and clicking the centre card plays the video, with an **Open lecture page** link. Without a video, the card shows the picture given in **image** (an external image URL is fine), or a title card, and clicking opens the lecture page in a new tab. The Lectures section stays hidden while it has no entries.
+
+```json
+{ "type": "lecture", "title": "Understanding AI Governance through Games", "link": "https://aiethicscourse.org/lectures/understanding-ai-gov-through-games", "video": "https://www.youtube.com/watch?v=<ID>" }
 ```
 
 ### Video

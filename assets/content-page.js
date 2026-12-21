@@ -10,6 +10,8 @@
    Item fields: type (image | meme | cartoon | video | presentation | document | podcast),
    title, event, date, description, drive (Google Drive link or ID), link (podcast / video URL),
    type framework goes in the Frameworks carousel (right after Presentations) and behaves like an image.
+   type lecture goes in the Lectures carousel (right after Frameworks): link = lecture page URL,
+   video (optional) = YouTube link of the lecture video, image (optional) = card picture URL.
    image (uploaded cover or image, optional), tag (optional label such as Meme or Cartoon),
    slides (true for a native Google Slides deck given as a bare ID), pdf (fallback PDF in the repo).
    LinkedIn entries: embed, caption, image (optional thumbnail). */
@@ -31,11 +33,12 @@
     { id: 'videos', title: 'Videos', labelId: 'content-videos' },
     { id: 'presentations', title: 'Presentations', labelId: 'content-presentations' },
     { id: 'frameworks', title: 'Frameworks', labelId: 'content-frameworks' },
+    { id: 'lectures', title: 'Lectures', labelId: 'content-lectures' },
     { id: 'podcasts', title: 'Podcasts', labelId: 'content-podcasts' },
     { id: 'linkedin', title: 'Social media round up', labelId: 'content-linkedin' },
     { id: 'images', title: 'Images', labelId: 'content-images' }
   ];
-  var SINGULAR = { image: 'Image', meme: 'Meme', cartoon: 'Cartoon', video: 'Video', presentation: 'Presentation', document: 'Document', podcast: 'Podcast', framework: 'Framework', linkedin: 'LinkedIn post' };
+  var SINGULAR = { image: 'Image', meme: 'Meme', cartoon: 'Cartoon', video: 'Video', presentation: 'Presentation', document: 'Document', podcast: 'Podcast', framework: 'Framework', lecture: 'Lecture', linkedin: 'LinkedIn post' };
 
   function stripJsonc(s) {
     var out = '', i = 0, inStr = false;
@@ -121,7 +124,7 @@
   function normType(t) {
     t = String(t || '').trim().toLowerCase();
     if (!t) return 'presentation';
-    var map = { images: 'image', memes: 'meme', cartoons: 'cartoon', videos: 'video', presentations: 'presentation', frameworks: 'framework', documents: 'document', doc: 'document', podcasts: 'podcast', deck: 'presentation', slides: 'presentation' };
+    var map = { images: 'image', memes: 'meme', cartoons: 'cartoon', videos: 'video', presentations: 'presentation', frameworks: 'framework', lectures: 'lecture', lecture: 'lecture', documents: 'document', doc: 'document', podcasts: 'podcast', deck: 'presentation', slides: 'presentation' };
     return map[t] || t;
   }
   function sectionFor(t) {
@@ -131,6 +134,7 @@
     if (t === 'video') return 'videos';
     if (t === 'podcast' || t === 'audio') return 'podcasts';
     if (t === 'framework' || t === 'frameworks') return 'frameworks';
+    if (t === 'lecture' || t === 'lectures') return 'lectures';
     return 'presentations';
   }
   function label(t) { return SINGULAR[t] || (t.charAt(0).toUpperCase() + t.slice(1)); }
@@ -171,6 +175,25 @@
       } else if (drive) { m.embed = drive.embed; m.faces = driveThumbs(drive); m.openHref = drive.open; }
       else return null;
       if (uploaded) m.faces = [uploaded].concat(m.faces);
+      return m;
+    }
+    if (section === 'lectures') {
+      /* Lecture: plays its YouTube video in the viewer when "video" is set; otherwise opens the lecture page in a new tab. */
+      var lectureUrl = link || String(e.drive || '').trim();
+      if (!/^https?:\/\//i.test(lectureUrl)) lectureUrl = '';
+      var ytl = youTubeId(e.video) || youTubeId(link);
+      if (ytl) {
+        m.kind = 'video';
+        m.embed = 'https://www.youtube-nocookie.com/embed/' + ytl;
+        m.faces = ['https://i.ytimg.com/vi/' + ytl + '/maxresdefault.jpg', 'https://i.ytimg.com/vi/' + ytl + '/hqdefault.jpg'];
+      } else {
+        m.kind = 'lecture';
+      }
+      if (uploaded) m.faces = [uploaded].concat(m.faces);
+      if (lectureUrl && lectureUrl !== String(e.video || '').trim()) { m.openHref = lectureUrl; m.openLabel = 'Open lecture page'; }
+      else if (ytl) { m.openHref = 'https://www.youtube.com/watch?v=' + ytl; m.openLabel = 'Watch on YouTube'; }
+      if (!m.faces.length && !m.openHref && !m.embed) return null;
+      m.textFace = true;
       return m;
     }
     if (section === 'podcasts') {
@@ -383,7 +406,7 @@
     if (title) c.appendChild(el('h3', 'cf__title', String(title)));
     if (m.item.description && !(m.kind === 'linkedin' && !m.item.title && false)) c.appendChild(el('p', 'cf__desc', String(m.item.description)));
     var actions = el('div', 'cf__actions');
-    var verb = m.kind === 'image' ? 'View image' : m.kind === 'video' ? 'Play video' : m.kind === 'podcast' ? 'Play episode' : m.kind === 'linkedin' ? 'Read post' : 'Open ' + label(m.type).toLowerCase();
+    var verb = m.kind === 'image' ? 'View image' : m.kind === 'video' ? 'Play video' : m.kind === 'lecture' ? 'Open lecture' : m.kind === 'podcast' ? 'Play episode' : m.kind === 'linkedin' ? 'Read post' : 'Open ' + label(m.type).toLowerCase();
     var b = el('button', 'btn btn--pri cf__view', verb); b.type = 'button';
     b.addEventListener('click', function () { self.open(); });
     actions.appendChild(b);
@@ -405,6 +428,7 @@
       cap.textContent = [m.item.title, m.item.date].filter(Boolean).join('  ·  ');
       lightbox.showModal(); return;
     }
+    if (m.kind === 'lecture' && m.openHref) { window.open(m.openHref, '_blank', 'noopener'); return; }
     if (!viewer || typeof viewer.showModal !== 'function' || !m.embed) { if (m.openHref) window.open(m.openHref, '_blank', 'noopener'); return; }
     document.getElementById('viewer-title').textContent = m.item.title || (m.kind === 'linkedin' ? 'LinkedIn post' : label(m.type));
     var link = document.getElementById('viewer-open');
@@ -540,7 +564,7 @@
   Promise.all([loadList(host.getAttribute('data-src')), loadList(host.getAttribute('data-linkedin'))]).then(function (res) {
     var bookSec = renderBook(Array.isArray(res[0]) ? res[0] : []);
     if (bookSec && jump) { var ba = el('a', 'chip', 'Book'); ba.href = '#book'; jump.appendChild(ba); }
-    var groups = { memes: [], images: [], cartoons: [], videos: [], presentations: [], frameworks: [], podcasts: [], linkedin: [] };
+    var groups = { memes: [], images: [], cartoons: [], videos: [], presentations: [], frameworks: [], lectures: [], podcasts: [], linkedin: [] };
     var items = res[0].filter(function (e) { return e && typeof e === 'object' && e.placeholder !== true && normType(e.type) !== 'book'; })
       .map(function (e, i) { var t = normType(e.type); if (t === 'image' && /^meme$/i.test(String(e.tag || '').trim())) t = 'meme'; return { e: e, i: i, t: t, d: dateValue(e.date) }; });
     items.sort(function (a, b) {

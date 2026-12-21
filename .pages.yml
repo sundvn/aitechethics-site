@@ -107,9 +107,11 @@ content:
         label: Podcast
       - value: framework
         label: Framework
+      - value: lecture
+        label: Lecture
       - value: book
         label: Book (featured at the top)
-    description: Memes go in the Memes carousel, cartoons in Cartoons (hand-drawn), videos in Videos, presentations and documents in Presentations, podcasts in Podcasts. Image is for other images, shown in an Images carousel
+    description: Memes go in the Memes carousel, cartoons in Cartoons (hand-drawn), videos in Videos, presentations and documents in Presentations, podcasts in Podcasts, lectures in Lectures (right after Frameworks). Image is for other images, shown in an Images carousel
       at the bottom. The book is shown as a featured section at the top of the page.
   - name: title
     label: Title
@@ -118,7 +120,7 @@ content:
   - name: link
     label: Link outside Drive (optional)
     type: string
-    description: 'For podcasts: a Spotify episode or show link, an Apple Podcasts link, or a YouTube link. For videos: a YouTube link.'
+    description: 'For podcasts: a Spotify episode or show link, an Apple Podcasts link, or a YouTube link. For videos: a YouTube link. For lectures: the lecture page URL.'
   - name: tag
     label: Label on the card (optional)
     type: string
@@ -134,6 +136,10 @@ content:
     label: Description (optional)
     type: text
     description: Optional one or two lines. For the book, leave a blank line between paragraphs.
+  - name: video
+    label: Lecture video (YouTube link, optional)
+    type: string
+    description: 'Only for lectures. If the lecture page has a YouTube video, paste the YouTube link here: the card shows the video thumbnail and clicking it plays the video. Leave empty to show the picture given in image (or a title card); clicking then opens the lecture page in a new tab.'
   - name: image
     label: Upload an image or cover (optional)
     type: image

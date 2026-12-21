@@ -688,6 +688,15 @@
     "placeholder": false
   },
   {
+    "type": "lecture",
+    "title": "Understanding AI Governance through Games",
+    "event": "AI Ethics: Global Perspectives",
+    "link": "https://aiethicscourse.org/lectures/understanding-ai-gov-through-games",
+    "video": "https://www.youtube.com/watch?v=rXk0mZj2hd8",
+    "description": "In this module, Sundar introduces a unique approach to creating awareness of AI Governance and Ethics by incorporating games into the learning process.",
+    "placeholder": false
+  },
+  {
     "type": "meme",
     "title": "Placeholder meme title",
     "date": "Month Year",
