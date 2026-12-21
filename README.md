@@ -67,7 +67,7 @@ Each carousel is a 3D coverflow: the centre item is large and flat, and its neig
 | `date` | Used to sort newest first within each carousel, for example `March 2026`, `12 March 2026` or `2026-03-12`. Items without a readable date come last. |
 | `description` | Optional one or two lines. |
 | `image` | Optional uploaded image in `assets/img/content/`: the image itself, or a cover for a video or podcast. If both `image` and `drive` are set, the uploaded image is shown on the card. |
-| `slides` | `true` only if `drive` is a bare file ID of a native Google Slides deck. |
+| `slides` | `true` only if `drive` is a bare file ID of a native Google Slides deck. `false` forces the Drive file preview (`https://drive.google.com/file/d/<ID>/preview`), useful for a PowerPoint file opened through a Slides link. Slides links that contain `rtpof=true` are PowerPoint files and use the Drive preview automatically. |
 | `placeholder` | `true` hides the item. |
 
 ### Sharing from Google Drive (all types)

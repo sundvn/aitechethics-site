@@ -516,6 +516,81 @@
     "placeholder": false
   },
   {
+    "drive": "https://drive.google.com/file/d/1bn2K22j7tR5gDiA_Y0qhAwebINHRe5mx/view?usp=sharing",
+    "type": "presentation",
+    "title": "Beyond Capability: Governing Autonomous AI Agents",
+    "event": "Safety & Interpretability Workshop",
+    "date": "13 September 2026",
+    "placeholder": false
+  },
+  {
+    "drive": "https://drive.google.com/file/d/17KfnAXGjqYUuO24bcXjYX-fMpq9PWlOD/view?usp=sharing",
+    "type": "presentation",
+    "title": "AI Policy: A satirical lens",
+    "event": "IITM",
+    "date": "6 June 2025",
+    "placeholder": false
+  },
+  {
+    "drive": "https://drive.google.com/file/d/10VXoe_X-ubBtqSZvydI4RiRuiejpZfiM/view?usp=sharing",
+    "type": "presentation",
+    "title": "Using Games for Ethics Communication for Leaders",
+    "date": "29 March 2021",
+    "slides": false,
+    "placeholder": false
+  },
+  {
+    "drive": "https://drive.google.com/file/d/1QA8_cjqAiHVLzUq9noEVYQFQ3HylXcf5/view?usp=sharing",
+    "type": "presentation",
+    "title": "Ethics and Governance in the context of Emerging Tech",
+    "event": "Aapti Institute",
+    "date": "30 September 2024",
+    "placeholder": false
+  },
+  {
+    "drive": "https://drive.google.com/file/d/16OFWhWNz2YOpb_TA8gsCXaC3SNkTn7xm/view?usp=sharing",
+    "type": "presentation",
+    "title": "How to buy a watermelon? A journey towards wisdom",
+    "event": "IIA",
+    "date": "3 March 2025",
+    "slides": false,
+    "placeholder": false
+  },
+  {
+    "drive": "https://drive.google.com/file/d/1veSQC_zuQsZ2MtaGnavo8_Bmk5hBEUB7/view?usp=sharing",
+    "type": "presentation",
+    "title": "Risk-Management-in-the-Loop for Enterprise AI & Agentic Systems",
+    "event": "ADA Retreat, Dusseldorf",
+    "date": "20 May 2026",
+    "description": "Internal Audit, Governance, and Controllability in Autonomous Enterprise Ecosystems",
+    "placeholder": false
+  },
+  {
+    "drive": "https://drive.google.com/file/d/1KKsPCjnDoqWBHit64jNmM9RbJDnQxqYY/view?usp=sharing",
+    "type": "presentation",
+    "title": "Blinded: Choice or Chance",
+    "event": "Tinkerhub",
+    "date": "17 May 2025",
+    "description": "AI Governance perspective",
+    "placeholder": false
+  },
+  {
+    "drive": "https://drive.google.com/file/d/1Xmk3H085KQ6YTI4xmWR2pXZzPeg4cVwO/view?usp=sharing",
+    "type": "presentation",
+    "title": "Engineering Trust: Building Responsible AI Pipelines for Document and Process Intelligence",
+    "event": "ABBYY",
+    "date": "9 July 2025",
+    "placeholder": false
+  },
+  {
+    "drive": "https://drive.google.com/file/d/1OstyHNZT_vGs2r41LmtYQ5Osx-C2EYVu/view?usp=sharing",
+    "type": "presentation",
+    "title": "Is RAI at its commercial inflection point?",
+    "event": "CeRAI, IIT Madras",
+    "date": "22 August 2024",
+    "placeholder": false
+  },
+  {
     "type": "presentation",
     "title": "Placeholder presentation title",
     "event": "Placeholder event or venue",

@@ -75,7 +75,9 @@
       var m = raw.match(/docs\.google\.com\/presentation\/(?:u\/\d+\/)?d\/(e\/)?([\w-]+)/);
       if (m) {
         if (m[1]) return { id: m[2], slides: true, embed: 'https://docs.google.com/presentation/d/e/' + m[2] + '/embed', open: raw };
-        id = m[2]; slides = true;
+        id = m[2];
+        /* PowerPoint/other files opened in Slides share links carry rtpof=true: treat them as Drive files (preview embed). */
+        slides = !/[?&]rtpof=true/i.test(raw);
       } else {
         m = raw.match(/drive\.google\.com\/(?:file\/(?:u\/\d+\/)?d\/|open\?(?:[^#]*&)?id=|uc\?(?:[^#]*&)?id=|thumbnail\?(?:[^#]*&)?id=)([\w-]+)/) ||
             raw.match(/docs\.google\.com\/(?:document|spreadsheets)\/(?:u\/\d+\/)?d\/([\w-]+)/) ||
@@ -134,6 +136,10 @@
      kind: image (lightbox) | embed (deck/document) | video | podcast | linkedin (viewer dialog) */
   function model(e, type) {
     var drive = parseDrive(e.drive, truthy(e.slides));
+    /* "slides": false forces the Drive file preview, e.g. for a PPTX opened through a Slides link. */
+    if (drive && drive.slides && (e.slides === false || String(e.slides).toLowerCase() === 'false') && !/\/e\//.test(drive.embed)) {
+      drive = { id: drive.id, slides: false, embed: 'https://drive.google.com/file/d/' + drive.id + '/preview', open: 'https://drive.google.com/file/d/' + drive.id + '/view' };
+    }
     var uploaded = localPath(e.image);
     var link = String(e.link || e.url || '').trim();
     var section = sectionFor(type);

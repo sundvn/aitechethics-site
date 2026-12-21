@@ -146,7 +146,7 @@ content:
   - name: slides
     label: Native Google Slides deck given as a bare ID
     type: boolean
-    description: Turn on only if the Drive field holds a bare file ID of a native Google Slides deck. Full Slides links are detected automatically.
+    description: Turn on only if the Drive field holds a bare file ID of a native Google Slides deck. Full Slides links are detected automatically. Turn off to force the Drive file preview, for example for a PowerPoint file shared through a Slides link.
   - name: subtitle
     label: Subtitle (book, optional)
     type: string
