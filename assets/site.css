@@ -1076,3 +1076,6 @@ body.hero-dark .hdr:not(.is-solid) .brand__logo-img--dark { display: block; }
 .viewer__frame--tall { aspect-ratio: auto; height: min(70vh, 520px); background: #fff; }
 @media (max-width: 640px) { .viewer__frame--linkedin { width: 96vw; } }
 @media (prefers-reduced-motion: reduce) { .cf__slide { transition: transform .25s ease, opacity .25s ease; } .cf__stage { perspective: none; } }
+
+/* 37. Disclaimer under the Images and Cartoons carousels */
+.cf-note { margin: 22px auto 0; max-width: 68ch; text-align: center; font-size: 13.5px; line-height: 1.55; color: var(--muted); }

@@ -8,7 +8,7 @@ Static website for AI TECH ETHICS: plain HTML, one stylesheet, small scripts and
 | --- | --- |
 | Site title, logos, LinkedIn profile link | `data/site.json` |
 | LinkedIn posts | `data/linkedin.json` (shown in the LinkedIn posts carousel on `content.html`) |
-| Content: images (memes, cartoons, other images), videos, presentations, documents, podcasts | `data/content-items.json` (shown on `content.html`) |
+| Content: images (memes, other images), hand-drawn cartoons, videos, presentations, documents, podcasts | `data/content-items.json` (shown on `content.html`) |
 | Images for memes, cartoons, covers and thumbnails | `assets/img/content/` |
 | Page text, one file per page | `data/content/*.json` |
 | Logo images, favicon | `assets/img/` |
@@ -47,7 +47,7 @@ The two entries marked `"placeholder": true` are examples. They are not shown on
 
 ## How to add content (images, videos, presentations, podcasts)
 
-The **Content** page (`content.html`) shows up to five carousels, stacked from top to bottom, each with a heading: **Images** (memes, cartoons, other images), **Videos**, **Presentations** (decks and documents), **Podcasts** and **LinkedIn posts**. Links at the top of the page jump to a section. A carousel with no real items is hidden; if every carousel is empty the page shows a short note. The old `presentations.html` and `linkedin.html` redirect to this page.
+The **Content** page (`content.html`) shows up to six carousels, stacked from top to bottom, each with a heading: **Images** (memes, other images), **Cartoons (hand-drawn)**, **Videos**, **Presentations** (decks and documents), **Podcasts** and **LinkedIn posts**. Links at the top of the page jump to a section. A carousel with no real items is hidden; if every carousel is empty the page shows a short note. The old `presentations.html` and `linkedin.html` redirect to this page.
 
 Images, videos, presentations, documents and podcasts come from `data/content-items.json`. LinkedIn posts come from `data/linkedin.json` (see above).
 
@@ -58,7 +58,7 @@ Each carousel is a 3D coverflow: the centre item is large and flat, and its neig
 | Field | Meaning |
 | --- | --- |
 | `drive` | **Main field.** Google Drive share link or file ID. The file must be shared as **Anyone with the link: Viewer**. |
-| `type` | `image`, `video`, `presentation`, `document` or `podcast`. This decides the carousel. Older `meme` and `cartoon` values still work and appear under Images. |
+| `type` | `image`, `cartoon`, `video`, `presentation`, `document` or `podcast`. This decides the carousel. `cartoon` goes in the separate Cartoons (hand-drawn) carousel. Older `meme` values still work and appear under Images. |
 | `title` | Title shown on the card and when opened. |
 | `link` | A link outside Drive: for podcasts a Spotify, Apple Podcasts or YouTube link; for videos a YouTube link. (`video` is still read as well.) |
 | `tag` | Optional label on the card, for example `Meme` or `Cartoon`. |
@@ -75,12 +75,20 @@ Each carousel is a 3D coverflow: the centre item is large and flat, and its neig
 3. Click **Copy link**. Links look like `https://drive.google.com/file/d/<ID>/view?usp=sharing`, or `https://docs.google.com/presentation/d/<ID>/edit?usp=sharing` for native Google Slides.
 4. In Pages CMS open **Content: images, videos, presentations, podcasts**, add an entry, paste the link into **Google Drive link (paste here)**, choose the **Type**, fill in **Title**, **Date** and any optional fields, make sure **Placeholder** is off, and save.
 
+Images and cartoons are shown by linking to Google Drive; do not store copies of them in this repository. Every Drive file must be shared as **Anyone with the link: Viewer**.
+
 The page reads the file ID from the link, so paste the link exactly as Drive gives it (a bare file ID also works).
 
-### Image (meme, cartoon, other image)
-Paste a Drive link, or upload the image under **Upload an image or cover** (stored in `assets/img/content/`). Optionally set **Label on the card** to Meme or Cartoon.
+### Image (meme, other image)
+Paste a Drive link. Optionally set **Label on the card** to Meme.
+
+### Cartoon (hand-drawn)
+Set **Type** to Cartoon (hand-drawn) and paste the Drive link of the drawing. Cartoons appear in their own carousel, right after Images.
+
+### Disclaimer
+A small note is shown under the Images and Cartoons carousels: "These memes and cartoons are contextual references, used to raise awareness of AI ethics issues. They are not meant to portray or malign any organisation or individual." To change it, edit the block with ID `content-5` under **Page text > Content page** in Pages CMS.
 ```json
-{ "drive": "https://drive.google.com/file/d/<ID>/view?usp=sharing", "type": "image", "tag": "Cartoon", "title": "Title", "date": "June 2026" }
+{ "drive": "https://drive.google.com/file/d/<ID>/view?usp=sharing", "type": "image", "tag": "Meme", "title": "Title", "date": "June 2026" }
 ```
 
 ### Presentation or document

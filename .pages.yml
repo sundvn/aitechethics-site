@@ -72,7 +72,7 @@ content:
     type: boolean
     description: Leave on only for example entries. Turn it off, or delete the entry, for real posts.
 - name: content_items
-  label: 'Content: images, videos, presentations, podcasts'
+  label: 'Content: images, cartoons, videos, presentations, podcasts'
   type: file
   path: data/content-items.json
   list: true
@@ -93,6 +93,8 @@ content:
       values:
       - value: image
         label: Image (memes, cartoons, other images)
+      - value: cartoon
+        label: Cartoon (hand-drawn)
       - value: video
         label: Video
       - value: presentation
@@ -101,7 +103,7 @@ content:
         label: Document
       - value: podcast
         label: Podcast
-    description: Images go in the Images carousel, videos in Videos, presentations and documents in Presentations, podcasts in Podcasts.
+    description: Images go in the Images carousel, cartoons in Cartoons (hand-drawn), videos in Videos, presentations and documents in Presentations, podcasts in Podcasts.
   - name: title
     label: Title
     type: string
@@ -113,7 +115,7 @@ content:
   - name: tag
     label: Label on the card (optional)
     type: string
-    description: For images, for example Meme or Cartoon. Leave empty to show the type.
+    description: Optional label on the card, for example Meme. Leave empty to show the type.
   - name: event
     label: Event, venue or show (optional)
     type: string

@@ -1,3 +1,9 @@
+
+/* Move the disclaimer text out of its <template> so Pages CMS edits (data-edit) can reach it. */
+(function () {
+  var t = document.getElementById('content-disclaimer-tpl'), d = document.getElementById('content-disclaimer');
+  if (t && d) d.appendChild(t.content.cloneNode(true));
+})();
 /* Content page (content.html): separate coverflow-style 3D carousels, one per section:
    Images, Videos, Presentations (decks and documents), Podcasts, LinkedIn posts.
    Reads data/content-items.json and data/linkedin.json. Entries with "placeholder": true are skipped.
@@ -20,6 +26,7 @@
 
   var SECTIONS = [
     { id: 'images', title: 'Images', labelId: 'content-images' },
+    { id: 'cartoons', title: 'Cartoons (hand-drawn)', labelId: 'content-cartoons' },
     { id: 'videos', title: 'Videos', labelId: 'content-videos' },
     { id: 'presentations', title: 'Presentations', labelId: 'content-presentations' },
     { id: 'podcasts', title: 'Podcasts', labelId: 'content-podcasts' },
@@ -113,7 +120,8 @@
     return map[t] || t;
   }
   function sectionFor(t) {
-    if (t === 'image' || t === 'meme' || t === 'cartoon' || t === 'photo' || t === 'art') return 'images';
+    if (t === 'cartoon' || t === 'cartoons' || t === 'doodle' || t === 'hand-drawn') return 'cartoons';
+    if (t === 'image' || t === 'meme' || t === 'photo' || t === 'art') return 'images';
     if (t === 'video') return 'videos';
     if (t === 'podcast' || t === 'audio') return 'podcasts';
     return 'presentations';
@@ -129,7 +137,7 @@
     var section = sectionFor(type);
     var m = { item: e, type: type, section: section, drive: drive, faces: [], kind: 'embed', openHref: null, openLabel: 'Open in Drive', embed: null, badge: e.tag ? String(e.tag) : label(type) };
 
-    if (section === 'images') {
+    if (section === 'images' || section === 'cartoons') {
       m.kind = 'image';
       if (uploaded) m.faces.push(uploaded);
       if (drive) driveThumbs(drive).forEach(function (u) { m.faces.push(u); });
@@ -454,8 +462,18 @@
   var rt; window.addEventListener('resize', function () { clearTimeout(rt); rt = setTimeout(relayout, 100); });
   if (reduceMQ.addEventListener) reduceMQ.addEventListener('change', relayout);
 
+  /* Disclaimer under the Images and Cartoons carousels, copied from the editable note in content.html. */
+  function addNote(sec) {
+    var src = document.getElementById('content-disclaimer');
+    if (!src || !src.textContent.trim()) return;
+    var p = el('p', 'cf-note');
+    p.innerHTML = src.innerHTML;
+    sec.appendChild(p);
+    if (window.MutationObserver) new MutationObserver(function () { p.innerHTML = src.innerHTML; p.hidden = !src.textContent.trim(); }).observe(src, { childList: true, subtree: true, characterData: true });
+  }
+
   Promise.all([loadList(host.getAttribute('data-src')), loadList(host.getAttribute('data-linkedin'))]).then(function (res) {
-    var groups = { images: [], videos: [], presentations: [], podcasts: [], linkedin: [] };
+    var groups = { images: [], cartoons: [], videos: [], presentations: [], podcasts: [], linkedin: [] };
     var items = res[0].filter(function (e) { return e && typeof e === 'object' && e.placeholder !== true; })
       .map(function (e, i) { return { e: e, i: i, t: normType(e.type), d: dateValue(e.date) }; });
     items.sort(function (a, b) {
@@ -479,6 +497,7 @@
       if (!groups[s.id].length) return;
       var c = new Carousel(s, groups[s.id]);
       host.appendChild(c.el); carousels.push(c); shown++;
+      if (s.id === 'images' || s.id === 'cartoons') addNote(c.el);
       if (jump) { var a = el('a', 'chip', s.title); a.href = '#' + s.id; jump.appendChild(a); }
     });
     if (!shown) { if (empty) empty.hidden = false; return; }

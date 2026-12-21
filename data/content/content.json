@@ -18,5 +18,10 @@
     "id": "content-4",
     "label": "span: Nothing added yet. Images, videos, presentations, podcasts and LinkedIn posts will appear here.",
     "html": "<strong>Nothing added yet.</strong> Images, videos, presentations, podcasts and LinkedIn posts will appear here."
+  },
+  {
+    "id": "content-5",
+    "label": "span: These memes and cartoons are contextual references, used to raise awareness of AI ethics issues. They are not meant to portray or malign any organisation or individual.",
+    "html": "These memes and cartoons are contextual references, used to raise awareness of AI ethics issues. They are not meant to portray or malign any organisation or individual."
   }
 ]
