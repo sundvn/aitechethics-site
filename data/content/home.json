@@ -337,7 +337,7 @@
   {
     "id": "home-68",
     "label": "div .irow: Telecommunication Engineering Centre, Ministry of Communicat",
-    "html": "<b>Telecommunication Engineering Centre, Ministry of Communications</b><span>Expert and working-group contributor</span><em>Standards and guidance on AI, including fairness and robustness</em>"
+    "html": "<b>Telecommunication Engineering Centre, Ministry of Communications</b><span>Expert and working-group contributor</span><em>Standards and guidance on AI, including <a href=\"https://www.tec.gov.in/pdf/SDs/TEC%20Standard%20for%20fairness%20assessment%20and%20rating%20of%20AI%20systems%20Final%20v5%202023_07_04.pdf\" target=\"_blank\" rel=\"noopener\">fairness</a> and <a href=\"https://www.tec.gov.in/pdf/consultations/Combined%20Standard%20on%20AI%20Robustness%20dated%2006052025-57070.pdf\" target=\"_blank\" rel=\"noopener\">robustness</a></em>"
   },
   {
     "id": "home-69",
@@ -347,12 +347,12 @@
   {
     "id": "home-70",
     "label": "div .irow: CEN-CENELECContributor, through ForHumanityWork toward a sta",
-    "html": "<b>CEN-CENELEC</b><span>Contributor, through ForHumanity</span><em>Work toward a standard on nudges</em>"
+    "html": "<b>CEN-CENELEC</b><span>Contributor, through <a href=\"https://forhumanity.center/\" target=\"_blank\" rel=\"noopener\">ForHumanity</a></span><em>Work toward a standard on nudges</em>"
   },
   {
     "id": "home-71",
     "label": "div .irow: ForHumanityFellow and Board MemberIndependent audit criteria",
-    "html": "<b>ForHumanity</b><span>Fellow and Board Member</span><em>Independent audit criteria, GDPR and EU AI Act compliance; AI RMF co-authorship</em>"
+    "html": "<b><a href=\"https://forhumanity.center/\" target=\"_blank\" rel=\"noopener\">ForHumanity</a></b><span>Fellow and Board Member</span><em>Independent audit criteria, GDPR and EU AI Act compliance; AI RMF co-authorship</em>"
   },
   {
     "id": "home-72",

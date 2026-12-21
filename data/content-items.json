@@ -591,6 +591,16 @@
     "placeholder": false
   },
   {
+    "type": "podcast",
+    "title": "ATGO AI | Accountability, Trust, Governance and Oversight of Artificial Intelligence",
+    "event": "In collaboration with ForHumanity",
+    "date": "5 November 2024",
+    "description": "ATGO AI is podcast channel from ForHumanity. This project is done in collaboration with ForHumanity.",
+    "link": "https://open.spotify.com/show/00nG9M1lGQaw6yIE5dYEg6",
+    "image": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8ae6d270ba958d5238f49a175b",
+    "placeholder": false
+  },
+  {
     "type": "presentation",
     "title": "Placeholder presentation title",
     "event": "Placeholder event or venue",

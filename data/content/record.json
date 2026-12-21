@@ -172,7 +172,7 @@
   {
     "id": "record-35",
     "label": "li: CertNexusContributor to the job task analysis for a six-hour",
-    "html": "<b>CertNexus</b><span>Contributor to the job task analysis for a six-hour Data Ethics course</span>"
+    "html": "<b><a href=\"https://certnexus.com/debiz/\" target=\"_blank\" rel=\"noopener\">CertNexus</a></b><span>Contributor to the job task analysis for a six-hour Data Ethics course</span>"
   },
   {
     "id": "record-36",
@@ -192,7 +192,7 @@
   {
     "id": "record-39",
     "label": "li: ForHumanity and CertNexusContributor to the EU AI Act Audito",
-    "html": "<b>ForHumanity and CertNexus</b><span>Contributor to the EU AI Act Auditor and Data Ethics certifications</span>"
+    "html": "<b><a href=\"https://forhumanity.center/\" target=\"_blank\" rel=\"noopener\">ForHumanity</a> and <a href=\"https://certnexus.com/debiz/\" target=\"_blank\" rel=\"noopener\">CertNexus</a></b><span>Contributor to the EU AI Act Auditor and Data Ethics certifications</span>"
   },
   {
     "id": "record-40",
