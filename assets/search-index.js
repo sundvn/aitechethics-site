@@ -105,7 +105,7 @@ window.SITE_INDEX = [
 {
 "k": "Committee",
 "t": "CEN-CENELEC",
-"d": "Contributor, through ForHumanity. Work toward a standard on nudges",
+"d": "Contributor, through ForHumanity. Work toward a standard on nudges, later taken up into the ISO/IEC JTC 1/SC 42 standard on nudges",
 "u": "index.html#standards"
 },
 {
