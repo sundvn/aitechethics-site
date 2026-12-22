@@ -95,6 +95,8 @@ content:
         label: Meme
       - value: cartoon
         label: Cartoon (hand-drawn)
+      - value: tamil
+        label: AI Ethics in Tamil
       - value: image
         label: Image (other images)
       - value: video
@@ -111,7 +113,7 @@ content:
         label: Lecture
       - value: book
         label: Book (featured at the top)
-    description: Memes go in the Memes carousel, cartoons in Cartoons (hand-drawn), videos in Videos, presentations and documents in Presentations, podcasts in Podcasts, lectures in Lectures (right after Frameworks). Image is for other images, shown in an Images carousel
+    description: Memes go in the Memes carousel, cartoons in Cartoons (hand-drawn), AI Ethics in Tamil items in AI Ethics in Tamil (right after Cartoons), videos in Videos, presentations and documents in Presentations, podcasts in Podcasts, lectures in Lectures (right after Frameworks). Image is for other images, shown in an Images carousel
       at the bottom. The book is shown as a featured section at the top of the page.
   - name: title
     label: Title

@@ -11,6 +11,7 @@
    title, event, date, description, drive (Google Drive link or ID), link (podcast / video URL),
    type framework goes in the Frameworks carousel (right after Presentations) and behaves like an image.
    type lecture goes in the Lectures carousel (right after Frameworks): link = lecture page URL,
+   type tamil goes in the AI Ethics in Tamil carousel (right after Cartoons): a Drive PDF or file shown like a document.
    video (optional) = YouTube link of the lecture video, image (optional) = card picture URL.
    image (uploaded cover or image, optional), tag (optional label such as Meme or Cartoon),
    slides (true for a native Google Slides deck given as a bare ID), pdf (fallback PDF in the repo).
@@ -30,6 +31,7 @@
   var SECTIONS = [
     { id: 'memes', title: 'Memes', labelId: 'content-memes' },
     { id: 'cartoons', title: 'Cartoons (hand-drawn)', labelId: 'content-cartoons' },
+    { id: 'tamil', title: 'AI Ethics in Tamil', labelId: 'content-tamil' },
     { id: 'videos', title: 'Videos', labelId: 'content-videos' },
     { id: 'presentations', title: 'Presentations', labelId: 'content-presentations' },
     { id: 'frameworks', title: 'Frameworks', labelId: 'content-frameworks' },
@@ -38,7 +40,7 @@
     { id: 'linkedin', title: 'Social media round up', labelId: 'content-linkedin' },
     { id: 'images', title: 'Images', labelId: 'content-images' }
   ];
-  var SINGULAR = { image: 'Image', meme: 'Meme', cartoon: 'Cartoon', video: 'Video', presentation: 'Presentation', document: 'Document', podcast: 'Podcast', framework: 'Framework', lecture: 'Lecture', linkedin: 'LinkedIn post' };
+  var SINGULAR = { image: 'Image', meme: 'Meme', cartoon: 'Cartoon', video: 'Video', presentation: 'Presentation', document: 'Document', podcast: 'Podcast', framework: 'Framework', lecture: 'Lecture', tamil: 'AI Ethics in Tamil', linkedin: 'LinkedIn post' };
 
   function stripJsonc(s) {
     var out = '', i = 0, inStr = false;
@@ -124,7 +126,7 @@
   function normType(t) {
     t = String(t || '').trim().toLowerCase();
     if (!t) return 'presentation';
-    var map = { images: 'image', memes: 'meme', cartoons: 'cartoon', videos: 'video', presentations: 'presentation', frameworks: 'framework', lectures: 'lecture', lecture: 'lecture', documents: 'document', doc: 'document', podcasts: 'podcast', deck: 'presentation', slides: 'presentation' };
+    var map = { images: 'image', memes: 'meme', cartoons: 'cartoon', videos: 'video', presentations: 'presentation', frameworks: 'framework', lectures: 'lecture', lecture: 'lecture', tamil: 'tamil', documents: 'document', doc: 'document', podcasts: 'podcast', deck: 'presentation', slides: 'presentation' };
     return map[t] || t;
   }
   function sectionFor(t) {
@@ -135,6 +137,7 @@
     if (t === 'podcast' || t === 'audio') return 'podcasts';
     if (t === 'framework' || t === 'frameworks') return 'frameworks';
     if (t === 'lecture' || t === 'lectures') return 'lectures';
+    if (t === 'tamil') return 'tamil';
     return 'presentations';
   }
   function label(t) { return SINGULAR[t] || (t.charAt(0).toUpperCase() + t.slice(1)); }
@@ -223,6 +226,16 @@
       m.textFace = true;
       return m;
     }
+    // AI Ethics in Tamil: a Drive PDF (or other Drive file), shown like a document; the viewer uses the tall portrait frame.
+    if (section === 'tamil') {
+      if (drive) { m.embed = drive.embed; m.faces = driveThumbs(drive); m.openHref = drive.open; }
+      else if (uploaded) { m.kind = 'image'; m.faces = [uploaded]; m.openHref = uploaded; m.openLabel = 'Open image'; return m; }
+      else return null;
+      if (uploaded && drive) m.faces = [uploaded].concat(m.faces);
+      m.player = 'book';
+      m.textFace = true;
+      return m;
+    }
     // presentations and documents
     var pdf = !drive && e.pdf ? localPath(e.pdf) : null;
     if (drive) { m.embed = drive.embed; m.faces = driveThumbs(drive); m.openHref = drive.open; }
@@ -284,7 +297,7 @@
     this.el = sec; this.stage = stage; this.track = track; this.prev = prev; this.next = next; this.dots = dots; this.count = count; this.caption = caption;
 
     items.forEach(function (m, i) {
-      var s = el('div', 'cf__slide cf__slide--' + m.kind + (m.section === 'frameworks' ? ' cf__slide--framework' : ''));
+      var s = el('div', 'cf__slide cf__slide--' + m.kind + (m.section === 'frameworks' ? ' cf__slide--framework' : '') + (m.section === 'tamil' ? ' cf__slide--tamil' : ''));
       s.setAttribute('role', 'group'); s.setAttribute('aria-roledescription', 'slide');
       s.setAttribute('aria-label', (i + 1) + ' of ' + items.length + (m.item.title ? ': ' + m.item.title : ''));
       self.face(m, s);
@@ -406,7 +419,7 @@
     if (title) c.appendChild(el('h3', 'cf__title', String(title)));
     if (m.item.description && !(m.kind === 'linkedin' && !m.item.title && false)) c.appendChild(el('p', 'cf__desc', String(m.item.description)));
     var actions = el('div', 'cf__actions');
-    var verb = m.kind === 'image' ? 'View image' : m.kind === 'video' ? 'Play video' : m.kind === 'lecture' ? 'Open lecture' : m.kind === 'podcast' ? 'Play episode' : m.kind === 'linkedin' ? 'Read post' : 'Open ' + label(m.type).toLowerCase();
+    var verb = m.kind === 'image' ? 'View image' : m.kind === 'video' ? 'Play video' : m.kind === 'lecture' ? 'Open lecture' : m.section === 'tamil' ? 'Open document' : m.kind === 'podcast' ? 'Play episode' : m.kind === 'linkedin' ? 'Read post' : 'Open ' + label(m.type).toLowerCase();
     var b = el('button', 'btn btn--pri cf__view', verb); b.type = 'button';
     b.addEventListener('click', function () { self.open(); });
     actions.appendChild(b);
@@ -564,7 +577,7 @@
   Promise.all([loadList(host.getAttribute('data-src')), loadList(host.getAttribute('data-linkedin'))]).then(function (res) {
     var bookSec = renderBook(Array.isArray(res[0]) ? res[0] : []);
     if (bookSec && jump) { var ba = el('a', 'chip', 'Book'); ba.href = '#book'; jump.appendChild(ba); }
-    var groups = { memes: [], images: [], cartoons: [], videos: [], presentations: [], frameworks: [], lectures: [], podcasts: [], linkedin: [] };
+    var groups = { memes: [], images: [], cartoons: [], videos: [], presentations: [], tamil: [], frameworks: [], lectures: [], podcasts: [], linkedin: [] };
     var items = res[0].filter(function (e) { return e && typeof e === 'object' && e.placeholder !== true && normType(e.type) !== 'book'; })
       .map(function (e, i) { var t = normType(e.type); if (t === 'image' && /^meme$/i.test(String(e.tag || '').trim())) t = 'meme'; return { e: e, i: i, t: t, d: dateValue(e.date) }; });
     items.sort(function (a, b) {
