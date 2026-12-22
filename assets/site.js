@@ -171,7 +171,16 @@
       es.forEach(function (e) {
         if (!e.isIntersecting) return;
         sublinks.forEach(function (a) { a.classList.remove('is-on'); });
-        var a = map[e.target.id]; if (a) { a.classList.add('is-on'); a.scrollIntoView({ block: 'nearest', inline: 'center' }); }
+        var a = map[e.target.id]; if (a) {
+          a.classList.add('is-on');
+          /* Keep the active link visible by scrolling only the horizontal sub-nav strip.
+             scrollIntoView() would also scroll the page itself, which fought the reader. */
+          var strip = a.parentElement;
+          if (strip && strip.scrollWidth > strip.clientWidth) {
+            var ar = a.getBoundingClientRect(), sr = strip.getBoundingClientRect();
+            strip.scrollLeft += (ar.left + ar.width / 2) - (sr.left + sr.width / 2);
+          }
+        }
       });
     }, { rootMargin: '-40% 0px -55% 0px' });
     Object.keys(map).forEach(function (id) { so.observe(d.getElementById(id)); });

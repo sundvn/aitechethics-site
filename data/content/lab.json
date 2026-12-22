@@ -132,17 +132,17 @@
   {
     "id": "lab-27",
     "label": "li: When Code Works but the License Doesn't: Evaluating License ",
-    "html": "<a href=\"../lab/research.html#pub-when-code-works-but-the-license-doesn-t-evaluating-license-c\">When Code Works but the License Doesn&#x27;t: Evaluating License Constraint Handling in Coding Agents</a>"
+    "html": "<a href=\"../lab/research.html#pub-when-code-works-but-the-license-doesn-t-evaluating-license-c\"><span class=\"pill\">Paper</span> When Code Works but the License Doesn&#x27;t: Evaluating License Constraint Handling in Coding Agents</a>"
   },
   {
     "id": "lab-28",
     "label": "li: From Design Specification to Manipulative UI: Auditing Speci",
-    "html": "<a href=\"../lab/research.html#pub-from-design-specification-to-manipulative-ui-auditing-specif\">From Design Specification to Manipulative UI: Auditing Specification-to-Behavior Failures in Agentic UI Generation</a>"
+    "html": "<a href=\"../lab/research.html#pub-from-design-specification-to-manipulative-ui-auditing-specif\"><span class=\"pill\">Paper</span> From Design Specification to Manipulative UI: Auditing Specification-to-Behavior Failures in Agentic UI Generation</a>"
   },
   {
     "id": "lab-29",
     "label": "li: GUARD-D-LLM: An LLM-Based Risk Assessment Engine for the Dow",
-    "html": "<a href=\"../lab/research.html#pub-guard-d-llm-an-llm-based-risk-assessment-engine-for-the-down\">GUARD-D-LLM: An LLM-Based Risk Assessment Engine for the Downstream Uses of LLMs</a>"
+    "html": "<a href=\"../lab/research.html#pub-guard-d-llm-an-llm-based-risk-assessment-engine-for-the-down\"><span class=\"pill\">Paper</span> GUARD-D-LLM: An LLM-Based Risk Assessment Engine for the Downstream Uses of LLMs</a>"
   },
   {
     "id": "lab-30",
@@ -237,27 +237,27 @@
   {
     "id": "lab-48",
     "label": "li: Silent Failures in Agent-Tool Interaction: An Audit of ToolU",
-    "html": "<a href=\"../lab/research.html#pub-silent-failures-in-agent-tool-interaction-an-audit-of-toolun\">Silent Failures in Agent-Tool Interaction: An Audit of ToolUniverse</a>"
+    "html": "<a href=\"../lab/research.html#pub-silent-failures-in-agent-tool-interaction-an-audit-of-toolun\"><span class=\"pill\">Paper</span> Silent Failures in Agent-Tool Interaction: An Audit of ToolUniverse</a>"
   },
   {
     "id": "lab-49",
     "label": "li: From Measurement to Confidence: Interpreting Structure Quali",
-    "html": "<a href=\"../lab/research.html#pub-from-measurement-to-confidence-interpreting-structure-qualit\">From Measurement to Confidence: Interpreting Structure Quality Metrics for Predicted Structures Without Experimental Ground Truth</a>"
+    "html": "<a href=\"../lab/research.html#pub-from-measurement-to-confidence-interpreting-structure-qualit\"><span class=\"pill\">Paper</span> From Measurement to Confidence: Interpreting Structure Quality Metrics for Predicted Structures Without Experimental Ground Truth</a>"
   },
   {
     "id": "lab-50",
     "label": "li: Beyond Accuracy and Surface Fluency: Risk-Sensitive Evaluati",
-    "html": "<a href=\"../lab/research.html#pub-beyond-accuracy-and-surface-fluency-risk-sensitive-evaluatio\">Beyond Accuracy and Surface Fluency: Risk-Sensitive Evaluation of LLMs for Legal Clause Generation</a>"
+    "html": "<a href=\"../lab/research.html#pub-beyond-accuracy-and-surface-fluency-risk-sensitive-evaluatio\"><span class=\"pill\">Paper</span> Beyond Accuracy and Surface Fluency: Risk-Sensitive Evaluation of LLMs for Legal Clause Generation</a>"
   },
   {
     "id": "lab-51",
     "label": "li: Structural Validation for Protein Complexes: Homodimers Reve",
-    "html": "<a href=\"../lab/research.html#pub-structural-validation-for-protein-complexes-homodimers-revea\">Structural Validation for Protein Complexes: Homodimers Reveal the Next Challenge in Predicted Protein Structure Evaluation</a>"
+    "html": "<a href=\"../lab/research.html#pub-structural-validation-for-protein-complexes-homodimers-revea\"><span class=\"pill\">Paper</span> Structural Validation for Protein Complexes: Homodimers Reveal the Next Challenge in Predicted Protein Structure Evaluation</a>"
   },
   {
     "id": "lab-52",
     "label": "li: Unmasking the Reality of PII Masking Models: Performance Gap",
-    "html": "<a href=\"../lab/research.html#pub-unmasking-the-reality-of-pii-masking-models-performance-gaps\">Unmasking the Reality of PII Masking Models: Performance Gaps and the Call for Accountability</a>"
+    "html": "<a href=\"../lab/research.html#pub-unmasking-the-reality-of-pii-masking-models-performance-gaps\"><span class=\"pill\">Paper</span> Unmasking the Reality of PII Masking Models: Performance Gaps and the Call for Accountability</a>"
   },
   {
     "id": "lab-53",
@@ -317,12 +317,12 @@
   {
     "id": "lab-64",
     "label": "li: From Design Specification to Manipulative UI: Auditing Speci",
-    "html": "<a href=\"../lab/research.html#pub-from-design-specification-to-manipulative-ui-auditing-specif\">From Design Specification to Manipulative UI: Auditing Specification-to-Behavior Failures in Agentic UI Generation</a>"
+    "html": "<a href=\"../lab/research.html#pub-from-design-specification-to-manipulative-ui-auditing-specif\"><span class=\"pill\">Paper</span> From Design Specification to Manipulative UI: Auditing Specification-to-Behavior Failures in Agentic UI Generation</a>"
   },
   {
     "id": "lab-65",
     "label": "li: From Agent Traces to Behavioral Evidence: Benchmarking Obser",
-    "html": "<a href=\"../lab/research.html#pub-from-agent-traces-to-behavioral-evidence-benchmarking-observ\">From Agent Traces to Behavioral Evidence: Benchmarking Observability Across Five Coding Agents</a>"
+    "html": "<a href=\"../lab/research.html#pub-from-agent-traces-to-behavioral-evidence-benchmarking-observ\"><span class=\"pill\">Paper</span> From Agent Traces to Behavioral Evidence: Benchmarking Observability Across Five Coding Agents</a>"
   },
   {
     "id": "lab-66",
@@ -357,32 +357,32 @@
   {
     "id": "lab-72",
     "label": "li: Silent Failures in Agent-Tool Interaction: An Audit of ToolU",
-    "html": "<a href=\"../lab/research.html#pub-silent-failures-in-agent-tool-interaction-an-audit-of-toolun\">Silent Failures in Agent-Tool Interaction: An Audit of ToolUniverse</a>"
+    "html": "<a href=\"../lab/research.html#pub-silent-failures-in-agent-tool-interaction-an-audit-of-toolun\"><span class=\"pill\">Paper</span> Silent Failures in Agent-Tool Interaction: An Audit of ToolUniverse</a>"
   },
   {
     "id": "lab-73",
     "label": "li: From Measurement to Confidence: Interpreting Structure Quali",
-    "html": "<a href=\"../lab/research.html#pub-from-measurement-to-confidence-interpreting-structure-qualit\">From Measurement to Confidence: Interpreting Structure Quality Metrics for Predicted Structures Without Experimental Ground Truth</a>"
+    "html": "<a href=\"../lab/research.html#pub-from-measurement-to-confidence-interpreting-structure-qualit\"><span class=\"pill\">Paper</span> From Measurement to Confidence: Interpreting Structure Quality Metrics for Predicted Structures Without Experimental Ground Truth</a>"
   },
   {
     "id": "lab-74",
     "label": "li: Structural Validation for Protein Complexes: Homodimers Reve",
-    "html": "<a href=\"../lab/research.html#pub-structural-validation-for-protein-complexes-homodimers-revea\">Structural Validation for Protein Complexes: Homodimers Reveal the Next Challenge in Predicted Protein Structure Evaluation</a>"
+    "html": "<a href=\"../lab/research.html#pub-structural-validation-for-protein-complexes-homodimers-revea\"><span class=\"pill\">Paper</span> Structural Validation for Protein Complexes: Homodimers Reveal the Next Challenge in Predicted Protein Structure Evaluation</a>"
   },
   {
     "id": "lab-75",
     "label": "li: Verification Debt in Automated Biological Research Workflows",
-    "html": "<a href=\"../lab/research.html#pub-verification-debt-in-automated-biological-research-workflows\">Verification Debt in Automated Biological Research Workflows: A Proof-of-Concept</a>"
+    "html": "<a href=\"../lab/research.html#pub-verification-debt-in-automated-biological-research-workflows\"><span class=\"pill\">Paper</span> Verification Debt in Automated Biological Research Workflows: A Proof-of-Concept</a>"
   },
   {
     "id": "lab-76",
     "label": "li: Hallucinations in AlphaFold3 for Intrinsically Disordered Pr",
-    "html": "<a href=\"../lab/research.html#pub-hallucinations-in-alphafold3-for-intrinsically-disordered-pr\">Hallucinations in AlphaFold3 for Intrinsically Disordered Proteins with Disorder in Biological Process Residues</a>"
+    "html": "<a href=\"../lab/research.html#pub-hallucinations-in-alphafold3-for-intrinsically-disordered-pr\"><span class=\"pill\">Paper</span> Hallucinations in AlphaFold3 for Intrinsically Disordered Proteins with Disorder in Biological Process Residues</a>"
   },
   {
     "id": "lab-77",
     "label": "li: The Changing Dynamics of Policy and Governance for AI Use in",
-    "html": "<a href=\"../lab/research.html#pub-the-changing-dynamics-of-policy-and-governance-for-ai-use-in\">The Changing Dynamics of Policy and Governance for AI Use in Healthcare</a>"
+    "html": "<a href=\"../lab/research.html#pub-the-changing-dynamics-of-policy-and-governance-for-ai-use-in\"><span class=\"pill\">Paper</span> The Changing Dynamics of Policy and Governance for AI Use in Healthcare</a>"
   },
   {
     "id": "lab-78",

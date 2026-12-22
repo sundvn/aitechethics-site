@@ -501,7 +501,7 @@ body.hero-dark .hdr:not(.is-solid) .nav__cta { background: #fff; color: var(--ni
 
 /* 15. Index table ------------------------------------------------------------- */
 .itable { border-top: 1px solid var(--ink); }
-.irow { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr) 110px; gap: 20px; padding: 18px 0; border-bottom: 1px solid var(--rule); align-items: baseline; }
+.irow { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr) minmax(0, 1.8fr); gap: 20px; padding: 18px 0; border-bottom: 1px solid var(--rule); align-items: baseline; }
 .irow--h { font-size: 13.5px; font-weight: 600; color: var(--muted); padding: 12px 0; }
 .irow b { font-weight: 600; }
 .irow span { color: var(--ink-2); font-size: 15.5px; }

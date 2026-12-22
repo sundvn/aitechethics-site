@@ -66,8 +66,8 @@
   },
   {
     "id": "lab-research-14",
-    "label": "p .deck: Selected marks a paper accepted at a 2026 workshop. Links go",
-    "html": "Selected marks a paper accepted at a 2026 workshop. Links go to arXiv, SSRN, Zenodo, the publisher or Google Scholar."
+    "label": "p .deck: Selected marks a paper accepted at a peer-reviewed workshop or conference. Links go",
+    "html": "Selected marks a paper accepted at a peer-reviewed workshop or conference. Links go to arXiv, SSRN, Zenodo, the publisher or Google Scholar."
   },
   {
     "id": "lab-research-15",
