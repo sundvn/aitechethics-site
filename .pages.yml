@@ -229,29 +229,6 @@ content:
       label: ID (do not change)
       type: string
       readonly: true
-  - name: record_text
-    label: Record
-    path: data/content/record.json
-    type: file
-    list: true
-    operations:
-      create: false
-      delete: false
-    fields:
-    - name: label
-      label: Where it appears
-      type: string
-      readonly: true
-    - name: html
-      label: Text
-      type: code
-      options:
-        format: html
-      description: Plain text, or text with simple HTML such as <em>, <strong> or <a href="..."> links. Keep any <svg> icons as they are.
-    - name: id
-      label: ID (do not change)
-      type: string
-      readonly: true
   - name: contact_text
     label: Contact
     path: data/content/contact.json

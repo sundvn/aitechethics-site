@@ -541,8 +541,8 @@
   },
   {
     "id": "home-111",
-    "label": "a .arrow-link: Record, patents and talks",
-    "html": "Record, patents and talks <svg class=\"icon\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg>"
+    "label": "a .arrow-link: Papers and patents",
+    "html": "Papers and patents <svg class=\"icon\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg>"
   },
   {
     "id": "home-112",

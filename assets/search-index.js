@@ -20,12 +20,6 @@ window.SITE_INDEX = [
 },
 {
 "k": "Page",
-"t": "Record",
-"d": "Patents, papers, education, talks",
-"u": "record.html"
-},
-{
-"k": "Page",
 "t": "LinkedIn posts",
 "d": "Selected posts from LinkedIn",
 "u": "content.html#linkedin"
@@ -533,42 +527,6 @@ window.SITE_INDEX = [
 "t": "Aditya Chincholkar",
 "d": "Past intern",
 "u": "lab/index.html#p-aditya-chincholkar"
-},
-{
-"k": "Talk",
-"t": "Harvard Kennedy School, Shorenstein Center",
-"d": "Lightning talk at the Product Management and Public Interest convening",
-"u": "record.html#talks"
-},
-{
-"k": "Talk",
-"t": "Circle of Sustainable Europe and AI Governance International",
-"d": "Talk on sustainable data ethics, in the webinar series on AI for sustainable development",
-"u": "record.html#talks"
-},
-{
-"k": "Talk",
-"t": "GRC World Forum",
-"d": "Panel: Ethics and Consent, how ethical AI can change the world",
-"u": "record.html#talks"
-},
-{
-"k": "Talk",
-"t": "MKAI",
-"d": "Conference panel: Data Monetization, pay for data",
-"u": "record.html#talks"
-},
-{
-"k": "Talk",
-"t": "CertNexus",
-"d": "Contributor to the job task analysis for a six-hour Data Ethics course",
-"u": "record.html#talks"
-},
-{
-"k": "Talk",
-"t": "Society for Ethics Across the Curriculum (SEAC)",
-"d": "Selected presenter: capacity building with ethical AI education",
-"u": "record.html#talks"
 },
 {
 "k": "Career",
