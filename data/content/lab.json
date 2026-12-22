@@ -511,8 +511,8 @@
   },
   {
     "id": "lab-103",
-    "label": "h2 .h2: Seven questions, run as research.",
-    "html": "Seven questions, run as research."
+    "label": "h2 .h2: Research topics",
+    "html": "Research topics"
   },
   {
     "id": "lab-104",
@@ -830,14 +830,9 @@
     "html": "Designing for Ethical AI, doctoral thesis, University of Bordeaux"
   },
   {
-    "id": "lab-167",
-    "label": "p .label: Instruments",
-    "html": "Instruments"
-  },
-  {
     "id": "lab-168",
-    "label": "h2 .h2: Nine instruments, each with a job.",
-    "html": "Nine instruments, each with a job."
+    "label": "h2 .h2: Instruments",
+    "html": "Instruments"
   },
   {
     "id": "lab-169",
@@ -911,8 +906,8 @@
   },
   {
     "id": "lab-183",
-    "label": "dd: A structured obligation map, not a summary.",
-    "html": "A structured obligation map, not a summary."
+    "label": "dd: A structured obligation map.",
+    "html": "A structured obligation map."
   },
   {
     "id": "lab-184",
@@ -1156,8 +1151,8 @@
   },
   {
     "id": "lab-232",
-    "label": "p .small: Research builds, not hosted products. Methods are documented",
-    "html": "Research builds, not hosted products. Methods are documented in papers."
+    "label": "p .small: These are research builds, and the methods are documented in pap",
+    "html": "These are research builds, and the methods are documented in papers."
   },
   {
     "id": "lab-233",
@@ -1166,8 +1161,8 @@
   },
   {
     "id": "lab-234",
-    "label": "h2 .h2: The same five moves, every thread.",
-    "html": "The same five moves, every thread."
+    "label": "h2 .h2: The five moves",
+    "html": "The five moves"
   },
   {
     "id": "lab-235",
@@ -1231,13 +1226,13 @@
   },
   {
     "id": "lab-247",
-    "label": "h2 .h2: Bring a question the Lab can test.",
-    "html": "Bring a question the Lab can test."
+    "label": "h2 .h2: Collaboration",
+    "html": "Collaboration"
   },
   {
     "id": "lab-248",
     "label": "p .deck: The Lab works with a small number of collaborators at a time",
-    "html": "The Lab works with a small number of collaborators at a time. The useful starting point is a question with a real system behind it, not a request for a position paper."
+    "html": "The Lab works with a small number of collaborators at a time. The useful starting point is a question with a real system behind it."
   },
   {
     "id": "lab-249",

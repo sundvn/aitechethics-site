@@ -12,7 +12,7 @@
   {
     "id": "capabilities-3",
     "label": "p .lede: Engagements are built around a decision that has to be defen",
-    "html": "Engagements are built around a decision that has to be defended: to a board, a regulator, an auditor or a customer. The deliverable is rarely a report. It is a mechanism your team can run."
+    "html": "What will you have to defend, and who will read it? It might be a board, or a regulator reviewing a data protection impact assessment. Engagements are built around that decision, and the deliverable is a mechanism your team can run."
   },
   {
     "id": "capabilities-4",
@@ -56,63 +56,13 @@
   },
   {
     "id": "capabilities-12",
-    "label": "div .shell.subnav__in: MethodAdvisoryAssuranceStandardsProductTeachingHow roles fit",
-    "html": "<a href=\"#method\">Method</a><a href=\"#advisory\">Advisory</a><a href=\"#assurance\">Assurance</a><a href=\"#standards\">Standards</a><a href=\"#product\">Product</a><a href=\"#teaching\">Teaching</a><a href=\"#roles\">How roles fit</a><a href=\"#path\">Career</a>"
+    "label": "div .shell.subnav__in: Engagement scopeAdvisoryAssuranceStandardsProductTeachingHow roles fit",
+    "html": "<a href=\"#method\">Engagement scope</a><a href=\"#advisory\">Advisory</a><a href=\"#assurance\">Assurance</a><a href=\"#standards\">Standards</a><a href=\"#product\">Product</a><a href=\"#teaching\">Teaching</a><a href=\"#roles\">How roles fit</a><a href=\"#path\">Career</a>"
   },
   {
     "id": "capabilities-13",
-    "label": "p .label: Method",
-    "html": "Method"
-  },
-  {
-    "id": "capabilities-14",
-    "label": "h2 .h2: Four moves, repeated.",
-    "html": "Four moves, repeated."
-  },
-  {
-    "id": "capabilities-15",
-    "label": "p .deck: Most governance work fails at translation. A principle is ag",
-    "html": "Most governance work fails at translation. A principle is agreed in one room, a control is written in another, and the evidence that connects them is never specified. My work is to close that gap."
-  },
-  {
-    "id": "capabilities-16",
-    "label": "h3: Frame the decision",
-    "html": "Frame the decision"
-  },
-  {
-    "id": "capabilities-17",
-    "label": "p: What has to be defensible, to whom, and against which test. ",
-    "html": "What has to be defensible, to whom, and against which test. If this is vague, everything that follows is merely performative."
-  },
-  {
-    "id": "capabilities-18",
-    "label": "h3: Map the obligation",
-    "html": "Map the obligation"
-  },
-  {
-    "id": "capabilities-19",
-    "label": "p: Regulation, standard and policy translated into controls, ow",
-    "html": "Regulation, standard and policy translated into controls, owners and escalation paths."
-  },
-  {
-    "id": "capabilities-20",
-    "label": "h3: Build the instrument",
-    "html": "Build the instrument"
-  },
-  {
-    "id": "capabilities-21",
-    "label": "p: An assessment, audit method, metric or tool that produces ev",
-    "html": "An assessment, audit method, metric or tool that produces evidence rather than opinion."
-  },
-  {
-    "id": "capabilities-22",
-    "label": "h3: Hand it over",
-    "html": "Hand it over"
-  },
-  {
-    "id": "capabilities-23",
-    "label": "p: Documentation, training and re-test criteria so the mechanis",
-    "html": "Documentation, training and re-test criteria so the mechanism survives without me."
+    "label": "p .label: Engagement scope",
+    "html": "Engagement scope"
   },
   {
     "id": "capabilities-24",
@@ -131,8 +81,8 @@
   },
   {
     "id": "capabilities-27",
-    "label": "dd: A working mechanism, not a deck. Documentation is part of th",
-    "html": "A working mechanism, not a deck. Documentation is part of the deliverable."
+    "label": "dd: A working mechanism that your team can run, with documentation",
+    "html": "A working mechanism that your team can run, with documentation included."
   },
   {
     "id": "capabilities-28",
@@ -571,13 +521,13 @@
   },
   {
     "id": "capabilities-115",
-    "label": "h2 .h2: The through-line is older than the field.",
-    "html": "The through-line is older than the field."
+    "label": "h2 .h2: Career",
+    "html": "Career"
   },
   {
     "id": "capabilities-116",
-    "label": "p .deck: Trace the intent, test the control, document the conclusion.",
-    "html": "Trace the intent, test the control, document the conclusion."
+    "label": "p .deck: From forensic accounting at EY and KPMG to AI governance and FairPatterns.",
+    "html": "From forensic accounting at EY and KPMG to AI governance and FairPatterns."
   },
   {
     "id": "capabilities-117",
@@ -617,7 +567,7 @@
   {
     "id": "capabilities-124",
     "label": "p .tl__d: Complex investigations across jurisdictions; learning how co",
-    "html": "Complex investigations across jurisdictions; learning how controls fail in practice, not in theory."
+    "html": "Complex investigations across jurisdictions; learning how controls fail in practice."
   },
   {
     "id": "capabilities-125",
@@ -701,8 +651,8 @@
   },
   {
     "id": "capabilities-141",
-    "label": "h2: Bring the decision, not the brief.",
-    "html": "Bring the decision, not the brief."
+    "label": "h2: What decision do you have to defend?",
+    "html": "What decision do you have to defend?"
   },
   {
     "id": "capabilities-142",

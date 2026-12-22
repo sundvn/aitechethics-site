@@ -81,13 +81,13 @@
   },
   {
     "id": "home-17",
-    "label": "h2 .h2: One through-line, ten ways of working.",
-    "html": "One through-line, ten ways of working."
+    "label": "h2 .h2: Areas of work",
+    "html": "Areas of work"
   },
   {
     "id": "home-18",
     "label": "p .deck: Each is a way of turning an AI governance principle into som",
-    "html": "Each is a way of turning an AI governance principle into something that can be tested, evidenced and defended."
+    "html": "In each of these, I turn an AI governance principle into something that can be tested against evidence."
   },
   {
     "id": "home-19",
@@ -112,7 +112,7 @@
   {
     "id": "home-23",
     "label": "p .deck: My practice is the advisory, assurance, standards and teachi",
-    "html": "My practice is the advisory, assurance, standards and teaching work I do personally. The EXPLORE Lab is my research team of six people that builds instruments and publishes. They inform each other; they are not the same offer."
+    "html": "My practice is the advisory, assurance, standards and teaching work I do personally. The EXPLORE Lab is my research team of six people that builds instruments and publishes. They inform each other, but they are separate."
   },
   {
     "id": "home-24",
@@ -161,8 +161,8 @@
   },
   {
     "id": "home-33",
-    "label": "h3 .world__t: A research team. Seven threads. Nine instruments.",
-    "html": "A research team. Seven threads. Nine instruments."
+    "label": "h3 .world__t: Research team: seven threads, nine instruments",
+    "html": "Research team: seven threads, nine instruments"
   },
   {
     "id": "home-34",
@@ -195,11 +195,6 @@
     "html": "Enter the Lab <svg class=\"icon\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg>"
   },
   {
-    "id": "home-40",
-    "label": "p .label: From clause to control",
-    "html": "From clause to control"
-  },
-  {
     "id": "home-41",
     "label": "h2 .h2: Pick a concern. Watch the method run.",
     "html": "Pick a concern. Watch the method run."
@@ -207,7 +202,7 @@
   {
     "id": "home-42",
     "label": "p .deck: The subject changes: an agent, a consent banner, a risk fram",
-    "html": "The subject changes: an agent, a consent banner, a risk framework. The four moves do not. Each example uses an instrument from the record."
+    "html": "What happens when the subject changes, from an agent to a consent banner or a risk framework? Pick a concern below. The same steps apply each time, and each example uses an instrument from the record."
   },
   {
     "id": "home-43",
@@ -316,8 +311,8 @@
   },
   {
     "id": "home-64",
-    "label": "h2 .h2: Where national and international AI rules are written.",
-    "html": "Where national and international AI rules are written."
+    "label": "h2 .h2: Standards committees and government bodies",
+    "html": "Standards committees and government bodies"
   },
   {
     "id": "home-65",
@@ -367,7 +362,7 @@
   {
     "id": "home-74",
     "label": "h3 .h2: The people who decide are rarely the people who read the sta",
-    "html": "The people who decide are rarely the people who read the standard."
+    "html": "Policy advice for law firms and Members of Parliament"
   },
   {
     "id": "home-75",
@@ -426,8 +421,8 @@
   },
   {
     "id": "home-86",
-    "label": "h2 .h2: What fails when agents act and interfaces persuade.",
-    "html": "What fails when agents act and interfaces persuade."
+    "label": "h2 .h2: Selected papers",
+    "html": "Selected papers"
   },
   {
     "id": "home-87",
@@ -546,8 +541,8 @@
   },
   {
     "id": "home-110",
-    "label": "h2 .h2: Evidence, controls, and then AI.",
-    "html": "Evidence, controls, and then AI."
+    "label": "h2 .h2: Career",
+    "html": "Career"
   },
   {
     "id": "home-111",
@@ -622,7 +617,7 @@
   {
     "id": "home-125",
     "label": "p .tl__d: Complex investigations across jurisdictions; learning how co",
-    "html": "Complex investigations across jurisdictions; learning how controls fail in practice, not in theory."
+    "html": "Complex investigations across jurisdictions; learning how controls fail in practice."
   },
   {
     "id": "home-126",

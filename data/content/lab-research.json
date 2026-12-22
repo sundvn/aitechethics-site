@@ -6,8 +6,8 @@
   },
   {
     "id": "lab-research-2",
-    "label": "h1 .display: Everything, in one place.",
-    "html": "Everything, in one place."
+    "label": "h1 .display: Papers and patents",
+    "html": "Papers and patents"
   },
   {
     "id": "lab-research-3",
@@ -61,8 +61,8 @@
   },
   {
     "id": "lab-research-13",
-    "label": "h2 .h2: Stacked by topic, newest first.",
-    "html": "Stacked by topic, newest first."
+    "label": "h2 .h2: Publications",
+    "html": "Publications"
   },
   {
     "id": "lab-research-14",
@@ -276,8 +276,8 @@
   },
   {
     "id": "lab-research-56",
-    "label": "p .pub__v: Preprint. Preprint, arXiv",
-    "html": "Preprint. Preprint, arXiv"
+    "label": "p .pub__v: Preprint, arXiv",
+    "html": "Preprint, arXiv"
   },
   {
     "id": "lab-research-57",
@@ -391,8 +391,8 @@
   },
   {
     "id": "lab-research-79",
-    "label": "p .pub__v: Preprint. Preprint, arXiv",
-    "html": "Preprint. Preprint, arXiv"
+    "label": "p .pub__v: Preprint, arXiv",
+    "html": "Preprint, arXiv"
   },
   {
     "id": "lab-research-80",
@@ -456,8 +456,8 @@
   },
   {
     "id": "lab-research-92",
-    "label": "p .pub__v: Preprint. Preprint, SSRN",
-    "html": "Preprint. Preprint, SSRN"
+    "label": "p .pub__v: Preprint, SSRN",
+    "html": "Preprint, SSRN"
   },
   {
     "id": "lab-research-93",
@@ -481,8 +481,8 @@
   },
   {
     "id": "lab-research-97",
-    "label": "p .pub__v: Preprint. Preprint, bioRxiv",
-    "html": "Preprint. Preprint, bioRxiv"
+    "label": "p .pub__v: Preprint, bioRxiv",
+    "html": "Preprint, bioRxiv"
   },
   {
     "id": "lab-research-98",
@@ -506,8 +506,8 @@
   },
   {
     "id": "lab-research-102",
-    "label": "p .pub__v: Preprint. Preprint, arXiv",
-    "html": "Preprint. Preprint, arXiv"
+    "label": "p .pub__v: Preprint, arXiv",
+    "html": "Preprint, arXiv"
   },
   {
     "id": "lab-research-103",
@@ -531,8 +531,8 @@
   },
   {
     "id": "lab-research-107",
-    "label": "p .pub__v: Preprint. Preprint, SSRN",
-    "html": "Preprint. Preprint, SSRN"
+    "label": "p .pub__v: Preprint, SSRN",
+    "html": "Preprint, SSRN"
   },
   {
     "id": "lab-research-108",
@@ -616,8 +616,8 @@
   },
   {
     "id": "lab-research-124",
-    "label": "p .pub__v: Preprint. Preprint, arXiv",
-    "html": "Preprint. Preprint, arXiv"
+    "label": "p .pub__v: Preprint, arXiv",
+    "html": "Preprint, arXiv"
   },
   {
     "id": "lab-research-125",
@@ -641,8 +641,8 @@
   },
   {
     "id": "lab-research-129",
-    "label": "p .pub__v: Preprint. Preprint, arXiv",
-    "html": "Preprint. Preprint, arXiv"
+    "label": "p .pub__v: Preprint, arXiv",
+    "html": "Preprint, arXiv"
   },
   {
     "id": "lab-research-130",
@@ -741,8 +741,8 @@
   },
   {
     "id": "lab-research-149",
-    "label": "p .pub__v: Preprint. Preprint, SSRN",
-    "html": "Preprint. Preprint, SSRN"
+    "label": "p .pub__v: Preprint, SSRN",
+    "html": "Preprint, SSRN"
   },
   {
     "id": "lab-research-150",
@@ -766,8 +766,8 @@
   },
   {
     "id": "lab-research-154",
-    "label": "p .pub__v: Preprint. Preprint",
-    "html": "Preprint. Preprint"
+    "label": "p .pub__v: Preprint",
+    "html": "Preprint"
   },
   {
     "id": "lab-research-155",
@@ -876,8 +876,8 @@
   },
   {
     "id": "lab-research-176",
-    "label": "p .pub__v: Preprint. Preprint, Zenodo",
-    "html": "Preprint. Preprint, Zenodo"
+    "label": "p .pub__v: Preprint, Zenodo",
+    "html": "Preprint, Zenodo"
   },
   {
     "id": "lab-research-177",
@@ -896,8 +896,8 @@
   },
   {
     "id": "lab-research-180",
-    "label": "p .pub__v: Preprint. Preprint, Zenodo",
-    "html": "Preprint. Preprint, Zenodo"
+    "label": "p .pub__v: Preprint, Zenodo",
+    "html": "Preprint, Zenodo"
   },
   {
     "id": "lab-research-181",

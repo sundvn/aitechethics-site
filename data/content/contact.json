@@ -12,7 +12,7 @@
   {
     "id": "contact-3",
     "label": "p .lede: A short note is enough: what has to be decided, who will rea",
-    "html": "A short note is enough: what has to be decided, who will read it, and when it is needed. That is more useful than a brief."
+    "html": "A short note is enough. What has to be decided, who will read it, and when is it needed?"
   },
   {
     "id": "contact-4",
@@ -46,8 +46,8 @@
   },
   {
     "id": "contact-10",
-    "label": "h2 .h2: Four reasons to write.",
-    "html": "Four reasons to write."
+    "label": "h2 .h2: Reasons to write",
+    "html": "Reasons to write"
   },
   {
     "id": "contact-11",
